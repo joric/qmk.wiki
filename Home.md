@@ -8,7 +8,7 @@ See nrf5x branch for mitosis_ble (actually it's as jorian_ble but I decided to u
 ## Major changes
 
 * added `MASTER_LOWMEM` define and `master_lowmem.c` for nR51822 QFAA (16K RAM) modules
-* added UART wrapper for debug, see `config.h`:
+* added UART wrapper for debug, see `sdk_config.h`:
 ```
 #define RETARGET_ENABLED 1 // UART wrapper
 #define APP_UART_ENABLED 1 // UART wrapper
