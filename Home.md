@@ -15,4 +15,5 @@ See nrf5x branch for mitosis_ble (actually it's as jorian_ble but I decided to u
 #define APP_FIFO_ENABLED 1 // UART wrapper
 
 ```
+* fixed "error: target CPU does not support ARM mode" (`ASFLAGS += -mcpu=cortex-m0 -mthumb`)
 
