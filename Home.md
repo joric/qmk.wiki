@@ -8,5 +8,10 @@ See nrf5x branch for mitosis_ble (actually it's as jorian_ble but I decided to u
 ## Major changes
 
 * added MASTER_LOWMEM define and master_lowmem.c for nR51 16K modules
-* added UART wrapper for debug, set `#define RETARGET_ENABLED 1` and `#define APP_UART_ENABLED 1` in config.h
+* added UART wrapper for debug see config.h:
+```
+#define RETARGET_ENABLED 1 // for UART wrapper
+#define APP_UART_ENABLED 1 // for UART wrapper
+#define APP_FIFO_ENABLED 1 // for UART wrapper
+```
 
