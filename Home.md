@@ -16,4 +16,5 @@ See nrf5x branch for mitosis_ble (actually it's as jorian_ble but I decided to u
 
 ```
 * fixed "error: target CPU does not support ARM mode" (`ASFLAGS += -mcpu=cortex-m0 -mthumb`)
+* fixed wchar size warnings (`LDFLAGS += -Wl,--no-wchar-size-warning`)
 
