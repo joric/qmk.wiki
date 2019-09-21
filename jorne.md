@@ -1,13 +1,7 @@
 Jian-Like layout for the Jorne keyboard
 
-## Hardware
-
-* https://github.com/joric/crkbd/tree/jorne
-
-## Firmware
-
-* https://github.com/joric/crkbd/tree/jorne
-* https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
+* https://github.com/joric/crkbd/tree/jorne (Hardware repository)
+* https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne (Layout)
 
 Build as `make crkbd:jorne`.
 
