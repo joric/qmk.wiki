@@ -1,6 +1,3 @@
-* https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd
-* https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd_328p
-
 Trying to use Pro Mini for the slave half. Does not work yet (hangs after start).
 
 See crkbd_328p for the simpler example that actually works and does not hang.
@@ -54,4 +51,7 @@ Pinout is vastly different as well, atmega328p has different wiring (those pins 
 
 ![](https://i.imgur.com/FBFUenv.jpg)
 
+## References
 
+* https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd
+* https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd_328p
