@@ -1,5 +1,7 @@
 Jian-Like layout for the Jorne keyboard
 
+* https://github.com/joric/crkbd/tree/jorne
+
 ## Firmware
 
 * https://github.com/joric/crkbd/tree/jorne
