@@ -13,3 +13,7 @@ Jian-like layout for the Corne keyboard
 
 ### [[jian_ble]]
 My QMK firmware for the Jian wireless keyboard and nRFMicro
+
+## References
+
+* https://github.com/joric/nrfmicro/wiki
