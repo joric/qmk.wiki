@@ -1,14 +1,10 @@
-Trying to use Pro Mini for the slave half. Does not work yet (hangs after start).
+Trying to use Pro Mini for the slave half. See crkbd_328p for the simpler example that actually works and does not hang.
+The secret is to disable VUSB driver (see vusb/main.c).
 
 * https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd
 * https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd_328p
 
-See crkbd_328p for the simpler example that actually works and does not hang.
-The secret is to disable VUSB driver (see vusb/main.c).
-
-Unfortunately B5 cannot be used as input on Pro Mini.
-B5 (pin13) is a built-in LED with load resistor.
-
+Unfortunately B5 cannot be used as input on Pro Mini. B5 (pin13) is a built-in LED with load resistor.
 If you disconnect the resistor the matrix works.
 Crkbd_328p runs fine and prints mesages to the UART at 57600 baud.
 Still no OLED, master/slave serial connection or RGB.
