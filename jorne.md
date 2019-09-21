@@ -1,6 +1,6 @@
 Jian-Like layout for the Jorne keyboard
 
-## Hardware
+## Hardware repository
 
 * https://github.com/joric/crkbd/tree/jorne
 
