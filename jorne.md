@@ -53,13 +53,13 @@ Use combined trackable shipping whether it is possible, it is much faster and mo
 
 * [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) (classic version, with mounting holes and ground planes)
 
-![](images/jorne-classic-2.1.png)
+![](https://github.com/joric/crkbd/raw/jorne/images/jorne-classic-2.1.png)
 
 ### Jorne Cherry 2.1
 
 * [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) (hotswap version with kailh hotswap sockets, fixed version with all LED holes)
 
-![](images/jorne-cherry-2.1.png)
+![](https://github.com/joric/crkbd/raw/jorne/images/jorne-cherry-2.1.png)
 
 ## Case files
 
@@ -112,7 +112,7 @@ Version 2.0 has been already assembled and checked, everything works fine.
 
 * [jorne-classic-2.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.0-gerbers.zip)
 
-* [jorne-classic-2.0.png](images/jorne-classic-2.0.png) (image)
+* [jorne-classic-2.0.png](https://github.com/joric/crkbd/raw/jorne/images/jorne-classic-2.0.png) (image)
 
 **WARNING** no mounting holes and ground zones in this revision (lost in conversion)!
 
