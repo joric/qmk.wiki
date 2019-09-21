@@ -165,5 +165,5 @@ This is plate precisely the same as from the top-bottom above, but with 14mm cut
 
 * https://github.com/foostan/crkbd
 * https://github.com/joric/nrfmicro/wiki/Corne-BLE
-* https://imgur.com/a/T2GXaLw (lots of Jorne pictures)
+* https://imgur.com/a/T2GXaLw (lots of pictures)
 
