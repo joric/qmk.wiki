@@ -28,7 +28,7 @@ Still no OLED, master/slave serial connection or RGB.
 
 ## Pinout
 
-Pinout is vastly different as well, atmega328p has different wiring (see pins marked PDxx):
+Pinout is vastly different as well, atmega328p has different wiring (see pins marked Pxx):
 
 ```cpp
 #if defined(__AVR_ATmega328P__) // Pro Mini
