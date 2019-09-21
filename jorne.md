@@ -6,10 +6,10 @@ Jian-Like layout for the Jorne keyboard
 
 ## Firmware
 
+* https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
+
 Compatible with [stock Corne firmware](https://github.com/qmk/qmk_firmware/tree/master/keyboards/crkbd).
 Extra key can be snapped off. Build as `make crkbd:jorne`. [Bluetooth firmware](https://github.com/joric/qmk_firmware/wiki/crkbd_ble) in progress.
-
-* https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
 
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
 
