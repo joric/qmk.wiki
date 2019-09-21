@@ -27,8 +27,8 @@ Still no OLED, master/slave serial connection or RGB.
 
 ## Hardware changes
 
-* The second reset on Pro Mini should be desoldered to not touch the ground (see GND/GND side on Pro Micro)
-* The built-in indicator LED at pin 13 (B5) should be desoldered because B5 it is used in the matrix as input
+* Second reset on Pro Mini should be desoldered (see GND/GND side on Pro Micro)
+* Built-in LED at pin 13 (B5) should be desoldered (B5 is used in the matrix as input)
 
 ## Pinout
 
