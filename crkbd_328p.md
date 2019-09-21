@@ -1,4 +1,5 @@
 * https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd
+* https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd_328p
 
 ## Jorne Pro Mini
 
