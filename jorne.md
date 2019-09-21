@@ -1,5 +1,7 @@
 Jian-Like layout for the Jorne keyboard
 
+## Firmware
+
 * https://github.com/joric/crkbd/tree/jorne
 * https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
 
@@ -69,12 +71,6 @@ Cutouts are 13.85mm for switches to hold in acrylic class. You need to edit the 
 * [jorne-tilted.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-tilted.dxf) (tilting-tenting case)
 
 This is new half-size version (for one half) made in Inkscape. See archived case files below for full-size versions.
-
-## Firmware
-
-Please refer to my QMK fork's wiki for the firmware:
-
-* https://github.com/joric/qmk_firmware/wiki/jorne
 
 ## Modification
 
