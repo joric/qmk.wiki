@@ -49,29 +49,6 @@ Use combined trackable shipping whether it is possible, it is much faster and mo
 * [Laserboost](https://laserboost.com) wants about 40 EUR for steel and 60 EUR for aluminum for the 12x35cm sheet
 	(plus 14 EUR shipping)
 
-## Downloads
-
-### Jorne Classic 2.1
-
-* [jorne-classic-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.1-gerbers.zip) (classic version, with mounting holes and ground planes)
-
-![](https://github.com/joric/crkbd/raw/jorne/images/jorne-classic-2.1.png)
-
-### Jorne Cherry 2.1
-
-* [jorne-cherry-2.1-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-cherry-2.1-gerbers.zip) (hotswap version with kailh hotswap sockets, fixed version with all LED holes)
-
-![](https://github.com/joric/crkbd/raw/jorne/images/jorne-cherry-2.1.png)
-
-## Case files
-
-Cutouts are 13.85mm for switches to hold in acrylic class. You need to edit the file to make 14.00mm cutouts for steel.
-
-* [jorne-simple.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-simple.dxf) (simple case)
-* [jorne-tilted.dxf](https://github.com/joric/crkbd/raw/jorne/dxf/jorne-tilted.dxf) (tilting-tenting case)
-
-This is new half-size version (for one half) made in Inkscape. See archived case files below for full-size versions.
-
 ## Modification
 
 In order to make your own Corne clone, you need to do the following:
@@ -187,7 +164,6 @@ This is plate precisely the same as from the top-bottom above, but with 14mm cut
 * [top-bottom-jorne-plate.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne-plate.ai)
 * [top-bottom-jorne-plate.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne-plate.dxf)
 * [top-bottom-jorne-plate.png](images/top-bottom-jorne-plate.png)
-
 
 ## References
 
