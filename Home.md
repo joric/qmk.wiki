@@ -10,3 +10,6 @@ My take on running a keyboard extender on a Pro Mini instead of Pro Micro
 
 ### [[jorne]]
 Jian-like layout for the Corne keyboard
+
+### [[jian_ble]]
+QMK firmware for the Jian keyboard and nRFMicro
