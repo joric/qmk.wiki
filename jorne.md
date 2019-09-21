@@ -10,7 +10,12 @@ Jian-Like layout for the Jorne keyboard
 
 Build as `make crkbd:jorne`.
 
-Compatible with [stock Corne firmware](https://github.com/qmk/qmk_firmware/tree/master/keyboards/crkbd). The extra key can be snapped off. [Bluetooth firmware version](https://github.com/joric/nrfmicro/wiki/Corne-BLE) is in progress.
+Compatible with [stock Corne firmware](https://github.com/qmk/qmk_firmware/tree/master/keyboards/crkbd).
+The extra key can be snapped off.
+
+Bluetooth firmware version in progress:
+
+* https://github.com/joric/nrfmicro/wiki/Corne-BLE
 
 I've also managed to make Jian-like layout for Corne, see the Jorne branch:
 
