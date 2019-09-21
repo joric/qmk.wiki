@@ -17,10 +17,6 @@ Bluetooth firmware version in progress:
 
 * https://github.com/joric/nrfmicro/wiki/Corne-BLE
 
-I've also managed to make Jian-like layout for Corne, see the Jorne branch:
-
-* https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
-
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
 
 Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
