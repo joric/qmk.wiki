@@ -1,4 +1,6 @@
-# Jorne Pro Mini
+* https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd
+
+## Jorne Pro Mini
 
 Trying to use Pro Mini for the slave half. Does not work yet (hangs after start).
 
