@@ -164,7 +164,7 @@ They suggest then to use something sharp to cut a groove and break the daughter 
 (3mm clear acrylic) for $14.85 (with free shipping to USA, **shipping to other countries starts from $65**, unfortunately).
 Mind that hotswap version needs 1.5mm plate or switches won't snap. I like the look of the gray translucent acrylic.
 
-![](images/quote.png)
+![](https://github.com/joric/crkbd/raw/jorne/images/quote.png)
 
 ## Archived case files
 
@@ -178,7 +178,7 @@ Mind that hotswap version needs 1.5mm plate or switches won't snap. I like the l
 
 * [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)
 * [tilting-tenting-jorne.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.dxf)
-* [tilting-tenting-jorne.png](images/tilting-tenting-jorne.png)
+* [tilting-tenting-jorne.png](https://github.com/joric/crkbd/raw/jorne/images/tilting-tenting-jorne.png)
 
 ### Metal plate
 
