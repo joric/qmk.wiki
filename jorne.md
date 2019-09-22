@@ -93,7 +93,7 @@ To merge your boards, start pcbnew by itself without starting the entire KiCad a
 
 ![jorne-cherry-nrfmicro-2.1.png](https://github.com/joric/crkbd/raw/jorne/images/jorne-cherry-nrfmicro-2.1.png)
 
-#### WARNING
+#### JLCPCB WARNING
 
 JLCPCB apparently treats those two as separate designs and asks for additional $24.
 
