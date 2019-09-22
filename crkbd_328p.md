@@ -3,7 +3,7 @@ Trying to use Pro Mini for the slave half. See crkbd_328p for the simpler exampl
 * https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd (hangs)
 * https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd_328p (works)
 
-Use FTDI serial at 57600 baud to read debug messages from crkbd_328p matrix.
+Use FTDI serial at 57600 baud to flash and read debug messages from crkbd_328p matrix.
 
 ## Issues
 
