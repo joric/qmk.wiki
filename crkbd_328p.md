@@ -3,6 +3,8 @@ Trying to use Pro Mini for the slave half. See crkbd_328p for the simpler exampl
 * https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd (hangs)
 * https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd_328p (works)
 
+Use FTDI serial at 57600 baut at to read debug messages from crkbd_328p matrix.
+
 ## Issues
 
 * VUSB driver hangs in the loop without actual USB. The secret is to disable VUSB driver (see vusb/main.c).
