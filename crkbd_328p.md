@@ -7,8 +7,9 @@ Use FTDI serial at 57600 baud to flash and read debug messages from crkbd_328p m
 
 ## Issues
 
+* Second reset on Pro Mini should be desoldered to avoid reset loop (see GND/GND side on Pro Micro)
 * VUSB driver hangs in the loop without actual USB. The secret is to disable VUSB driver (see vusb/main.c).
-* B5 cannot be used as input on Pro Mini (it's a built-in LED with load resistor). You need to desolder the LED.
+* Built-in LED at pin 13 (B5) should be desoldered (B5 is used in the matrix as input)
 
 ![](https://i.imgur.com/HM5wx9k.jpg)
 
@@ -25,11 +26,6 @@ Use FTDI serial at 57600 baud to flash and read debug messages from crkbd_328p m
 * [Product page](https://www.sparkfun.com/products/11113)
 * [Schematic](https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/Arduino-Pro-Mini-v14.pdf)
 * [Pinout](https://cdn.sparkfun.com/assets/d/5/2/f/0/ProMini16MHzv2.pdf)
-
-## Hardware changes
-
-* Second reset on Pro Mini should be desoldered (see GND/GND side on Pro Micro)
-* Built-in LED at pin 13 (B5) should be desoldered (B5 is used in the matrix as input)
 
 ## Pinout
 
