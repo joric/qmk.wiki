@@ -7,8 +7,8 @@ Use FTDI serial at 57600 baud to flash and read debug messages from crkbd_328p m
 
 ## Issues
 
-* Second reset on Pro Mini should be desoldered to avoid reset loop (see GND/GND side on Pro Micro)
-* VUSB driver hangs in the loop without actual USB. The secret is to disable VUSB driver (see vusb/main.c).
+* Second Pro Mini Reset should be desoldered to avoid reset loop (it's GND on Pro Micro)
+* VUSB driver hangs in the loop without USB, you need to skip VUSB poll (see vusb/main.c).
 * Built-in LED at pin 13 (B5) should be desoldered (B5 is used in the matrix as input)
 
 ![](https://i.imgur.com/HM5wx9k.jpg)
