@@ -11,8 +11,8 @@ Use FTDI at 57600 baud to flash firmware and read debug messages from crkbd_328p
 * VUSB driver hangs in the loop without USB, you need to skip VUSB poll (see vusb/main.c)
 * Built-in LED at pin 13 (B5) and/or its pullup resistor [should be desoldered](https://i.imgur.com/HM5wx9k.jpg) (B5 used as input)
 * No master/slave serial connection. Need to rewrite serial.c from INT2 to PCINT13.
-* No RGB
-* No OLED
+* No RGB (interferes with UART on TX0)
+* No OLED (i2c setup doesn't work)
 
 ## Pro Micro
 * [Product page](https://www.sparkfun.com/products/12640)
