@@ -8,7 +8,7 @@ Use FTDI at 57600 baud to flash firmware and read debug messages from crkbd_328p
 ## Issues
 
 * The second RST on Pro Mini should be desoldered to avoid reset loop (it's GND on Pro Micro)
-* VUSB driver hangs in the loop without USB, you need to skip VUSB poll (see vusb/main.c)
+* VUSB driver hangs in the loop without USB, you need to simplify USB loop (see vusb/main.c)
 * Built-in LED at pin 13 (B5) and/or its pullup resistor [should be desoldered](https://i.imgur.com/HM5wx9k.jpg) (B5 used as input)
 * No master/slave serial connection. Need to rewrite serial.c from INT2 to PCINT13.
 * No RGB (interferes with UART on TX0)
