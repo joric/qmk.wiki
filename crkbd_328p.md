@@ -5,7 +5,7 @@ Trying to use Pro Mini for the slave half. See crkbd_328p for the simpler exampl
 
 Use FTDI at 57600 baud to flash firmware and read debug messages from crkbd_328p matrix.
 
-## Results
+## Status
 
 * Keyboard matrix works, custom layout works, sends debug messages to UART via FTDI adapter.
 
