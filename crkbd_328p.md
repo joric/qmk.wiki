@@ -7,7 +7,7 @@ Use FTDI at 57600 baud to flash firmware and read debug messages from crkbd_328p
 
 ## Results
 
-* Matrix works, sends debug messages to UART via FTDI adapter.
+* Keyboard matrix works, custom layout works, sends debug messages to UART via FTDI adapter.
 
 ## Issues
 
