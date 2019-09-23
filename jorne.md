@@ -36,9 +36,9 @@ Use combined trackable shipping whether it is possible, it is much faster and mo
 
 ## Laser cutting services
 
-* [Elecrow](https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html) cuts acrylic glass for cheap. Ordered [5 full sets](https://i.imgur.com/T2h6KQt.jpg) (20x30cm) for $35 (including shipping),
+* [Elecrow](https://www.elecrow.com) cuts acrylic glass for cheap. Ordered [5 full sets](https://i.imgur.com/T2h6KQt.jpg) (20x30cm) for $35 (including shipping),
 	5 half-sets (15x20cm) cost maybe $20 (they only ship in multiple of 5).
-	Got 3mm black translucent acrylic after emailing support@elecrow.com
+	Got 3mm black translucent acrylic after emailing support@elecrow.com. You can also use this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html
 * [GDCTECH Store](https://www.aliexpress.com/item/32966756953.html) on Aliexpress cuts 1.5mm carbon
 	($67 including shipping for the 40x50cm sheet)
 * [Laserboost](https://laserboost.com) wants about 40 EUR for steel and 60 EUR for aluminum for the 12x35cm sheet
