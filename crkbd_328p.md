@@ -5,6 +5,10 @@ Trying to use Pro Mini for the slave half. See crkbd_328p for the simpler exampl
 
 Use FTDI at 57600 baud to flash firmware and read debug messages from crkbd_328p matrix.
 
+## Results
+
+* Matrix works, sends debug messages to UART via FTDI adapter.
+
 ## Issues
 
 * The second RST on Pro Mini should be desoldered to avoid reset loop (it's GND on Pro Micro)
