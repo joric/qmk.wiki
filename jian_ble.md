@@ -27,6 +27,8 @@ If there's no radio, try flashing `app_valid_setting_apply_nRF52832.hex`:
 :00000001FF
 ```
 
+Other issues: https://github.com/joric/nrfmicro/wiki/Issues
+
 ### nRFMicro
 
 Jian-BLE (works with nRFMicro boards, and generally all nRF52840-based boards):
