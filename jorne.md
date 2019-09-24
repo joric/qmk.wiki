@@ -52,7 +52,7 @@ Cuts acrylic glass for cheap.
 * Cuts 1.5mm carbon ($67 including shipping for the 40x50cm sheet)
 
 ### [Laserboost](https://laserboost.com)
-* Wants about 40 EUR for steel and 60 EUR for aluminum for the 12x35cm sheet (plus 14 EUR shipping)
+* 40 EUR for steel and 60 EUR for aluminum for 12x35cm sheet (plus 14 EUR shipping)
 
 ## Modification
 
