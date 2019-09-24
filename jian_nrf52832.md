@@ -9,7 +9,7 @@ Same as with nRFMicro (I used SWD programmer), please refer to this article for 
 
 * https://github.com/joric/nrfmicro/wiki/Software
 
-The software is entirely based on nrf52 fork so all nRFMicro hints apply, except there's no hardware USB so you'd need to upload userspace firmware via SWD programmer as well (I don't use UART).
+The software is entirely based on nrf52 fork so all nRFMicro hints apply, except there's no hardware USB so you'd need to upload userspace firmware hex via SWD programmer (I don't use UART).
 
 ### Issues
 
