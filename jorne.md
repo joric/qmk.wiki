@@ -32,7 +32,9 @@ Use combined trackable shipping whether it is possible, it is much faster and mo
 
 ## PCB Manufacturers
 
-* [JLCPCB.com](https://jlcpcb.com). New users get $8 discount, so 5 black matte PCBs cost $9.88 total, including shipping.
+### [JLCPCB.com](https://jlcpcb.com)
+* New users were gettin $8 discount, so 5 black matte PCBs costed $9.88 total, including shipping
+* Since summer 2019 new users get two $5 coupons for shipping, that cannot be combined
 
 ## Laser cutting services
 
