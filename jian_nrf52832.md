@@ -1,6 +1,6 @@
 Jian-nRF52832 (works with [Bluemicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) and other nRF52832-based boards):
 
-* Bootloader: [feather_nrf52832_bootloader-0.2.6_s132_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.12/feather_nrf52832_bootloader-0.2.12_s132_6.1.1.hex) (from [Adafruit releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases))
+* Bootloader: [feather_nrf52832_bootloader-0.2.6_s132_6.1.1.hex](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases/download/0.2.6/feather_nrf52832_bootloader-0.2.6_s132_6.1.1.hex) (from [Adafruit releases section](https://github.com/adafruit/Adafruit_nRF52_Bootloader/releases))
 * Firmware: https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_nrf52832
 
 #### nrf52832-related issues (BlueMicro)
