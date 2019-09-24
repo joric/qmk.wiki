@@ -48,7 +48,7 @@ Cuts acrylic glass for cheap.
 * Elecrow also does stainless steel and other metals, ask for a custom quote.
 * Full Lily58 case (4 plates) in black opaque acrylic (502) quoted $9 (plus $4 shipping)
 
-### [GDCTECH Store](https://www.aliexpress.com/item/32966756953.html) at Aliexpress
+### [GDCTECH Store at Aliexpress](https://www.aliexpress.com/item/32966756953.html)
 * Cuts 1.5mm carbon ($67 including shipping for the 40x50cm sheet)
 
 ### [Laserboost](https://laserboost.com)
