@@ -46,7 +46,7 @@ Cuts acrylic glass for cheap.
 * 5 half-sets (15x20cm) cost maybe $20 (they only ship in multiple of 5).
 * Got 3mm black translucent acrylic (2025) after emailing.
 * Elecrow also does stainless steel and other metals, ask for a custom quote.
-* Full Lily58 case (4 plates) in black opaque acrylic (502) quoted $9 (plus $4 shipping)
+* Full Lily58 case (2 sets of plates) in black opaque acrylic (502) quoted $9 (plus $4 shipping)
 
 ### [GDCTECH Store at Aliexpress](https://www.aliexpress.com/item/32966756953.html)
 * Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet
