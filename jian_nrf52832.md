@@ -13,5 +13,5 @@ The software is entirely based on nrf52 fork so all nRFMicro hints apply, except
 
 ### Issues
 
-* If there's no radio, try flashing [app_valid_setting_apply_nRF52832.hex](https://github.com/jpconstantineau/BlueMicro_BLE/blob/master/build/app_valid_setting_apply_nRF52832.hex).
+* If there's no radio, try flashing [app_valid_setting_apply_nRF52832.hex](https://github.com/jpconstantineau/BlueMicro_BLE/blob/master/build/app_valid_setting_apply_nRF52832.hex)
 * Other issues: https://github.com/joric/nrfmicro/wiki/Issues
