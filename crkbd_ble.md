@@ -1,4 +1,4 @@
-For the Pro Micro version see [[jorne]].
+Jian-Like layout for the Jorne keyboard for nRFMicro. For the Pro Micro version see [[jorne]].
 
 ## nRFMicro firmware
 
