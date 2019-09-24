@@ -5,7 +5,9 @@ Works with [Bluemicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) and
 
 ### Uploading
 
-Same as with nRFMicro (I used SWD programmer), refer to the https://github.com/joric/nrfmicro/wiki/Software
+Same as with nRFMicro (I used SWD programmer):
+
+* https://github.com/joric/nrfmicro/wiki/Software
 
 ### Issues
 
