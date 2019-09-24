@@ -13,21 +13,7 @@ Wired Jian (regular QMK and Pro Micro with n-mosfet support and precompiled bina
 
 ### BlueMicro
 
-Jian-nRF52832 (works with [Bluemicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) and other nRF52832-based boards):
-
-* https://github.com/joric/qmk_firmware/tree/nrf52-jian/keyboards/jian_nrf52832
-
-#### nrf52832-related issues (BlueMicro)
-
-Bootloader I used for nRF52832 is `feather_nrf52832_bootloader-0.2.6_s132_6.1.1.hex`.
-If there's no radio, try flashing `app_valid_setting_apply_nRF52832.hex`:
-```
-:020000040007F3
-:10F000000100000000000000FE000000FFFFFFFF05
-:00000001FF
-```
-
-Other issues: https://github.com/joric/nrfmicro/wiki/Issues
+Managed to run QMK on [Bluemicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) as well. A separate article: [[jian_nrf52832]].
 
 ### nRFMicro
 
