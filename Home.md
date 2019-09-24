@@ -19,7 +19,7 @@ Jian-like layout for the Corne keyboard
 My nRF52 firmware for the Jian wireless keyboard and nRFMicro
 
 ### [[jian_nrf52832]]
-QMK firmware for [Bluemicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) and other nRF52832-based boards)
+QMK firmware for [Bluemicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) and other nRF52832-based boards
 
 ## References
 
