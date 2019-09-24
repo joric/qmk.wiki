@@ -13,7 +13,7 @@ The software is entirely based on nrf52 fork so all nRFMicro hints apply, except
 
 ### Issues
 
-If there's no radio, try flashing `app_valid_setting_apply_nRF52832.hex`, here it's full content:
+If there's no radio, try flashing `app_valid_setting_apply_nRF52832.hex`, here its full content:
 ```
 :020000040007F3
 :10F000000100000000000000FE000000FFFFFFFF05
