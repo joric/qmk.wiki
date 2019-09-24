@@ -1,4 +1,4 @@
-Jian-Like layout for the Jorne keyboard for the Pro Micro. For the nRFMicro version see [[crkbd_ble]].
+Jian-Like layout for the Jorne keyboard for Pro Micro. For the nRFMicro version see [[crkbd_ble]].
 
 ## Hardware
 
