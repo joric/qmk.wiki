@@ -78,10 +78,6 @@ Note I did not reroute the whole board, just autorouted a few new traces and it 
 
 More pictures: https://imgur.com/a/T2GXaLw
 
-## Video
-
-[![](http://img.youtube.com/vi/JKPftgYVeUQ/0.jpg)](https://youtu.be/JKPftgYVeUQ)
-
 ## Archive
 
 ### Jorne Classic 2.0
