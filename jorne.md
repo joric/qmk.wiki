@@ -74,8 +74,6 @@ Note I did not reroute the whole board, just autorouted a few new traces and it 
 
 ![](https://i.imgur.com/riiHjx8.jpg)
 
-![](https://i.imgur.com/X4Zzvgg.jpg)
-
 ![](https://i.imgur.com/82Dx6WD.jpg)
 
 More pictures: https://imgur.com/a/T2GXaLw
