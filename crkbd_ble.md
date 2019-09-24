@@ -6,28 +6,6 @@ Hardware repository:
 
 * https://github.com/joric/crkbd/tree/jorne
 
-### Pro Micro
-
-Tested and working.
-
-* https://github.com/joric/qmk_firmware/tree/joric-crkbd/keyboards/crkbd (deprecated)
-
-* https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne (new one)
-
-Use `make crkbd:joric` or `make crkbd:jorne` to build my layout.
-
-You may use portions of the original Jian firmware to transfer Jian layout to the Jorne:
-
-* https://github.com/joric/qmk_firmware/tree/joric-jian/keyboards/jian
-
-You just need to update the matrix layout to include an extra key (ROW3/COL0).
-
-### Pro Mini
-
-Trying to use Pro Mini for the slave half. Currently does not work (wrong pinout?)
-
-* https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd
-
 ### nRFMicro
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble
