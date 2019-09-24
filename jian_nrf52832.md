@@ -11,7 +11,7 @@ Same as with nRFMicro (I used SWD programmer):
 
 ### Issues
 
-If there's no radio, try flashing `app_valid_setting_apply_nRF52832.hex`, here it is:
+If there's no radio, try flashing `app_valid_setting_apply_nRF52832.hex`, here it's full content:
 ```
 :020000040007F3
 :10F000000100000000000000FE000000FFFFFFFF05
