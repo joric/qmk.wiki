@@ -41,6 +41,7 @@ Use combined trackable shipping whether it is possible, it is much faster and mo
 	5 half-sets (15x20cm) cost maybe $20 (they only ship in multiple of 5).
 	Got 3mm black translucent acrylic (2025) after emailing. Elecrow also does SS and other metals, just have to ask them for a custom quote.
         Full Lily58 case (2 top plates/2 bottom plates) in black opaque acrylic (502) quoted $9 (plus $4 shipping).
+        They also cut 1.5mm stainless steel.
 
 * [GDCTECH Store](https://www.aliexpress.com/item/32966756953.html) on Aliexpress cuts 1.5mm carbon
 	($67 including shipping for the 40x50cm sheet)
