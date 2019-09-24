@@ -5,9 +5,11 @@ Works with [Bluemicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) and
 
 ### Uploading
 
-Same as with nRFMicro (I used SWD programmer), except there's no USB so you'd need to upload userspace firmware via SWD as well (the process is the same as with the bootloader). Please refer to this article for details:
+Same as with nRFMicro (I used SWD programmer), please refer to this article for details:
 
 * https://github.com/joric/nrfmicro/wiki/Software
+
+The software is entirely based on nrf52 fork so all nRFMicro hints apply (except there's no USB so you'd need to upload userspace firmware via SWD as well).
 
 ### Issues
 
