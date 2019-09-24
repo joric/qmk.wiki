@@ -1,7 +1,5 @@
 Jian-Like layout for the Jorne keyboard for nRFMicro. For the Pro Micro version see [[jorne]].
 
-## Firmware
-
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble
 
 Prebuilt binaries:
