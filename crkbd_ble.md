@@ -1,4 +1,4 @@
-For the Pro Micro version see the separate article: [[jorne]].
+For the Pro Micro version see [[jorne]].
 
 ## nRFMicro firmware
 
