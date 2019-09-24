@@ -36,17 +36,23 @@ Use combined trackable shipping whether it is possible, it is much faster and mo
 
 ## Laser cutting services
 
-* [Elecrow](https://www.elecrow.com) cuts acrylic glass for cheap. You use this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html OR email at support@elecrow.com and ask for a quote.
-        Ordered [5 full sets](https://i.imgur.com/T2h6KQt.jpg) (20x30cm) for $35 (including shipping),
-	5 half-sets (15x20cm) cost maybe $20 (they only ship in multiple of 5).
-	Got 3mm black translucent acrylic (2025) after emailing. Elecrow also does SS and other metals, just have to ask them for a custom quote.
-        Full Lily58 case (2 top plates/2 bottom plates) in black opaque acrylic (502) quoted $9 (plus $4 shipping).
-        They also cut 1.5mm stainless steel.
+### [Elecrow](https://www.elecrow.com)
 
-* [GDCTECH Store](https://www.aliexpress.com/item/32966756953.html) on Aliexpress cuts 1.5mm carbon
-	($67 including shipping for the 40x50cm sheet)
-* [Laserboost](https://laserboost.com) wants about 40 EUR for steel and 60 EUR for aluminum for the 12x35cm sheet
-	(plus 14 EUR shipping)
+Cuts acrylic glass for cheap. You use this form:
+
+* https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html OR email at support@elecrow.com and ask for a quote.
+
+* Ordered [5 full sets](https://i.imgur.com/T2h6KQt.jpg) (20x30cm) for $35 (including shipping).
+* 5 half-sets (15x20cm) cost maybe $20 (they only ship in multiple of 5).
+* Got 3mm black translucent acrylic (2025) after emailing.
+* Elecrow also does stainless steel and other metals, just have to ask them for a custom quote.
+* Full Lily58 case (2 top plates/2 bottom plates) in black opaque acrylic (502) quoted $9 (plus $4 shipping)
+
+### [GDCTECH Store](https://www.aliexpress.com/item/32966756953.html) at Aliexpress
+* Cuts 1.5mm carbon ($67 including shipping for the 40x50cm sheet)
+
+### [Laserboost](https://laserboost.com)
+* Wants about 40 EUR for steel and 60 EUR for aluminum for the 12x35cm sheet (plus 14 EUR shipping)
 
 ## Modification
 
