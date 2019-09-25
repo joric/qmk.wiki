@@ -12,10 +12,6 @@ Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists
 (also see the origial [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f))
 also [experimental branch](https://github.com/joric/qmk_firmware/tree/joric-crkbd/keyboards/crkbd/keymaps/joric) (deprecated).
 
-## Hardware
-
-* https://github.com/joric/crkbd/tree/jorne
-
 ## Bill of Materials
 
 Use combined trackable shipping whether it is possible, it is much faster and more reliable than economy shipping.
