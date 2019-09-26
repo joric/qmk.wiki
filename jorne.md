@@ -1,7 +1,7 @@
 Jian-Like layout for the Jorne keyboard (Pro Micro version). For nRFMicro firmware see [[crkbd_ble]].
 
-* https://github.com/joric/crkbd/tree/jorne (Hardware)
-* https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne (Firmware)
+* https://github.com/joric/crkbd/tree/jorne (hardware)
+* https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne (layout)
 
 Build as `make crkbd:jorne`. Compatible with [stock Corne firmware](https://github.com/qmk/qmk_firmware/tree/master/keyboards/crkbd).
 Extra key can be snapped off. [Bluetooth firmware version](https://github.com/joric/qmk_firmware/wiki/crkbd_ble) in progress.
