@@ -12,7 +12,8 @@ Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists
 (also see the origial [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f))
 also experimental branch (deprecated) where I'm trying out RGB matrix effects (it's beta feature so far):
 
-* https://github.com/joric/qmk_firmware/tree/joric-crkbd/keyboards/crkbd/keymaps/joric
+* https://github.com/joric/qmk_firmware/tree/joric-crkbd/keyboards/crkbd/keymaps/joric (RGB matrix layout)
+* https://github.com/joric/qmk_firmware/blob/joric-crkbd/keyboards/crkbd/rev1/rev1.c (jorne RGB matrix)
 
 ## Bill of Materials
 
