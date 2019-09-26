@@ -1,4 +1,4 @@
-Jian-Like firmware for the Jorne keyboard for nRFMicro. For the Pro Micro version see [[jorne]].
+nRFMicro firmware for the Jorne keyboard. For the Pro Micro version see [[jorne]].
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble
 
