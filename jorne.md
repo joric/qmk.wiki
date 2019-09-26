@@ -1,4 +1,4 @@
-Jian-Like layout for the Jorne keyboard (Pro Micro version). For the nRFMicro version see [[crkbd_ble]].
+Jian-Like layout for the Jorne keyboard (Pro Micro version). For nRFMicro firmware see [[crkbd_ble]].
 
 * https://github.com/joric/crkbd/tree/jorne (Hardware)
 * https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne (Firmware)
