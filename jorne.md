@@ -9,8 +9,11 @@ Extra key can be snapped off. [Bluetooth firmware version](https://github.com/jo
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a?4)
 
 Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
-(also see the origial [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f))
-also experimental branch (deprecated) where I'm trying out RGB matrix effects (the latter file):
+(also see the origial [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
+
+### RGB matrix
+
+There is experimental branch (deprecated) where I'm trying out RGB matrix effects (the latter file):
 
 * https://github.com/joric/qmk_firmware/tree/joric-crkbd/keyboards/crkbd/keymaps/joric
 * https://github.com/joric/qmk_firmware/blob/joric-crkbd/keyboards/crkbd/rev1/rev1.c
