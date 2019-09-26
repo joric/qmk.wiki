@@ -1,6 +1,6 @@
 Welcome to the Joric's own QMK branches wiki!
 
-Most branches are derived from nrf52 fork started by sekigon. See building instructions here:
+wireless keyboards branches are mostly derived from nrf52 fork by sekigon. See building instructions here:
 
 * https://github.com/joric/nrfmicro/wiki/Software
 
