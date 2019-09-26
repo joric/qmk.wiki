@@ -13,8 +13,9 @@ Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists
 
 ### RGB matrix
 
-There is experimental branch (deprecated) where I'm trying out RGB matrix effects (the latter file):
+There is [experimental branch](https://github.com/joric/qmk_firmware/tree/joric-crkbd/) (deprecated) where I'm trying out RGB matrix (the latter file):
 
+* https://github.com/qmk/qmk_firmware/pull/5998 (follow the updates)
 * https://github.com/joric/qmk_firmware/tree/joric-crkbd/keyboards/crkbd/keymaps/joric
 * https://github.com/joric/qmk_firmware/blob/joric-crkbd/keyboards/crkbd/rev1/rev1.c
 
