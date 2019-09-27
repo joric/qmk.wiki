@@ -51,7 +51,7 @@ Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote).
 
 ### [AllPCB](https://www.allpcb.com/online_pcb_quote.html)
 
-* Cuts aluminum PCBs for cheap ([$1.7 a piece](https://i.imgur.com/iHIoq3L.jpg) plus shippping). Read [details](https://www.allpcb.com/pcb/aluminum_substrate.html) about aluminum PCBs.
+* Cuts aluminum PCBs for cheap ([$1.7 a pcs](https://i.imgur.com/iHIoq3L.jpg) plus shippping). [Read more](https://www.allpcb.com/pcb/aluminum_substrate.html) about aluminum PCBs.
 
 ### [GDCTECH Store at Aliexpress](https://www.aliexpress.com/item/32966756953.html)
 * Cuts 1.5mm carbon, $67 including shipping for 40x50cm sheet
