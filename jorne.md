@@ -46,7 +46,7 @@ Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote).
 * Ordered [5 sets](https://i.imgur.com/T2h6KQt.jpg) (20x30cm) for $35 (including shipping) in 3mm grey tinted acrylic (2025)
 * 5 half-sets (15x20cm) would probably cost ~$20 with shipping (they ship in multiple of 5)
 * You use also try this form: https://www.elecrow.com/5pcs-acrylic-laser-cutting-service.html
-* Elecrow cuts SS and other metals but it's expensive ([$125 for steel](https://i.imgur.com/1un6vrP.jpg), [$90 for aluminum](https://i.imgur.com/nekHJft.jpg))
+* Elecrow cuts SS and other metals but it's expensive ([$125](https://i.imgur.com/1un6vrP.jpg) for steel, [$90](https://i.imgur.com/nekHJft.jpg) for aluminum)
 * Full Lily58 case (2 sets of plates) in black opaque acrylic (502) quoted $9 (plus $4 shipping)
 
 ### [GDCTECH Store at Aliexpress](https://www.aliexpress.com/item/32966756953.html)
