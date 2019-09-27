@@ -31,13 +31,11 @@ Use combined trackable shipping whether it is possible, it is much faster and mo
 * [(Optional) 3.5mm pin headers](https://www.aliexpress.com/item/32888288845.html) to hotswap OLED and Pro Micros
 * [(Optional) 3mm bumpons](https://www.aliexpress.com/item/32912066603.html) (black), [another ones](https://www.aliexpress.com/item/32680543746.html) (clear)
 
-## PCB Manufacturers
+## PCB Manufacturers and laser cutting services
 
 ### [JLCPCB.com](https://jlcpcb.com)
 * New users get $8 coupon, 5 black matte 50x150mm PCBs costed $9.88 including shipping
 * Since summer 2019 new users get two separate $5 shipping coupons (can't be combined)
-
-## Laser cutting services
 
 ### [Elecrow](https://www.elecrow.com)
 
