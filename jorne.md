@@ -181,6 +181,7 @@ This is plate precisely the same as from the top-bottom above, but with 14mm cut
 * QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
 * QMK Tutorial: https://github.com/alonswartz/trackpoint
 * T40/T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html
+* T60 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
 * X60/X61/X61S keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
 * X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
 
