@@ -171,6 +171,15 @@ This is plate precisely the same as from the top-bottom above, but with 14mm cut
 * [top-bottom-jorne-plate.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne-plate.dxf)
 * [top-bottom-jorne-plate.png](images/top-bottom-jorne-plate.png)
 
+## TODO
+
+### Trackpoint
+
+* https://deskthority.net/wiki/TrackPoint_Hardware
+* X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
+* X60 keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
+* T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html
+
 ## References
 
 * https://github.com/foostan/crkbd
