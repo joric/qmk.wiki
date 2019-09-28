@@ -50,8 +50,8 @@ Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote).
 ### [AllPCB](https://www.allpcb.com/online_pcb_quote.html)
 
 * Makes aluminum PCBs for cheap ([$1.7 a pcs](https://i.imgur.com/iHIoq3L.jpg) plus shippping). Read more about aluminum PCBs here: https://www.allpcb.com/pcb/aluminum_substrate.html
-(they are 1.5mm aluminum + 0.1mm dielectric + copper layer + solder mask, so they're not really reversible).
-It's actually [the very same](https://i.imgur.com/wSkKd1G.jpg) material [keeb.io](https://keeb.io/) used in [nyquist plates](https://keeb.io/collections/cases-plates/products/stainless-steel-nyquist-plates).
+(they are 1.5mm aluminum + 0.1mm dielectric layer + copper layer + solder mask, so they're not really reversible).
+It's [the very same](https://i.imgur.com/wSkKd1G.jpg) material [keeb.io](https://keeb.io/) used in [nyquist plates](https://keeb.io/collections/cases-plates/products/stainless-steel-nyquist-plates).
 AllPCB also have a daughter company that cuts acrylic: https://www.jrpanel.com/panel/acrylicbuy/ but it's not cheap.
 
 ### [GDCTECH Store at Aliexpress](https://www.aliexpress.com/item/32966756953.html)
