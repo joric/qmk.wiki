@@ -175,10 +175,11 @@ This is plate precisely the same as from the top-bottom above, but with 14mm cut
 
 ### Trackpoint
 
-* https://deskthority.net/wiki/TrackPoint_Hardware
+* Deskthority https://deskthority.net/wiki/TrackPoint_Hardware
+* T400 mod: https://deskthority.net/viewtopic.php?f=7&t=7678
+* T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html
 * X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
 * X60 keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
-* T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html
 
 ## References
 
