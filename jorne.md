@@ -179,7 +179,7 @@ This is plate precisely the same as from the top-bottom above, but with 14mm cut
 * Deskthority thread: https://geekhack.org/index.php?topic=8971.msg160313#msg160313
 * QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
 * QMK Tutorial: https://github.com/alonswartz/trackpoint
-* T400 trackpoint: https://deskthority.net/viewtopic.php?f=7&t=7678
+* T40/T41/T400 trackpoint: https://deskthority.net/viewtopic.php?f=7&t=7678
 * X60 trackpoint: https://geekhack.org/index.php?topic=8971.0
 * T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html
 * X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
