@@ -1,8 +1,8 @@
 Welcome to the Joric's own QMK branches wiki!
 
-nRFMicro wiki is here:
+Also see nRFMicro wiki about building nRF52 fork and bootloader:
 
-* https://github.com/joric/nrfmicro/wiki/Software (nRF52 fork and bootloader)
+* https://github.com/joric/nrfmicro/wiki/Software
 
 ## Notable branches
 
