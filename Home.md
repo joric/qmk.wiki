@@ -1,6 +1,6 @@
 Welcome to the Joric's own QMK branches wiki!
 
-nRFMicro wiki is here:
+nRFMicro hardware wiki is here:
 
 * https://github.com/joric/nrfmicro/wiki/
 
