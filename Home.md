@@ -1,6 +1,6 @@
 Welcome to the Joric's own QMK branches wiki!
 
-Wireless keyboards are mostly derived from nrf52 fork by sekigon. See building instructions here:
+nRFMicro wiki is here:
 
 * https://github.com/joric/nrfmicro/wiki/Software
 
