@@ -2,7 +2,7 @@ Welcome to the Joric's own QMK branches wiki!
 
 nRFMicro wiki is here:
 
-* https://github.com/joric/nrfmicro/wiki/Software
+* https://github.com/joric/nrfmicro/wiki/
 
 ## Notable branches
 
