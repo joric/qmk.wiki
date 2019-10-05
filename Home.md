@@ -13,7 +13,7 @@ Modified sekigon's nrf52 fork for low-memory boards such as YJ-14015 used in Mit
 My take on running a keyboard extender on a Pro Mini instead of Pro Micro
 
 ### [[jorne]]
-Jian-like layout for the Corne keyboard
+Jian-like layout for the Corne keyboard and a regular Pro Micro
 
 ### [[jian_ble]]
 QMK wireless firmware for the Jian wireless keyboard and [nRFMicro](https://github.com/joric/nrfmicro)
