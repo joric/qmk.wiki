@@ -175,7 +175,15 @@ This is plate precisely the same as from the top-bottom above, but with 14mm cut
 
 ### Trackpoint
 
+It's better to buy R40/T40 trackpoint because it's much smaller (about 18x25mm, smaller than Pro Micro, while T400 is 30x30 mm)
+
+#### T60/T400 trackpoint
 ![](https://i.imgur.com/MUnfFl2.jpg)
+
+#### T40/R40 trackpoint
+![](https://deskthority.net/wiki/images/thumb/2/25/T40-Pinout.png/800px-T40-Pinout.png)
+
+![](https://i.imgur.com/8v4TxZN.jpg)
 
 * Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
 * T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
