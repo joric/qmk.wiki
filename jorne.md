@@ -183,6 +183,7 @@ R40 is about 18x25mm (smaller than Pro Micro), T400 is 30x30 mm.
 ![](https://i.imgur.com/MUnfFl2.jpg)
 
 #### T40/R40 trackpoint
+![](https://deskthority.net/wiki/images/d/dc/R40_front.JPG)
 ![](https://deskthority.net/wiki/images/thumb/2/25/T40-Pinout.png/800px-T40-Pinout.png)
 
 ![](https://i.imgur.com/8v4TxZN.jpg)
