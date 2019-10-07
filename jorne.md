@@ -196,6 +196,7 @@ R40 is about 18x25mm (smaller than Pro Micro), T400 is 30x30 mm.
 * T60/T400 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
 * X60/X61 keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
 * X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
+* T40/R40 keyboard ($17.99) https://www.aliexpress.com/item/32827348727.html
 
 ## References
 
