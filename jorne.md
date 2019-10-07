@@ -188,11 +188,16 @@ R40 is about 18x25mm (smaller than Pro Micro), T400 is 30x30 mm.
 ![](https://i.imgur.com/UmrUBVF.jpg)
 ![](https://deskthority.net/wiki/images/thumb/b/b9/Pinout-trackpoint-LVMV.JPG/600px-Pinout-trackpoint-LVMV.JPG)
 
+#### Docs
+
 * Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
 * T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
 * X60 geekhack thread: https://geekhack.org/index.php?topic=8971
-* QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
-* QMK Tutorial: https://github.com/alonswartz/trackpoint
+* QMK Support: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
+* QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
+
+#### Prices
+
 * T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html * got this one
 * T60/T400 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
 * X60/X61 keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
