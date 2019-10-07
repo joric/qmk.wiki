@@ -139,7 +139,7 @@ I suggest you remove the slot between the 2 boards.
 I had to remove miling slot between two different "designs" as stated here: https://support.jlcpcb.com/article/49-pcb-panelization.
 They suggest then to use something sharp to cut a groove and break the daughter board off.
 
-**Upd:** Apparently that was not enough, I'm still getting "suspended". **DO NOT ORDER** combined "designs" on JLCPCB, you will lose your coupons on cancelled orders.
+**Upd:** Apparently that was not enough, I'm still getting "suspended". **DO NOT ORDER** combined "designs" on JLCPCB, you will lose your coupons on cancelled orders. ALLPCB might be okay though, they don't give a shit about "designs".
 
 ### Ponoko
 
