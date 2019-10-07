@@ -179,6 +179,14 @@ It's better to buy R40/T40 trackpoint because it's much smaller (though more exp
 
 T40 is about 18x25mm (smaller than Pro Micro), T400 is 30x30 mm.
 
+#### Docs
+
+* Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
+* T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
+* X60 geekhack thread: https://geekhack.org/index.php?topic=8971
+* QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
+* QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
+
 #### T40/R40 trackpoint
 ![](https://deskthority.net/wiki/images/d/dc/R40_front.JPG)
 ![](https://deskthority.net/wiki/images/thumb/2/25/T40-Pinout.png/800px-T40-Pinout.png)
@@ -187,14 +195,6 @@ T40 is about 18x25mm (smaller than Pro Micro), T400 is 30x30 mm.
 ![](https://i.imgur.com/MUnfFl2.jpg)
 ![](https://i.imgur.com/UmrUBVF.jpg)
 ![](https://deskthority.net/wiki/images/thumb/b/b9/Pinout-trackpoint-LVMV.JPG/600px-Pinout-trackpoint-LVMV.JPG)
-
-#### Docs
-
-* Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
-* T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
-* X60 geekhack thread: https://geekhack.org/index.php?topic=8971
-* QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
-* QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
 
 #### Prices
 
