@@ -193,7 +193,7 @@ R40 is about 18x25mm (smaller than Pro Micro), T400 is 30x30 mm.
 * Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
 * T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
 * X60 geekhack thread: https://geekhack.org/index.php?topic=8971
-* QMK Support: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
+* QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
 * QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
 
 #### Prices
