@@ -185,7 +185,7 @@ R40 is about 18x25mm (smaller than Pro Micro), T400 is 30x30 mm.
 
 #### T60/T400 trackpoint
 ![](https://i.imgur.com/MUnfFl2.jpg)
-![](https://i.imgur.com/8v4TxZN.jpg)
+![](https://i.imgur.com/UmrUBVF.jpg)
 
 * Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
 * T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
