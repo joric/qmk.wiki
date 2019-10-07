@@ -175,7 +175,7 @@ This is plate precisely the same as from the top-bottom above, but with 14mm cut
 
 ### Trackpoint
 
-![](https://i.imgur.com/FWJgKJO.jpg)
+![](https://i.imgur.com/MUnfFl2.jpg)
 
 * Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
 * T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
