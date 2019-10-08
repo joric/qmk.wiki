@@ -151,6 +151,8 @@ Mind that hotswap version needs 1.5mm plate or switches won't snap. I like the l
 
 ## Archived case files
 
+In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (and other) formats:
+
 * Simple case:
 [top-bottom-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne.ai)
 | [top-bottom-jorne.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne.dxf)
