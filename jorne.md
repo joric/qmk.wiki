@@ -213,10 +213,10 @@ config.h:
 ```
 
 ps2_mouse.c:
-```
-...cpp
+```cpp
     mouse_report->y = -mouse_report->y;
 #endif
+
 #ifdef PS2_MOUSE_SWAP_XY
     uint8_t tmp = mouse_report->x;
     mouse_report->x = mouse_report->y;
