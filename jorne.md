@@ -170,7 +170,7 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 
 ### Trackpoint
 
-It's better to buy R40/T40 trackpoint because it's much smaller (though more expensive).
+It's better to buy R40/T40 trackpoint than T400 because it's much smaller (though more expensive).
 T40 trackpoint is about 18x25mm (smaller than Pro Micro), T400 trackpoint is 30x30 mm.
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
 
