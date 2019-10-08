@@ -172,6 +172,22 @@ It's better to buy R40/T40 trackpoint than T400 because it's much smaller (thoug
 T40 trackpoint is about 18x25mm (smaller than Pro Micro), T400 trackpoint is 30x30 mm.
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
 
+#### Docs
+
+* Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
+* T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
+* X60 geekhack thread: https://geekhack.org/index.php?topic=8971
+* QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
+* QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
+
+#### Prices
+
+* T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html * got this one
+* T60/T400 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
+* X60/X61 keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
+* X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
+* T40/R40 keyboard ($17.99) https://www.aliexpress.com/item/32827348727.html
+
 rules.mk:
 ```
 PS2_MOUSE_ENABLE = yes
@@ -209,22 +225,6 @@ ps2_mouse.c:
 ```
 ![](https://i.imgur.com/O1XTOhJ.jpg)
 ![](https://i.imgur.com/fCigSY8.jpg)
-
-#### Docs
-
-* Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
-* T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
-* X60 geekhack thread: https://geekhack.org/index.php?topic=8971
-* QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
-* QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
-
-#### Prices
-
-* T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html * got this one
-* T60/T400 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
-* X60/X61 keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
-* X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
-* T40/R40 keyboard ($17.99) https://www.aliexpress.com/item/32827348727.html
 
 ## References
 
