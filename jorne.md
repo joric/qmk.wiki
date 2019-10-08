@@ -190,13 +190,13 @@ BTN pins are input only (for ps2), you don't need them because you can redefine 
 * T40/R40 keyboard ($17.99) https://www.aliexpress.com/item/32827348727.html
 
 rules.mk:
-```
+```conf
 PS2_MOUSE_ENABLE = yes
 PS2_USE_BUSYWAIT = yes
 ```
 
 config.h:
-```
+```cpp
 #ifdef PS2_USE_BUSYWAIT
 #   define PS2_CLOCK_PORT  PORTD
 #   define PS2_CLOCK_PIN   PIND
@@ -214,7 +214,7 @@ config.h:
 
 ps2_mouse.c:
 ```
-...
+...cpp
     mouse_report->y = -mouse_report->y;
 #endif
 #ifdef PS2_MOUSE_SWAP_XY
