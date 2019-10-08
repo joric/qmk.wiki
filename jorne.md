@@ -169,6 +169,7 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 ## Trackpoint
 
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
+BTN pins are input only (for ps2), you don't need them because you can redefine mouse keys.
 
 #### Docs
 
