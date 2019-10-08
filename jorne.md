@@ -207,12 +207,8 @@ ps2_mouse.c:
 #endif
 }
 ```
-
-![](https://camo.githubusercontent.com/b0074246a955bdfdeecf2fc4f16a0fcfb75462b5/68747470733a2f2f692e696d6775722e636f6d2f386768473255382e706e67)
-
-(picture from https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint)
-
-![](https://i.imgur.com/fkfG3qU.jpg)
+![](https://i.imgur.com/O1XTOhJ.jpg)
+![](https://i.imgur.com/fCigSY8.jpg)
 
 #### Docs
 
@@ -221,15 +217,6 @@ ps2_mouse.c:
 * X60 geekhack thread: https://geekhack.org/index.php?topic=8971
 * QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
 * QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
-
-#### T40/R40 trackpoint
-![](https://deskthority.net/wiki/images/d/dc/R40_front.JPG)
-![](https://deskthority.net/wiki/images/thumb/2/25/T40-Pinout.png/800px-T40-Pinout.png)
-
-#### T60/T400 trackpoint
-![](https://i.imgur.com/MUnfFl2.jpg)
-![](https://i.imgur.com/UmrUBVF.jpg)
-![](https://deskthority.net/wiki/images/thumb/b/b9/Pinout-trackpoint-LVMV.JPG/600px-Pinout-trackpoint-LVMV.JPG)
 
 #### Prices
 
