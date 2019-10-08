@@ -178,6 +178,8 @@ You only need 4 wires, so it can work as a drop-in module replacement for the OL
 
 ![](https://camo.githubusercontent.com/b0074246a955bdfdeecf2fc4f16a0fcfb75462b5/68747470733a2f2f692e696d6775722e636f6d2f386768473255382e706e67)
 
+(picture from https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint)
+
 #### Docs
 
 * Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
