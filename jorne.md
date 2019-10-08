@@ -168,10 +168,6 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 
 ## Trackpoint
 
-It's better to buy R40/T40 trackpoint than T400 because it's much smaller (though more expensive).
-T40 trackpoint is about 18x25mm (smaller than Pro Micro), T400 trackpoint is 30x30 mm.
-You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
-
 #### Docs
 
 * Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
@@ -225,6 +221,14 @@ ps2_mouse.c:
 ```
 ![](https://i.imgur.com/O1XTOhJ.jpg)
 ![](https://i.imgur.com/fCigSY8.jpg)
+
+Better buy T40/R40 trackpoint, it looks like that:
+
+![](https://deskthority.net/wiki/images/thumb/0/02/R40_back.JPG/400px-R40_back.JPG)
+
+R40/T40 trackpoint is much smaller than T400 (though more expensive).
+T40 trackpoint is about 18x25mm (smaller than Pro Micro), T400 trackpoint is 30x30 mm.
+You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
 
 ## References
 
