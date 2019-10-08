@@ -224,12 +224,10 @@ ps2_mouse.c:
 ![](https://i.imgur.com/O1XTOhJ.jpg)
 ![](https://i.imgur.com/fCigSY8.jpg)
 
-Better buy T40/R40 trackpoint, it looks like this:
+Better buy T40/R40 trackpoint, it is much smaller than T400 (though more expensive).
 
-![](https://deskthority.net/wiki/images/d/dc/R40_front.JPG)
-![](https://deskthority.net/wiki/images/0/02/R40_back.JPG)
+![](https://i.imgur.com/vdcDuaO.png)
 
-R40/T40 trackpoint is much smaller than T400 (though more expensive).
 T40 trackpoint is about 18x25mm (smaller than Pro Micro), T400 trackpoint is 30x30 mm.
 
 ## References
