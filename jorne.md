@@ -166,13 +166,47 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 | [top-bottom-jorne-plate.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne-plate.dxf)
 | [top-bottom-jorne-plate.png](images/top-bottom-jorne-plate.png)
 
-## TODO
-
-### Trackpoint
+## Trackpoint
 
 It's better to buy R40/T40 trackpoint than T400 because it's much smaller (though more expensive).
 T40 trackpoint is about 18x25mm (smaller than Pro Micro), T400 trackpoint is 30x30 mm.
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
+
+rules.mk:
+```
+PS2_MOUSE_ENABLE = yes
+PS2_USE_BUSYWAIT = yes
+```
+
+config.h:
+```
+#ifdef PS2_USE_BUSYWAIT
+#   define PS2_CLOCK_PORT  PORTD
+#   define PS2_CLOCK_PIN   PIND
+#   define PS2_CLOCK_DDR   DDRD
+#   define PS2_CLOCK_BIT   0
+#   define PS2_DATA_PORT   PORTD
+#   define PS2_DATA_PIN    PIND
+#   define PS2_DATA_DDR    DDRD
+#   define PS2_DATA_BIT    1
+#endif
+
+#define PS2_MOUSE_INVERT_Y
+#define PS2_MOUSE_SWAP_XY //needs patched ps2_mouse.c
+```
+
+ps2_mouse.c:
+```
+...
+    mouse_report->y = -mouse_report->y;
+#endif
+#ifdef PS2_MOUSE_SWAP_XY
+    uint8_t tmp = mouse_report->x;
+    mouse_report->x = mouse_report->y;
+    mouse_report->y = tmp;
+#endif
+}
+```
 
 ![](https://camo.githubusercontent.com/b0074246a955bdfdeecf2fc4f16a0fcfb75462b5/68747470733a2f2f692e696d6775722e636f6d2f386768473255382e706e67)
 
