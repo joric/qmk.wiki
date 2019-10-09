@@ -106,7 +106,7 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (pins are input on
 
 ![](https://i.imgur.com/iw6b7HX.jpg)
 
-The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it doesn't really matter.
+4.7K pull up resistors can be emulated in software. The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it doesn't really matter. The capacitor and 100K resistor circuit is for resetting the board on power on.
 
 ![](https://i.imgur.com/uKDKTnR.png)
 
