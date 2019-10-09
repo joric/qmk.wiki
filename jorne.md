@@ -106,7 +106,7 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (pins are input on
 
 ![](https://i.imgur.com/iw6b7HX.jpg)
 
-The 2.2 uF capacitor can be replaced with 10 uF if needed, it doesn't really matter, anything is ok.
+The 2.2 uF capacitor can be replaced with larger capacity (10 uF) if needed, it doesn't really matter.
 
 ![](https://i.imgur.com/uKDKTnR.png)
 
