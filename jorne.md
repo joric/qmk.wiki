@@ -171,6 +171,14 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
 BTN pins are input only (for ps2), you don't need them because you can redefine mouse keys.
 
+![](https://i.imgur.com/D256KaW.jpg)
+
+Better buy T40/R40 trackpoint, it is much smaller than T400 (though more expensive).
+
+![](https://i.imgur.com/uKDKTnR.png)
+
+T40 trackpoint is about 18x25mm (smaller than Pro Micro), T400 trackpoint is 30x30 mm.
+
 ![](https://i.imgur.com/O1XTOhJ.jpg)
 
 #### Docs
@@ -223,13 +231,6 @@ static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report)
 #endif
 }
 ```
-![](https://i.imgur.com/vaocAu6.jpg)
-
-Better buy T40/R40 trackpoint, it is much smaller than T400 (though more expensive).
-
-![](https://i.imgur.com/uKDKTnR.png)
-
-T40 trackpoint is about 18x25mm (smaller than Pro Micro), T400 trackpoint is 30x30 mm.
 
 ## References
 
