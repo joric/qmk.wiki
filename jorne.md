@@ -123,6 +123,8 @@ PS2_USE_BUSYWAIT = yes
 
 config.h:
 ```cpp
+//#define SSD1306OLED // no display (in favor of trackpoint)
+
 #ifdef PS2_USE_BUSYWAIT
 #   define PS2_CLOCK_PORT  PORTD
 #   define PS2_CLOCK_PIN   PIND
