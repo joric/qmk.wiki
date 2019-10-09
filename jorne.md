@@ -87,7 +87,7 @@ More pictures: https://imgur.com/a/T2GXaLw
 ## Trackpoint
 
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
-BTN pins are input only (for ps2), you don't need them because you can redefine mouse keys.
+Buttons do not matter (they are are input only for PS/2), just redefine mouse keys in layout.
 
 ![](https://i.imgur.com/iw6b7HX.jpg)
 
