@@ -34,8 +34,8 @@ Use combined trackable shipping if it's the same seller, it is much faster and m
 ## PCB Manufacturers and laser cutting services
 
 ### [JLCPCB.com](https://jlcpcb.com)
-* New users get $8 coupon, 5 black matte 50x150mm PCBs costed $9.88 including shipping
-* Since summer 2019 new users get two separate $5 shipping coupons (can't be combined)
+* New users were getting $8 coupon, 5 black matte 50x150mm PCBs costed $9.88 including shipping
+(since 2019 new users get two separate $5 shipping coupons that can't be combined)
 
 ### [Elecrow](https://www.elecrow.com)
 
