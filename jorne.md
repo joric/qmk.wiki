@@ -184,8 +184,8 @@ It's impossible to distinguish those 2 (or 4?) separate designs automatically,
 so I assume human factor, the auditor is just trying to earn some money for the company.
 
 So far I've cancelled the order and refunded the money (order Y7-2675244A).
-I'm not going to reorder two bords separately so your auditor just've lost a bunch of money
-instead of saving them.
+I'm not going to reorder two bords separately so your auditor just've lost a bunch
+of money instead of saving them.
 
 Could you please tell me how to place those boards properly to pass the audit?
 I wouldn't really like to cut the boards with scissors or something,
