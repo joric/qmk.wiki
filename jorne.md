@@ -93,16 +93,11 @@ You only need 4 wires, so it can work as a drop-in module replacement for the OL
 
 There are no mouse buttons/gestures on the Lenovo trackpoints (pins are input only, for PS/2), so just define mouse keys in your layout.
 
-#### Docs
-
 * Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
 * T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
 * X60 geekhack thread: https://geekhack.org/index.php?topic=8971
 * QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
 * QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
-
-#### Prices
-
 * T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html * got this one
 * T60/T400 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
 * X60/X61 keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
@@ -111,10 +106,11 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (pins are input on
 
 ![](https://i.imgur.com/iw6b7HX.jpg)
 
-Better buy T40/R40 trackpoint, it is much smaller than T400 (though more expensive).
+The 2.2 uF capacitor can be replaced with 10 uF if needed, it doesn't really matter.
 
 ![](https://i.imgur.com/uKDKTnR.png)
 
+It's better to buy T40/R40 trackpoint, it is much smaller than T400 (though more expensive).
 T40 trackpoint is about 18x25mm (smaller than Pro Micro), T400 trackpoint is 30x30 mm.
 
 rules.mk:
