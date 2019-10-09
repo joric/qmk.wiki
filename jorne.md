@@ -71,13 +71,13 @@ AllPCB also have a daughter company that cuts acrylic: https://www.jrpanel.com/p
 
 In order to make your own Corne clone, you need to do the following:
 
-* Fix "find segment with an endpoint" error messages on Alt+3 (see https://github.com/foostan/crkbd/pull/21)
-* Fix the schematic to your taste (add an extra key to the free row, add an extra LED to the end of the strip)
-* Press Ctrl+Q to update the PCB (uncheck the "Delete extra footprints" setting)
-* Fix the 1.75u footprint for the autorouting (I moved bottom pads a little bit apart)
-* Export "Specctra DSN" file, run Freerouting and autoroute the board, import Specctra session file
-* Use "Create Corner" for the Zone Outlines, move corners to match the new outline (they autoupdate)
-* Plot with "Use Protel filename extensions", generate drill files with "PTH and NPTH in a single file"
+* Fix "find segment with an endpoint" errors on Alt+3 (https://github.com/foostan/crkbd/pull/21)
+* Fix the schematic (add extra key to the free row, extra LED to the strip)
+* Press Ctrl+Q to update the PCB (uncheck "Delete extra footprints")
+* Fix the 1.75u footprint for the autorouting (move pads a little bit apart)
+* Export "Specctra DSN" file, run Freerouting, import Specctra session file
+* Use "Create Corner" for the Zone Outlines, move corners to match the new outline
+* Plot with "Use Protel filename extensions", drill with "PTH and NPTH in a single file"
 
 Note I did not reroute the whole board, just autorouted a few new traces and it worked.
 
