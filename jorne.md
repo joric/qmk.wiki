@@ -88,7 +88,7 @@ More pictures: https://imgur.com/a/T2GXaLw
 
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
 
-There are no mouse buttons/gestures on the trackpoint (pins are input only, for PS/2), so just re define mouse keys in your layout.
+There are no mouse buttons/gestures on the trackpoint (pins are input only, for PS/2), so just define mouse keys in your layout.
 
 ![](https://i.imgur.com/iw6b7HX.jpg)
 
