@@ -171,13 +171,11 @@ Version 2.0 has been already assembled and checked, everything works fine.
 
 **WARNING** no mounting holes and ground zones in this revision (lost in conversion)! See 2.1 boards in the [hardware repository](https://github.com/joric/crkbd/tree/jorne).
 
-## Embedded nRFMicros
+## JLCPCB Rant
 
 Added two nRFMicro boards to the gerbers, NO other changes.
 
 To merge your boards, start pcbnew by itself without starting the entire KiCad application. Then open one of the .kicad_pcb files. Then, use the "File" - "Append Board" command to bring in another PCB layout, edit edge cuts and plot the gerbers ([picture](https://github.com/joric/crkbd/raw/jorne/images/jorne-cherry-nrfmicro-2.1.png)).
-
-#### JLCPCB WARNING
 
 JLCPCB apparently treats those two as separate designs and asks for additional $24.
 
