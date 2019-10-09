@@ -69,7 +69,7 @@ AllPCB also have a daughter company that cuts acrylic: https://www.jrpanel.com/p
 
 ### [Ponoko](https://make.ponoko.com)
 *  quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)
-(3mm clear acrylic) for [$14.85](https://github.com/joric/crkbd/raw/jorne/images/quote.png) (with free shipping to USA, **shipping to other countries starts from $65**, unfortunately). Have gray translucent acrylic in stock.
+(3mm clear acrylic) for [$14.85](https://github.com/joric/crkbd/raw/jorne/images/quote.png) (with free shipping to USA, **shipping to other countries starts from $65**, unfortunately). They have gray translucent acrylic in stock.
 Mind that hotswap version needs 1.5mm plate or switches won't snap.
 
 
