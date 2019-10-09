@@ -193,6 +193,8 @@ because 1 milled slot doesn't really cost anything and that would be highly illo
 and weird for the users who would try to order those opensourced boards using JLCPCB.
 ```
 
+Their reply:
+
 ```
 from: support@jlcpcb.com
 
