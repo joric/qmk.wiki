@@ -84,6 +84,72 @@ Note I did not reroute the whole board, just autorouted a few new traces and it 
 
 More pictures: https://imgur.com/a/T2GXaLw
 
+## Trackpoint
+
+You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
+BTN pins are input only (for ps2), you don't need them because you can redefine mouse keys.
+
+![](https://i.imgur.com/iw6b7HX.jpg)
+
+Better buy T40/R40 trackpoint, it is much smaller than T400 (though more expensive).
+
+![](https://i.imgur.com/uKDKTnR.png)
+
+T40 trackpoint is about 18x25mm (smaller than Pro Micro), T400 trackpoint is 30x30 mm.
+
+![](https://i.imgur.com/O1XTOhJ.jpg)
+
+#### Docs
+
+* Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
+* T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
+* X60 geekhack thread: https://geekhack.org/index.php?topic=8971
+* QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
+* QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
+
+#### Prices
+
+* T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html * got this one
+* T60/T400 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
+* X60/X61 keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
+* X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
+* T40/R40 keyboard ($17.99) https://www.aliexpress.com/item/32827348727.html
+
+rules.mk:
+```conf
+PS2_MOUSE_ENABLE = yes
+PS2_USE_BUSYWAIT = yes
+```
+
+config.h:
+```cpp
+#ifdef PS2_USE_BUSYWAIT
+#   define PS2_CLOCK_PORT  PORTD
+#   define PS2_CLOCK_PIN   PIND
+#   define PS2_CLOCK_DDR   DDRD
+#   define PS2_CLOCK_BIT   0
+#   define PS2_DATA_PORT   PORTD
+#   define PS2_DATA_PIN    PIND
+#   define PS2_DATA_DDR    DDRD
+#   define PS2_DATA_BIT    1
+#endif
+
+#define PS2_MOUSE_INVERT_Y
+#define PS2_MOUSE_SWAP_XY //needs patched ps2_mouse.c
+```
+
+ps2_mouse.c:
+```cpp
+static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report) {
+...
+#ifdef PS2_MOUSE_SWAP_XY
+    uint8_t tmp = mouse_report->x;
+    mouse_report->x = mouse_report->y;
+    mouse_report->y = tmp;
+#endif
+}
+```
+
 ## Archive
 
 ### Jorne Classic 2.0
@@ -165,72 +231,6 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 [top-bottom-jorne-plate.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne-plate.ai)
 | [top-bottom-jorne-plate.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne-plate.dxf)
 | [top-bottom-jorne-plate.png](images/top-bottom-jorne-plate.png)
-
-## Trackpoint
-
-You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
-BTN pins are input only (for ps2), you don't need them because you can redefine mouse keys.
-
-![](https://i.imgur.com/iw6b7HX.jpg)
-
-Better buy T40/R40 trackpoint, it is much smaller than T400 (though more expensive).
-
-![](https://i.imgur.com/uKDKTnR.png)
-
-T40 trackpoint is about 18x25mm (smaller than Pro Micro), T400 trackpoint is 30x30 mm.
-
-![](https://i.imgur.com/O1XTOhJ.jpg)
-
-#### Docs
-
-* Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
-* T400 deskthority thread: https://deskthority.net/viewtopic.php?f=7&t=7678
-* X60 geekhack thread: https://geekhack.org/index.php?topic=8971
-* QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
-* QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
-
-#### Prices
-
-* T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html * got this one
-* T60/T400 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
-* X60/X61 keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
-* X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
-* T40/R40 keyboard ($17.99) https://www.aliexpress.com/item/32827348727.html
-
-rules.mk:
-```conf
-PS2_MOUSE_ENABLE = yes
-PS2_USE_BUSYWAIT = yes
-```
-
-config.h:
-```cpp
-#ifdef PS2_USE_BUSYWAIT
-#   define PS2_CLOCK_PORT  PORTD
-#   define PS2_CLOCK_PIN   PIND
-#   define PS2_CLOCK_DDR   DDRD
-#   define PS2_CLOCK_BIT   0
-#   define PS2_DATA_PORT   PORTD
-#   define PS2_DATA_PIN    PIND
-#   define PS2_DATA_DDR    DDRD
-#   define PS2_DATA_BIT    1
-#endif
-
-#define PS2_MOUSE_INVERT_Y
-#define PS2_MOUSE_SWAP_XY //needs patched ps2_mouse.c
-```
-
-ps2_mouse.c:
-```cpp
-static inline void ps2_mouse_convert_report_to_hid(report_mouse_t *mouse_report) {
-...
-#ifdef PS2_MOUSE_SWAP_XY
-    uint8_t tmp = mouse_report->x;
-    mouse_report->x = mouse_report->y;
-    mouse_report->y = tmp;
-#endif
-}
-```
 
 ## References
 
