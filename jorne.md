@@ -87,16 +87,6 @@ In order to make your own Corne clone, you need to do the following:
 
 Note I did not reroute the whole board, just autorouted a few new traces and it worked.
 
-## Pictures
-
-![](https://i.imgur.com/Z33wqHx.jpg)
-
-![](https://i.imgur.com/riiHjx8.jpg)
-
-![](https://i.imgur.com/82Dx6WD.jpg)
-
-More pictures: https://imgur.com/a/T2GXaLw
-
 ## Trackpoint
 
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
@@ -238,11 +228,21 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 | [top-bottom-jorne-plate.dxf](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/top-bottom-jorne-plate.dxf)
 | [top-bottom-jorne-plate.png](images/top-bottom-jorne-plate.png)
 
+
+## Pictures
+
+![](https://i.imgur.com/Z33wqHx.jpg)
+
+![](https://i.imgur.com/riiHjx8.jpg)
+
+![](https://i.imgur.com/82Dx6WD.jpg)
+
+More pictures: https://imgur.com/a/T2GXaLw
+
 ## References
 
 * https://github.com/foostan/crkbd
 * https://github.com/joric/nrfmicro/wiki/Corne-BLE
-* https://imgur.com/a/T2GXaLw (lots of pictures)
 * https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
 * https://vlukash.com/2019/01/15/trackpad-in-keycap-corne-crkbd-keyboard/ (trackpad)
 * https://github.com/germ/gergo-trackball (gballin, blackberry trackball)
