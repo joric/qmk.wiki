@@ -67,6 +67,12 @@ AllPCB also have a daughter company that cuts acrylic: https://www.jrpanel.com/p
 ### [Laserboost](https://laserboost.com)
 * 40 EUR for steel and 60 EUR for aluminum for 12x35cm sheet (plus 14 EUR shipping)
 
+### [Ponoko](https://make.ponoko.com)
+*  quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)
+(3mm clear acrylic) for [$14.85](https://github.com/joric/crkbd/raw/jorne/images/quote.png) (with free shipping to USA, **shipping to other countries starts from $65**, unfortunately).
+Mind that hotswap version needs 1.5mm plate or switches won't snap. I like the look of the gray translucent acrylic.
+
+
 ## Modification
 
 In order to make your own Corne clone, you need to do the following:
@@ -214,12 +220,6 @@ I had to remove miling slot between two different "designs" as stated here: http
 They suggest then to use something sharp to cut a groove and break the daughter board off.
 
 **Upd:** Apparently that was not enough, I'm still getting "suspended". **DO NOT ORDER** combined "designs" on JLCPCB, you will lose your coupons on cancelled orders. ALLPCBs might be okay though, as they don't give a shit about "designs".
-
-### Ponoko
-
-* https://make.ponoko.com quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)
-(3mm clear acrylic) for [$14.85](https://github.com/joric/crkbd/raw/jorne/images/quote.png) (with free shipping to USA, **shipping to other countries starts from $65**, unfortunately).
-Mind that hotswap version needs 1.5mm plate or switches won't snap. I like the look of the gray translucent acrylic.
 
 ## Archived case files
 
