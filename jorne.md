@@ -177,11 +177,11 @@ JLCPCB apparently treats those two as separate designs and asks for additional $
 ```
 to: support@jlcpcb.com
 
-I was trying to manufacture prototype boards using attached gerbers (also see the picture
-https://i.imgur.com/qTdJm5N.jpg). The PCB got suspended (probably because I added my nRFMicro
-board to the design) despite all those parts are complimentary. It's impossible to distinguish
-those 2 (or 4?) separate designs automatically, so I assume human factor, the auditor
-is just trying to earn some money for the company.
+I was trying to manufacture prototype boards using attached gerbers (also see the
+picture https://i.imgur.com/qTdJm5N.jpg). The PCB got suspended (probably because
+I added my nRFMicro board to the design) despite all those parts are complimentary.
+It's impossible to distinguish those 2 (or 4?) separate designs automatically,
+so I assume human factor, the auditor is just trying to earn some money for the company.
 
 So far I've cancelled the order and refunded the money (order Y7-2675244A).
 I'm not going to reorder two bords separately so your auditor just've lost a bunch of money
