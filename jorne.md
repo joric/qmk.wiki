@@ -214,9 +214,7 @@ They suggest then to use something sharp to cut a groove and break the daughter 
 
 * https://make.ponoko.com quotes [tilting-tenting-jorne.ai](https://github.com/joric/crkbd/raw/jorne/corne-classic/acrylic_plate/tilting-tenting-jorne.ai)
 (3mm clear acrylic) for $14.85 (with free shipping to USA, **shipping to other countries starts from $65**, unfortunately).
-Mind that hotswap version needs 1.5mm plate or switches won't snap. I like the look of the gray translucent acrylic.
-
-![](https://github.com/joric/crkbd/raw/jorne/images/quote.png)
+Mind that hotswap version needs 1.5mm plate or switches won't snap. I like the look of the gray translucent acrylic ([picture](https://github.com/joric/crkbd/raw/jorne/images/quote.png)).
 
 ## Archived case files
 
