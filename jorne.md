@@ -1,5 +1,7 @@
 Jian-Like layout for the Jorne keyboard (Pro Micro version). For nRFMicro firmware see [[crkbd_ble]].
 
+Everything is missing in this wiki and all the latest files supposed to be downloaded from the repositories:
+
 * https://github.com/joric/crkbd/tree/jorne (hardware)
 * https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne (layout)
 
@@ -162,7 +164,7 @@ Version 2.0 has been already assembled and checked, everything works fine.
 * [jorne-classic-2.0-gerbers.zip](https://github.com/joric/crkbd/raw/jorne/gerbers/jorne-classic-2.0-gerbers.zip)
 * [jorne-classic-2.0.png](https://github.com/joric/crkbd/raw/jorne/images/jorne-classic-2.0.png) (image)
 
-**WARNING** no mounting holes and ground zones in this revision (lost in conversion)! See 2.1 boards in the hardware repository.
+**WARNING** no mounting holes and ground zones in this revision (lost in conversion)! See 2.1 boards in the [hardware repository](https://github.com/joric/crkbd/tree/jorne).
 
 ## Embedded nRFMicros
 
