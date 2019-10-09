@@ -93,16 +93,6 @@ You only need 4 wires, so it can work as a drop-in module replacement for the OL
 
 There are no mouse buttons/gestures on the Lenovo trackpoints (pins are input only, for PS/2), so just define mouse keys in your layout.
 
-![](https://i.imgur.com/iw6b7HX.jpg)
-
-Better buy T40/R40 trackpoint, it is much smaller than T400 (though more expensive).
-
-![](https://i.imgur.com/uKDKTnR.png)
-
-T40 trackpoint is about 18x25mm (smaller than Pro Micro), T400 trackpoint is 30x30 mm.
-
-![](https://i.imgur.com/O1XTOhJ.jpg)
-
 #### Docs
 
 * Deskthority wiki: https://deskthority.net/wiki/TrackPoint_Hardware
@@ -118,6 +108,14 @@ T40 trackpoint is about 18x25mm (smaller than Pro Micro), T400 trackpoint is 30x
 * X60/X61 keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
 * X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
 * T40/R40 keyboard ($17.99) https://www.aliexpress.com/item/32827348727.html
+
+![](https://i.imgur.com/iw6b7HX.jpg)
+
+Better buy T40/R40 trackpoint, it is much smaller than T400 (though more expensive).
+
+![](https://i.imgur.com/uKDKTnR.png)
+
+T40 trackpoint is about 18x25mm (smaller than Pro Micro), T400 trackpoint is 30x30 mm.
 
 rules.mk:
 ```conf
@@ -236,6 +234,8 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 ![](https://i.imgur.com/riiHjx8.jpg)
 
 ![](https://i.imgur.com/82Dx6WD.jpg)
+
+![](https://i.imgur.com/O1XTOhJ.jpg)
 
 More pictures: https://imgur.com/a/T2GXaLw
 
