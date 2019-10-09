@@ -171,7 +171,7 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 You only need 4 wires, so it can work as a drop-in module replacement for the OLED screen.
 BTN pins are input only (for ps2), you don't need them because you can redefine mouse keys.
 
-![](https://i.imgur.com/D256KaW.jpg)
+![](https://i.imgur.com/iw6b7HX.jpg)
 
 Better buy T40/R40 trackpoint, it is much smaller than T400 (though more expensive).
 
