@@ -245,4 +245,8 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 * https://github.com/foostan/crkbd
 * https://github.com/joric/nrfmicro/wiki/Corne-BLE
 * https://imgur.com/a/T2GXaLw (lots of pictures)
+* https://hackaday.io/project/167075-thumbmouse/log/166999-of-trackballs-and-trackpads
+* https://vlukash.com/2019/01/15/trackpad-in-keycap-corne-crkbd-keyboard/
+* https://github.com/germ/gergo-trackball
+* https://yskoht.hatenablog.com/entry/2018/05/01/011027
 
