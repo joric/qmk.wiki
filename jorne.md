@@ -54,6 +54,10 @@ Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote).
 * Elecrow cuts SS and other metals but expensive ([$125](https://i.imgur.com/1un6vrP.jpg) for 2 steel plates, [$90](https://i.imgur.com/nekHJft.jpg) for aluminum)
 * Full Lily58 case (2 sets of plates) in black opaque acrylic (502) quoted $9 (plus $4 shipping)
 
+Black acrylic looks like this:
+
+![](https://i.imgur.com/rl9kyWJ.jpg)
+
 ### [AllPCB](https://www.allpcb.com/online_pcb_quote.html)
 
 * Makes aluminum PCBs for cheap ([$1.7 a pcs](https://i.imgur.com/iHIoq3L.jpg) plus shippping). Read more about aluminum PCBs here: https://www.allpcb.com/pcb/aluminum_substrate.html
