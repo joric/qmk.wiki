@@ -239,6 +239,14 @@ In case Inkscape-compatible dxfs don't work for you, here's an archive in .ai (a
 
 More pictures: https://imgur.com/a/T2GXaLw
 
+## TODO
+
+* ALLPCB version with embedded trackpoint/trackball/nrfmicro daughter PCBs
+* Extra mosfet circuit for cutting power off RGB LEDs and OLED screen
+* Pro Micros still has 4 unused pins, so maybe use double-row header for OLED
+* Li-Po battery header
+* Speaker header
+
 ## References
 
 * https://github.com/foostan/crkbd
