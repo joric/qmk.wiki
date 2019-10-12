@@ -243,7 +243,7 @@ More pictures: https://imgur.com/a/T2GXaLw
 
 * ALLPCB version with embedded trackpoint/trackball/nrfmicro daughter PCBs
 * Extra mosfet circuit for cutting power off RGB LEDs and OLED screen
-* Maybe double-row (4x2) header for OLED (Pro Micro still has 4 unused GPIOs)
+* Maybe use double-row (4x2) header for OLED (Pro Micro still has 4 unused GPIOs)
 * Li-Po battery header
 * Speaker header
 
