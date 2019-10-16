@@ -246,6 +246,7 @@ More pictures: https://imgur.com/a/T2GXaLw
 * Maybe use double-row (4x2) header for OLED (Pro Micro still has 4 unused GPIOs)
 * Li-Po battery header
 * Speaker header
+* Larger mounting holes for Nylon standoffs (?)
 
 ## References
 
