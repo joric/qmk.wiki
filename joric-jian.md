@@ -57,6 +57,14 @@ The "make jian" command makes both advanced and default configurations (I use ad
 
 ## Swapping the cable to the left or to the right
 
+Comment out master/slave defines in config.h and use EE_HANDS:
+
+```
+//#define MASTER_LEFT
+//#define MASTER_RIGHT
+#define EE_HANDS
+```
+
 You can swap halves with <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> shortcut but to make it permanent you can use these patches:
 
 ### Cable plugged in to the left half (default, you don't need to do this)
