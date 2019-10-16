@@ -1,6 +1,6 @@
 This is my fork of the original Jian firmware (I used n-mosfets for LEDs, see firmware settings).
 
-* https://github.com/joric/qmk_firmware/tree/joric-jian/
+* https://github.com/joric/qmk_firmware/tree/joric-jian/keyboards/jian
 
 ## Downloads
 
