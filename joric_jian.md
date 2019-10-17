@@ -68,7 +68,7 @@ Comment out master/slave defines in config.h and use EE_HANDS:
 You can swap halves with <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> shortcut but to make it permanent you can use these patches (patch keyboard halves accordingly):
 
 * `avrdude -p atmega32u4 -P COM12 -c avr109 -U eeprom:w:quantum/split_common/eeprom-lefthand.eep`
-* (use `eeprom-righthand.eep` in the same directory for the right half)
+* `avrdude -p atmega32u4 -P COM12 -c avr109 -U eeprom:w:quantum/split_common/eeprom-righthand.eep`
 
 ## Pictures
 
