@@ -75,9 +75,6 @@ You can swap halves with <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> 
 
 `avrdude -p atmega32u4 -P COM12 -c avr109 -U eeprom:w:quantum/split_common/eeprom-righthand.eep`
 
-You need to patch BOTH halves with the SAME patch (patch both with lefthand or both with righthand).
- 
-
 ## Pictures
 
 ![](https://i.imgur.com/sKOg8i2.jpg)
