@@ -2,7 +2,7 @@ Jian-Like layout for the Jorne keyboard (Pro Micro version). For nRFMicro firmwa
 
 ## Downloads
 
-All the latest design files are supposed to be downloaded from the hardware repository:
+All the latest design files are in the hardware repository:
 
 * https://github.com/joric/crkbd/tree/jorne
 
