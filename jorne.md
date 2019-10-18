@@ -27,13 +27,13 @@ There is also experimental [joric-crkbd](https://github.com/joric/qmk_firmware/t
 
 ## Bill of Materials
 
-Use combined trackable shipping if it's the same seller, it is much faster and more reliable than economy shipping.
+Use combined trackable shipping if it's the same seller, it is much faster and more reliable than economy shipping. Standoffs and screws are for 3mm top and bottom plates.
 
 * [128x32 White OLED](https://www.aliexpress.com/item/32798439084.html) $1.57 (need 2), [Pro Micros](https://www.aliexpress.com/item/32849563958.html) $3.20 (need 2), [1N4148](https://www.aliexpress.com/item/32346066945.html) (need 44), same seller
 * [SK6812 3535 BL](https://www.aliexpress.com/item/32623583544.html) LEDs, you need 12 (6 per half for ambient), or 56 for RGB ($6.56 for 50 pcs)
 * [TRRS sockets, PJ320A (20 pcs)](https://www.aliexpress.com/item/32368285821.html), $1.32
 * [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59
-* [M2 screws](https://www.aliexpress.com/item/32950593680.html) (for 3mm plates) 6mm 28 pcs, [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) 6mm 14 pcs, 10mm 4 pcs, same seller
+* [M2 screws](https://www.aliexpress.com/item/32950593680.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (6mm 14 pcs, 10mm 4 pcs), same seller
 
 ### Optional
 
