@@ -46,7 +46,7 @@ The rest is copied from AVR version almost verbatim. I've commented out the micr
 
 It (almost) works, but there are series of trailing 22222 after each key, e.g. when I type qwerty I get something like q222w222e22r2222t222y222222).
 
-Yangdigi's answer:
+Yangdigi's comment:
 
 * https://geekhack.org/index.php?topic=12047.msg2806476#msg2806476
 
@@ -54,7 +54,8 @@ Yangdigi's answer:
 The magic 2. NOT any other keys, only KEY 2.
 I've come across a few times with it.
 When reading key state is not stable, the magic 2 comes.
-But not like your video shows that several 2 come together, I just get one extra KEY 2 a time.
+But not like your video shows that several 2 come together,
+I just get one extra KEY 2 a time.
 ```
 
 ### Video
