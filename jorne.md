@@ -40,7 +40,7 @@ Use combined trackable shipping if it's the same seller, it is much faster and m
 
 ### Alternatives
 
-* [1N5819 (SMD Shottky diodes, SOD-123, works great)](https://www.aliexpress.com/item//32849879904.html) $0.86 for 100 PCS
+* [1N5819 (SMD Shottky diodes, SOD-123)](https://www.aliexpress.com/item//32849879904.html) $0.86 for 100 PCS (works great)
 
 ## PCB Manufacturers and laser cutting services
 
