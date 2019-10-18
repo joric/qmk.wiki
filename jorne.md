@@ -58,7 +58,7 @@ Cuts acrylic glass for cheap (ask techsupport@elecrow.com for a quote).
 * Elecrow cuts SS and other metals but expensive ([$125](https://i.imgur.com/1un6vrP.jpg) for 2 steel plates, [$90](https://i.imgur.com/nekHJft.jpg) for aluminum)
 * Full Lily58 case (2 sets of plates) in black opaque acrylic (502) quoted $9 (plus $4 shipping)
 
-Black 3mm translucent acrylic (color 2025) looks like this ([maybe use 4mm](https://i.imgur.com/mkYrKNo.png) with 4mm standoffs):
+Black 3mm translucent acrylic (color 2025) looks like this ([maybe use 4mm](https://i.imgur.com/mkYrKNo.png), 3 layers):
 
 ![](https://i.imgur.com/rl9kyWJ.jpg)
 
