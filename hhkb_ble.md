@@ -89,6 +89,18 @@ But not like your video shows that several 2 come together,
 I just get one extra KEY 2 a time.
 ```
 
+Another comment (haven't tried it yet):
+```
+I've got a board and took a quick test with your code.
+matrix.c 129 to 131.
+Code:
+            //if (matrix_prev[row] & (1<<col)) {
+                KEY_PREV_ON();
+            //}
+The keys should work without "222"  problem now.
+Hope this helps.
+```
+
 #### Microsecond timer setup
 * https://devzone.nordicsemi.com/f/nordic-q-a/16766/how-can-get-current-time-in-microsecond-same-as-micros-function-arduino
 * https://devzone.nordicsemi.com/f/nordic-q-a/14982/rtc0-nrf-52-read-counter-value
