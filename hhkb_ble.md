@@ -44,19 +44,7 @@ The rest is copied from AVR version almost verbatim. I've commented out the micr
 //}
 ```
 
-It (almost) works, but there are series of trailing 22222 after each key, e.g. when I type qwerty I get something like q222w222e22r2222t222y222222).
-
-Yangdigi's comment:
-
-* https://geekhack.org/index.php?topic=12047.msg2806476#msg2806476
-
-```
-The magic 2. NOT any other keys, only KEY 2.
-I've come across a few times with it.
-When reading key state is not stable, the magic 2 comes.
-But not like your video shows that several 2 come together,
-I just get one extra KEY 2 a time.
-```
+It (almost) works, but there are series of trailing 22222 after each key, e.g. when I type qwerty I get something like q222w222e22r2222t222y222222), see the following video:
 
 ### Video
 
@@ -87,6 +75,18 @@ The '2' key appears to be COL0/ROW0 but when I try to reset it it just repeats t
       5|  \     `       Delete  Return  Fn      RShift  RAlt    RMeta
       6|  9     0       o       p       ;       l       ,       _NONE_
       7|  -     +       ]       [       '       /       .       _NONE_
+```
+
+Yangdigi's comment:
+
+* https://geekhack.org/index.php?topic=12047.msg2806476#msg2806476
+
+```
+The magic 2. NOT any other keys, only KEY 2.
+I've come across a few times with it.
+When reading key state is not stable, the magic 2 comes.
+But not like your video shows that several 2 come together,
+I just get one extra KEY 2 a time.
 ```
 
 #### Microsecond timer setup
