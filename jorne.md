@@ -38,6 +38,10 @@ Use combined trackable shipping if it's the same seller, it is much faster and m
 * [(Optional) 3.5mm pin headers](https://www.aliexpress.com/item/32888288845.html) to hotswap OLED and Pro Micros
 * [(Optional) 3mm bumpons](https://www.aliexpress.com/item/32912066603.html) (black), [another ones](https://www.aliexpress.com/item/32680543746.html) (clear)
 
+### Alternatives
+
+* [1N5819 (SMD Shottky diodes, SOD-123, works great)](https://www.aliexpress.com/item//32849879904.html) $0.86 for 100 PCS
+
 ## PCB Manufacturers and laser cutting services
 
 ### [JLCPCB.com](https://jlcpcb.com)
