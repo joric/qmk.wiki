@@ -15,10 +15,9 @@ Extra key can be snapped off.
 
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a?5)
 
-Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
+* Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
 (also see the origial [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
-
-Bluetooth firmware version in progress: https://github.com/joric/qmk_firmware/wiki/crkbd_ble
+* nRFMicro firmware version in progress: https://github.com/joric/qmk_firmware/wiki/crkbd_ble
 
 ### RGB matrix
 
