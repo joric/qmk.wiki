@@ -36,7 +36,7 @@ Use combined trackable shipping if it's the same seller, it is much faster and m
 * [TRRS cable (angled, 15 cm)](https://www.aliexpress.com/item/32887579795.html), $1.59
 * [M2 screws](https://www.aliexpress.com/item/32950593680.html) (6mm 28 pcs), [M2 standoffs](https://www.aliexpress.com/item/32597776358.html) (6mm 14 pcs, 10mm 4 pcs), same seller
 
-Use 6mm standoffs for 3mm plate, 8mm standoffs for 1.5mm plate (10mm standoffs are for the screen protector).
+Use 6mm standoffs for 3mm plate, 8mm standoffs for 1.5mm plate (10mm standoffs for OLED).
 
 ### Optional
 
