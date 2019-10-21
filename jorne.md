@@ -263,4 +263,8 @@ More pictures: https://imgur.com/a/T2GXaLw
 * https://vlukash.com/2019/01/15/trackpad-in-keycap-corne-crkbd-keyboard/ (trackpad)
 * https://github.com/germ/gergo-trackball (gballin, blackberry trackball)
 * https://yskoht.hatenablog.com/entry/2018/05/01/011027 (helix mod with analog joystick)
+* https://splitkb.com
+* https://gergo.ca
+* https://keeb.io
+* http://www.40percent.club
 
