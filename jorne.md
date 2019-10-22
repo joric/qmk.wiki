@@ -8,7 +8,7 @@ All the latest gerbers and plate design files are in the hardware repository:
 
 ## Keymap
 
-Compatible with stock Corne firmware. Build in QMK as `make crkbd:jorne`. 
+Compatible with QMK Corne firmware. Build as `make crkbd:jorne`. 
 Extra key can be snapped off.
 
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a?5)
