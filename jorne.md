@@ -16,7 +16,6 @@ Extra key can be snapped off.
 * https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
 * Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
 (also see the origial [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
-* nRFMicro firmware version in progress: https://github.com/joric/qmk_firmware/wiki/crkbd_ble
 
 ### RGB matrix
 
@@ -262,5 +261,6 @@ More pictures: https://imgur.com/a/T2GXaLw
 * https://vlukash.com/2019/01/15/trackpad-in-keycap-corne-crkbd-keyboard/ (trackpad)
 * https://github.com/germ/gergo-trackball (gballin, blackberry trackball)
 * https://yskoht.hatenablog.com/entry/2018/05/01/011027 (helix mod with analog joystick)
+* https://github.com/joric/qmk_firmware/wiki/crkbd_ble (nRFMicro firmware in progress)
 * https://splitkb.com | https://gergo.ca https://keeb.io | http://www.40percent.club
 
