@@ -11,9 +11,10 @@ All the latest gerbers and plate design files are in the hardware repository:
 Compatible with QMK Corne firmware. Build as `make crkbd:jorne`. 
 Extra key can be snapped off.
 
+* https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
+
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a?5)
 
-* https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
 * Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
 (also see the origial [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
 
