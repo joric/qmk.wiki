@@ -39,7 +39,7 @@ Use 6mm standoffs for the 3mm plate (8mm standoffs for the 1.5mm plate), 10mm fo
 ## PCB Manufacturers and laser cutting services
 
 ### [JLCPCB.com](https://jlcpcb.com)
-*  $13.15 for 5 152x92mm PCBs (black mask) including shipping and $5 shipping coupon (was $9.88 in early 2019, with all the discounts and $8 coupon).
+*  $13.15 for 5x black Jorne Classic PCBs (152x92mm) including shipping and $5 shipping coupon (was $9.88 in early 2019, with all the discounts and $8 coupon).
 
 ### [Elecrow](https://www.elecrow.com)
 
