@@ -58,7 +58,7 @@ Black 3mm translucent acrylic (color 2025) looks like this ([maybe use 4mm](http
 ### [AllPCB](https://www.allpcb.com/online_pcb_quote.html)
 
 * Makes aluminum PCBs for cheap ([$1.7 a pcs](https://i.imgur.com/iHIoq3L.jpg) plus shippping). Read more about aluminum PCBs here: https://www.allpcb.com/pcb/aluminum_substrate.html
-(they are 1.5mm aluminum on one side and 0.1mm dielectric layer with copper and mask on the other side, so they're not really reversible).
+(they are 1.5mm raw aluminum on one side and 0.1mm dielectric layer with copper and mask on the other side, so they're not really reversible).
 It's [the very same](https://i.imgur.com/wSkKd1G.jpg) material [keeb.io](https://keeb.io/) used in [nyquist plates](https://keeb.io/collections/cases-plates/products/stainless-steel-nyquist-plates).
 AllPCB also have a daughter company that cuts acrylic: https://www.jrpanel.com/panel/acrylicbuy/ but it's not cheap.
 
