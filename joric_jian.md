@@ -82,6 +82,6 @@ More pictures: https://imgur.com/a/QxZqppI
 
 ## References
 
-* https://github.com/KGOH/qmk_firmware/tree/dev_branch/keyboards/jian (original Jian repository)
+* https://github.com/KGOH/qmk_firmware/tree/dev_branch/keyboards/jian (original Jian)
 * https://github.com/joric/nrfmicro/wiki/Jian-BLE (wireless nRFMicro version)
 * https://redd.it/bfnd9k (original Jian GB thread)
