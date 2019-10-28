@@ -99,11 +99,11 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (pins are input on
 * X60 geekhack thread: https://geekhack.org/index.php?topic=8971
 * QMK: https://github.com/qmk/qmk_firmware/tree/master/keyboards/handwired/trackpoint
 * QMK Trackpoint Tutorial: https://github.com/alonswartz/trackpoint
-* T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html * 30x31mm
+* T60/T400 keyboard ($10.32) https://www.aliexpress.com/item/32839727211.html * got that one
 * T60/T400 keyboard ($9.50) https://www.aliexpress.com/item/4000195293270.html
 * X60/X61 keyboard ($9.50) https://www.aliexpress.com/item/4000195935613.html
 * X100 keyboard ($9.80) https://www.aliexpress.com/item/4000195477827.html
-* T40 keyboard ($17.99) https://www.aliexpress.com/item/32827348727.html * 26х37mm
+* T40 keyboard ($17.99) https://www.aliexpress.com/item/32827348727.html * smaller size
 
 ![](https://i.imgur.com/iw6b7HX.jpg)
 
@@ -112,7 +112,7 @@ There are no mouse buttons/gestures on the Lenovo trackpoints (pins are input on
 ![](https://i.imgur.com/uKDKTnR.png)
 
 You can also buy T40/R40 trackpoint, it is much smaller than T60/T400 (though more expensive).
-T40 trackpoint is about 26x37mm, T400 trackpoint is 30x31 mm. They both are way bigger than pro micro though.
+T40 trackpoint is about 26x37mm, T400 trackpoint is 30x31 mm. They both are way bigger than pro micro.
 T60 might be even better because it can be cut in half.
 
 ![](https://i.imgur.com/4h43dC0.png)
