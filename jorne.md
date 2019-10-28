@@ -2,7 +2,7 @@ Jian-Like layout for the Jorne keyboard (Pro Micro version). For nRFMicro firmwa
 
 ## New! 
 
-Featured by Xah Lee (http://xahlee.info) in his Oct. 28 [stream](https://youtu.be/7ix1l3GHVdY)! Timestamp is [35:16](https://youtu.be/7ix1l3GHVdY?t=2116).
+Featured by Xah Lee (http://xahlee.info) in [10/28/2019 live stream](https://youtu.be/7ix1l3GHVdY)! Timestamp is [35:16](https://youtu.be/7ix1l3GHVdY?t=2116).
 
 [![](http://img.youtube.com/vi/7ix1l3GHVdY/0.jpg)](https://youtu.be/7ix1l3GHVdY?t=2116)
 
