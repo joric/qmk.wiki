@@ -4,7 +4,7 @@ Jian-Like layout for the Jorne keyboard (Pro Micro version). For nRFMicro firmwa
 
 Featured by Xah Lee (http://xahlee.info)! See at 35:02 https://youtu.be/7ix1l3GHVdY?t=2102
 
-[![](http://img.youtube.com/vi/7ix1l3GHVdY/0.jpg)](c)
+[![](http://img.youtube.com/vi/7ix1l3GHVdY/0.jpg)](https://youtu.be/7ix1l3GHVdY?t=2102)
 
 ## Downloads
 
