@@ -1,5 +1,11 @@
 Jian-Like layout for the Jorne keyboard (Pro Micro version). For nRFMicro firmware see [[crkbd_ble]].
 
+## New! 
+
+Featured by Xah Lee (http://xahlee.info)!
+
+[![](http://img.youtube.com/vi/7ix1l3GHVdY/0.jpg)](https://youtu.be/7ix1l3GHVdY?t=2102)
+
 ## Downloads
 
 All the latest gerbers and plate design files are in the hardware repository:
