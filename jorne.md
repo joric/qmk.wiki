@@ -9,8 +9,6 @@ All the latest gerbers and plate design files are in the hardware repository:
 
 * https://github.com/joric/crkbd/tree/jorne
 
-For [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[crkbd_ble]].
-
 ## Keymap
 
 Build as `make crkbd:jorne` (also compatible with default firmware, extra key can be snapped off):
@@ -21,6 +19,8 @@ Build as `make crkbd:jorne` (also compatible with default firmware, extra key ca
 
 * Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
 (also see the origial [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
+
+For [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[crkbd_ble]].
 
 ## Bill of Materials
 
