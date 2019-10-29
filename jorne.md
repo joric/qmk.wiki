@@ -4,8 +4,6 @@ Jian-Like layout for the Jorne keyboard (Pro Micro version). For nRFMicro firmwa
 
 Featured by [Xah Lee](http://xahlee.info) in his [live stream (29 Oct. 2019)](https://youtu.be/7ix1l3GHVdY). Timestamp is [35:16](https://youtu.be/7ix1l3GHVdY?t=2116).
 
-[![](http://img.youtube.com/vi/7ix1l3GHVdY/0.jpg)](https://youtu.be/7ix1l3GHVdY?t=2116)
-
 ## Downloads
 
 All the latest gerbers and plate design files are in the hardware repository:
