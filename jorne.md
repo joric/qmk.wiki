@@ -1,4 +1,4 @@
-For [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[crkbd_ble]].
+This is wired Pro Micro version. For [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[crkbd_ble]].
 
 # Jorne Keyboard
 
