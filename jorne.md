@@ -121,8 +121,6 @@ T60 might be even better because it can be cut in half.
 
 ![](https://i.imgur.com/4h43dC0.png)
 
-![](https://i.imgur.com/7Inqo8c.png)
-
 rules.mk:
 ```conf
 PS2_MOUSE_ENABLE = yes
