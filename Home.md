@@ -7,6 +7,9 @@ See nRFMicro wiki about nRF52 fork: https://github.com/joric/nrfmicro/wiki/Softw
 ### [[jorne]]
 Jorne Keyboard (Jian-like layout for the Corne keyboard and a regular Pro Micro)
 
+### [[crkbd_ble]]
+Jorne Keyboard, but wireless
+
 ### [[jian_ble]]
 QMK wireless firmware for the Jian wireless keyboard and [nRFMicro](https://github.com/joric/nrfmicro)
 
