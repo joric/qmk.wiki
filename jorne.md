@@ -2,7 +2,7 @@
 
 _Like I said, you can go to the moon without a computer, so, you know, the thing we are talking about is 40% keyboard, which means only 40 keys. It's very hard to type Chinese, Japanse, Russian with 40% keyboard. It's like doubling your work. Yeah, you can. But if you need to type that two hours a day you gonna see a doctor within a month._ ([Xah Lee](https://youtu.be/7ix1l3GHVdY?t=2116))
 
-Jian-Like layout for the Jorne keyboard (Pro Micro version). For [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[crkbd_ble]].
+Jian-Like layout and build log for the Jorne keyboard (Pro Micro version). For [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[crkbd_ble]].
 
 ## Downloads
 
