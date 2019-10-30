@@ -1,4 +1,4 @@
-This article is about nRFMicro-based wireless keyboard. For the wired version see [[jorne]].
+This article is about nRFMicro-based wireless keyboard firmware. For the wired version see [[jorne]].
 
 ## Firmware repository
 
