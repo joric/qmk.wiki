@@ -1,4 +1,4 @@
-This article is about Pro Micro-based Jorne Keyboard. For [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[crkbd_ble]].
+This article is about Pro Micro-based Jorne keyboard. For [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[crkbd_ble]].
 
 ## Disclaimer
 
