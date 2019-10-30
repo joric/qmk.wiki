@@ -1,4 +1,4 @@
-This article is about wireless firmware for Corne/Crkbd-based keyboards. For the wired version see [[jorne]].
+This article is about wireless firmware for Corne-based keyboards. For the wired version see [[jorne]].
 
 ## Firmware repository
 
