@@ -1,11 +1,15 @@
-## Firmare repository
+This article is about nRFMicro firmware for Corne/Crkbd-based keyboards.
+
+## Firmware repository
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble
 
-Prebuilt binaries:
+## Downloads
 
 * [master.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/master.uf2)
 * [slave.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/slave.uf2)
+
+## Layout
 
 Hold 3 thumb keys on power on to reset bonds and enter pairing mode.
 
