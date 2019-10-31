@@ -4,7 +4,7 @@ See nRFMicro wiki about nRF52 fork: https://github.com/joric/nrfmicro/wiki/Softw
 
 ## Notable branches
 
-Please don't forget there is also a lot of important articles in the sidebar!
+Please don't forget there is also a lot of interesting and important articles in the sidebar!
 
 * [[jorne]] (Jorne Keyboard (Jian-like layout for the Corne keyboard and a regular Pro Micro)
 * [[crkbd_328p]] My take on running a keyboard extender on a Pro Mini instead of Pro Micro
