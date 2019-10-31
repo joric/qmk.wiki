@@ -1,4 +1,4 @@
-This article is about Pro Micro-based firmware.
+This article is about Pro Micro-based Jorne keyboard firmware.
 
 Jorne Keyboard hardware wiki moved here: https://github.com/joric/jorne/wiki
 
