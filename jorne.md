@@ -6,9 +6,7 @@ _Like I said, you can go to the moon without a computer, so, you know, the thing
 
 ## Downloads
 
-All the latest gerbers and plate design files are in the hardware repository:
-
-* https://github.com/joric/crkbd/tree/jorne
+All the latest gerbers and plate design files are in the hardware repository: https://github.com/joric/jorne
 
 ## Keymap
 
