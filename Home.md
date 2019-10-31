@@ -4,8 +4,6 @@ See nRFMicro wiki about nRF52 fork: https://github.com/joric/nrfmicro/wiki/Softw
 
 ## Notable branches
 
-**Please don't forget there is also a lot of important articles in the sidebar!**
-
 ### [[jorne]]
 Jorne Keyboard (Jian-like layout for the Corne keyboard and a regular Pro Micro)
 
@@ -17,3 +15,5 @@ QMK wireless firmware for [BlueMicro V2.0c](https://github.com/jpconstantineau/N
 
 ### [[nrf5x]]
 Modified sekigon's nrf52 fork for low-memory boards such as YJ-14015 used in Mitosis
+
+**Please don't forget there is also a lot of important articles in the sidebar!**
