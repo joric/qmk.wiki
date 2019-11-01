@@ -1,8 +1,6 @@
 This article is about Pro Micro-based Jorne keyboard firmware.
-
 Jorne Keyboard hardware wiki moved here: https://github.com/joric/jorne/wiki
-
-For [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[crkbd_ble]].
+For the [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[crkbd_ble]].
 
 ## Downloads
 
