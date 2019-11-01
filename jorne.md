@@ -4,9 +4,9 @@ For the [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[crkbd_
 
 ## Source code
 
-* https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
-
 Build as `make crkbd:jorne` (also compatible with default firmware, extra key can be snapped off).
+
+* https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
 
 ## Keymap
 
