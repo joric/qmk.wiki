@@ -18,14 +18,10 @@ This is my fork of the original Jian firmware (I used n-mosfets for LEDs, see fi
 
 [![](https://kle-render.herokuapp.com/api/390e5db8d649b006c32a5c49d4c82dab?0)](http://www.keyboard-layout-editor.com/#/gists/390e5db8d649b006c32a5c49d4c82dab)
 
-* KLE: http://www.keyboard-layout-editor.com/#/gists/390e5db8d649b006c32a5c49d4c82dab
+* Same in KLE: [Jian layout](http://www.keyboard-layout-editor.com/#/gists/390e5db8d649b006c32a5c49d4c82dab)
 
 This keymap is an unmodified Jian keymap, I've just made a multi-layer version for the https://kle-render.herokuapp.com.
-You can also check out the detailed multi-page versions:
-
-* En: http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f
-
-* Ru: http://www.keyboard-layout-editor.com/#/gists/9740d2bf0e1b98644100a7caa60be88a
+You can also check out the detailed multi-page versions: [Jian En](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f), [Jian Ru](http://www.keyboard-layout-editor.com/#/gists/9740d2bf0e1b98644100a7caa60be88a).
 
 
 ## Enable backlight
