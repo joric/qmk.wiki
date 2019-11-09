@@ -10,7 +10,7 @@ Use FTDI at 57600 baud to flash firmware and read debug messages from crkbd_328p
 * Keyboard matrix works, custom layout works, sends debug messages to UART via FTDI adapter
 * Communication between halves, sadly, doesn't work
 
-## Hardware mods (necessary)
+## Hardware issues
 
 * Desolder the second RST on the Pro Mini (it's GND on the Pro Micro) to avoid reset loop
 * Desolder [built-in LED](https://i.imgur.com/HM5wx9k.jpg) at pin 13 (B5) and/or its load resistor (B5 is used as matrix input)
