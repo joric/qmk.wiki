@@ -12,7 +12,7 @@ Use FTDI at 57600 baud to flash firmware and read debug messages from crkbd_328p
 
 ## Hardware mods (necessary)
 
-* Desolder the second RST on Pro Mini to avoid reset loop (it's GND on Pro Micro)
+* Desolder the second RST on the Pro Mini (GND on the Pro Micro) to avoid reset loop
 * Desolder [built-in LED](https://i.imgur.com/HM5wx9k.jpg) at pin 13 (B5) and/or its load resistor (B5 is used as input)
 
 ## Software issues
