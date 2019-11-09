@@ -14,3 +14,10 @@ Build as `make crkbd:jorne` (also compatible with default firmware, extra key ca
 
 * Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
 (also see the original [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
+
+### RGB matrix
+
+There is also experimental [joric-crkbd](https://github.com/joric/qmk_firmware/tree/joric-crkbd/) branch where I'm trying RGB matrix (also see [#5998](https://github.com/qmk/qmk_firmware/pull/5998)):
+
+* https://github.com/joric/qmk_firmware/tree/joric-crkbd/keyboards/crkbd/keymaps/joric
+* https://github.com/joric/qmk_firmware/blob/joric-crkbd/keyboards/crkbd/rev1/rev1.c
