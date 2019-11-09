@@ -17,7 +17,7 @@ Build as `make crkbd:jorne` (also compatible with default firmware, extra key ca
 
 ### RGB matrix
 
-There is also experimental [joric-crkbd](https://github.com/joric/qmk_firmware/tree/joric-crkbd/) branch where I'm trying RGB matrix (also see [#5998](https://github.com/qmk/qmk_firmware/pull/5998)):
+There is also experimental [joric-crkbd](https://github.com/joric/qmk_firmware/tree/joric-crkbd/) branch where I'm trying RGB matrix effects such as digital rain (also see [#5998](https://github.com/qmk/qmk_firmware/pull/5998)):
 
 * https://github.com/joric/qmk_firmware/tree/joric-crkbd/keyboards/crkbd/keymaps/joric
 * https://github.com/joric/qmk_firmware/blob/joric-crkbd/keyboards/crkbd/rev1/rev1.c
