@@ -39,7 +39,7 @@ Haven't tried yet, maybe you?
 
 ![](https://i.imgur.com/a1YCT20.jpg)
 
-Plates are made from aluminum PCBs by ALLPCBs (they cost just $1.7 a piece), see https://github.com/joric/jorne/wiki#allpcb
+Plates are made from aluminum PCBs by ALLPCBs (they are very cheap), see https://www.allpcb.com/pcb/aluminum_substrate.html
 
 More pictures: https://imgur.com/a/vaXiclC
 
