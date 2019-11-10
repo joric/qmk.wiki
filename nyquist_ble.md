@@ -2,7 +2,7 @@
 
 Tested and working. Had to add backlighting shortcuts (BL_INC/BL_DEC) for white LEDs:
 
-* https://github.com/joric/qmk_firmware/tree/joric-nyquist/keyboards/keebio/nyquist/keymaps/joric
+* https://github.com/joric/qmk/tree/joric-nyquist/keyboards/keebio/nyquist/keymaps/joric
 
 Use `make keebio/nyquist:joric` to build and upload `keebio_nyquist_rev2_joric.hex`.
 
