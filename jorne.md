@@ -10,7 +10,7 @@ Build as `make crkbd:jorne` (also compatible with default firmware, extra key ca
 
 * https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
 
-## Keymap
+## Layout
 
 * Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>RGBrst</kbd> to reset and sync RGB backlighting
 * Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>RGBmd</kbd> to switch between RGB modes
