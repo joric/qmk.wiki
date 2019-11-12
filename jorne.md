@@ -10,6 +10,9 @@ Build as `make crkbd:jorne` (also compatible with default firmware, extra key ca
 
 ## Keymap
 
+* Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>RGBrst</kbd> to reset and sync RGB backlighting
+* Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>RGBmd</kbd> to switch between RGB modes
+
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a?5)
 
 * Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
