@@ -13,7 +13,7 @@ Wired Jian (regular QMK and Pro Micro with n-mosfet support and precompiled bina
 
 ### BlueMicro
 
-Managed to run QMK on [Bluemicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) as well. A separate article: [[jian_nrf52832]].
+Managed to run QMK on [Bluemicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) as well. A separate article: [[jian_bm]].
 
 ### nRFMicro
 
