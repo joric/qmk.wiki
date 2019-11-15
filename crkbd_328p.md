@@ -18,7 +18,7 @@ Use FTDI at 57600 baud to flash firmware and read debug messages from crkbd_328p
 ## Software issues
 
 
-* default VUSB on Pro Mini hangs, you need to simplify the main loop (see vusb/main.c)
+* VUSB on Pro Mini hangs without data, you need to simplify the main loop (see vusb/main.c)
 * No master/slave serial connection. Need to rewrite serial.c from INT2 to PCINT13.
 * No RGB (interferes with UART on TX0)
 * No OLED (i2c setup doesn't work)
