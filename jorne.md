@@ -21,7 +21,7 @@ To upload the firmware, press Reset shortly and run this (assuming COM11 is Pro 
 avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:crkbd_rev1_%keymap%.hex
 ```
 
-You'd also need to flash left and right hand eeprom to the corresponding halves to have an ability to switch USB cable from side to side:
+You'd also need to flash left hand ([eeprom-lefthand.eep](https://github.com/joric/qmk/blob/master/quantum/split_common/eeprom-lefthand.eep)) and right hand ([eeprom-righthand.eep](https://github.com/joric/qmk/blob/master/quantum/split_common/eeprom-righthand.eep)) EEPROM settings to the corresponding halves (the same way) to have an ability to switch USB cable from side to side:
 ```
 avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:quantum/split_common/eeprom-lefthand.eep
 avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:quantum/split_common/eeprom-righthand.eep
