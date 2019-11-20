@@ -10,6 +10,24 @@ Build as `make crkbd:jorne` (also compatible with default firmware, extra key ca
 
 * https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
 
+## Prebuilt binaries
+
+* [crkbd_rev1_jorne.hex](https://github.com/joric/qmk/releases/download/jorne/crkbd_rev1_jorne.hex) from [Releases](https://github.com/joric/qmk/releases) section
+
+This firmware supports Jian layout, OLED screens and all the 56 leds, including ambient-only versions.
+
+To upload the firmware, press Reset shortly and run this (assuming COM11 is Pro Micro bootloader port):
+```
+avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:crkbd_rev1_%keymap%.hex
+```
+
+You'd also need to flash left and right hand eeprom to have an ability to switch USB cable from side to side:
+```
+avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:quantum/split_common/eeprom-lefthand.eep # left half
+avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:quantum/split_common/eeprom-righthand.eep # right half
+```
+Note that you don't need TRRS (4-pin) cable, you can use any TRS (3-pin) audio cable because Jorne (and all Helix-based keyboards) use software duplex serial with a single data wire.
+
 ## Layout
 
 * Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>RGBrst</kbd> to reset and sync RGB backlighting
