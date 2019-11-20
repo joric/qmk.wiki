@@ -4,6 +4,10 @@ This article is about Pro Micro-based firmware. For the [nRFMicro](https://githu
 
 Please read Jorne keyboard hardware wiki: https://github.com/joric/jorne/wiki.
 
+## Firmware
+
+Build as `make crkbd:jorne` (also compatible with default firmware, extra key can be snapped off).
+
 ## Layout
 
 * Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>RGBrst</kbd> to reset and sync RGB backlighting
@@ -13,10 +17,6 @@ Please read Jorne keyboard hardware wiki: https://github.com/joric/jorne/wiki.
 
 * Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
 (also see the original [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
-
-## Source code
-
-Build as `make crkbd:jorne` (also compatible with default firmware, extra key can be snapped off).
 
 * https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
 
