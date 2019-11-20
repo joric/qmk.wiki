@@ -15,8 +15,8 @@ Build as `make crkbd:jorne` (also compatible with default firmware, extra key ca
 * [crkbd_rev1_jorne.hex](https://github.com/joric/qmk/releases/download/jorne/crkbd_rev1_jorne.hex) from [Releases](https://github.com/joric/qmk/releases) section
 
 This firmware supports Jian layout, OLED screens and all the 56 leds, including ambient-only versions.
-
 To upload the firmware, press Reset shortly and run this (assuming COM11 is Pro Micro bootloader port):
+
 ```
 avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:crkbd_rev1_jorne.hex
 ```
