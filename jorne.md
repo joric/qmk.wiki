@@ -21,10 +21,10 @@ To upload the firmware, press Reset shortly and run this (assuming COM11 is Pro 
 avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:crkbd_rev1_%keymap%.hex
 ```
 
-You'd also need to flash left and right hand eeprom to have an ability to switch USB cable from side to side:
+You'd also need to flash left and right hand eeprom to the corresponding halves to have an ability to switch USB cable from side to side:
 ```
-avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:quantum/split_common/eeprom-lefthand.eep # left half
-avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:quantum/split_common/eeprom-righthand.eep # right half
+avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:quantum/split_common/eeprom-lefthand.eep
+avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:quantum/split_common/eeprom-righthand.eep
 ```
 Note that you don't need TRRS (4-pin) cable, you can use any TRS (3-pin) audio cable because Jorne (and all Helix-based keyboards) use software duplex serial with a single data wire.
 
