@@ -23,8 +23,8 @@ avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:crkbd_rev1_%keymap%.hex
 
 You'd also need to flash left hand ([eeprom-lefthand.eep](https://github.com/joric/qmk/blob/master/quantum/split_common/eeprom-lefthand.eep)) and right hand ([eeprom-righthand.eep](https://github.com/joric/qmk/blob/master/quantum/split_common/eeprom-righthand.eep)) EEPROM settings to the corresponding halves (the same way) to have an ability to switch USB cable from side to side:
 ```
-avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:quantum/split_common/eeprom-lefthand.eep
-avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:quantum/split_common/eeprom-righthand.eep
+avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-lefthand.eep # left half
+avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep # right half
 ```
 Note that you don't need TRRS (4-pin) cable, you can use any TRS (3-pin) audio cable because Jorne (and all Helix-based keyboards) use software duplex serial with a single data wire.
 
