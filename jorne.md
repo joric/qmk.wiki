@@ -4,6 +4,16 @@ This article is about Pro Micro-based firmware. For the [nRFMicro](https://githu
 
 Please read Jorne keyboard hardware wiki: https://github.com/joric/jorne/wiki.
 
+## Layout
+
+* Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>RGBrst</kbd> to reset and sync RGB backlighting
+* Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>RGBmd</kbd> to switch between RGB modes
+
+![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a?5)
+
+* Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
+(also see the original [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
+
 ## Source code
 
 Build as `make crkbd:jorne` (also compatible with default firmware, extra key can be snapped off).
@@ -27,16 +37,6 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-lefthand.eep # left 
 avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep # right half
 ```
 Note that you don't need TRRS (4-pin) cable, you can use any TRS (3-pin) audio cable because Jorne (and all Helix-based keyboards) use software duplex serial with a single data wire.
-
-## Layout
-
-* Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>RGBrst</kbd> to reset and sync RGB backlighting
-* Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>RGBmd</kbd> to switch between RGB modes
-
-![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a?5)
-
-* Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
-(also see the original [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
 
 ### RGB matrix
 
