@@ -36,7 +36,7 @@ You'd also need to flash left hand ([eeprom-lefthand.eep](https://github.com/jor
 avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-lefthand.eep # left half
 avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep # right half
 ```
-Note that you don't need TRRS (4-pin) cable, you can use any TRS (3-pin) audio cable because Jorne (and all Helix-based keyboards) use software duplex serial with a single data wire.
+Note that you don't need TRRS (4-pin) cable to connect the halves of the keyboard, you can use any TRS (3-pin) audio cable because Jorne (and all Helix-based keyboards) use software duplex serial with a single data wire.
 
 ### RGB matrix
 
