@@ -38,7 +38,7 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep # righ
 ```
 Note that you don't need TRRS (4-pin) cable to connect the halves while typing, you can use any TRS (3-pin) audio cable because Jorne uses software duplex serial with a single data wire.
 
-### RGB matrix
+### Experimental branches
 
 There is also experimental [jorne-rgbm](https://github.com/joric/qmk/tree/jorne-rgbm/) branch where I'm trying advanced RGB matrix effects such as digital rain (also see [#5998](https://github.com/qmk/qmk_firmware/pull/5998)):
 
