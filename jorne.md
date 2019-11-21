@@ -44,3 +44,5 @@ There is also experimental [jorne-rgbm](https://github.com/joric/qmk/tree/jorne-
 
 * RGB matrix: https://github.com/joric/qmk/blob/jorne-rgbm/keyboards/crkbd/rev1/rev1.c
 * Layout: https://github.com/joric/qmk/tree/jorne-rgbm/keyboards/crkbd/keymaps/joric
+
+Also see [[crkbd_ble]] for the wireless version.
