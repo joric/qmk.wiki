@@ -12,6 +12,7 @@ Build as `make crkbd:jorne` (also compatible with default firmware, extra key ca
 
 ## Layout
 
+* Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbtog</kbd> to turn RGB on and off
 * Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbrst</kbd> to reset and sync RGB backlighting
 * Press <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbmod</kbd> to switch between RGB modes
 
