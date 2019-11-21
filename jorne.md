@@ -1,8 +1,4 @@
-This article is about Pro Micro-based firmware. For the [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[crkbd_ble]].
-
-## Hardware
-
-Please read Jorne keyboard hardware wiki: https://github.com/joric/jorne/wiki.
+This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wiki) firmware. For the [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[crkbd_ble]].
 
 ## Firmware
 
@@ -47,3 +43,7 @@ There is also experimental [jorne-rgbm](https://github.com/joric/qmk/tree/jorne-
 * Layout: https://github.com/joric/qmk/tree/jorne-rgbm/keyboards/crkbd/keymaps/joric
 
 Also see [[crkbd_ble]] for the wireless version.
+
+## References
+
+* https://github.com/joric/jorne/wiki (Jorne keyboard hardware wiki)
