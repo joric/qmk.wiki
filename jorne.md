@@ -46,4 +46,4 @@ Also see [[crkbd_ble]] for the wireless version.
 
 ## References
 
-* https://github.com/joric/jorne/wiki (Jorne keyboard)
+* https://github.com/joric/jorne/wiki (Jorne keyboard hardware)
