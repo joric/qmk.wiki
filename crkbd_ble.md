@@ -68,6 +68,5 @@ help    Show this message
 * https://imgur.com/a/T2GXaLw
 
 ## References
-
-* https://github.com/foostan/crkbd (original Corne keyboard)
-* https://github.com/joric/crkbd/tree/jorne (debug version - no firmware, no plates, no cases)
+* https://github.com/joric/nrfmicro (nRFMicro board)
+* https://github.com/joric/jorne (Jorne keyboard hardware)
