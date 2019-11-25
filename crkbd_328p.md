@@ -25,15 +25,13 @@ Use FTDI at 57600 baud to flash firmware and read debug messages from crkbd_328p
 
 ## Documentation
 
-### Pro Micro
-* [Product page](https://www.sparkfun.com/products/12640)
-* [Schematic](http://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/Pro_Micro_v13b.pdf)
-* [Pinout](https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/ProMicro16MHzv1.pdf)
+* Pro Micro: [Product page](https://www.sparkfun.com/products/12640)
+| [Schematic](http://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/Pro_Micro_v13b.pdf)
+| [Pinout](https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/ProMicro16MHzv1.pdf)
 
-### Pro Mini
-* [Product page](https://www.sparkfun.com/products/11113)
-* [Schematic](https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/Arduino-Pro-Mini-v14.pdf)
-* [Pinout](https://cdn.sparkfun.com/assets/d/5/2/f/0/ProMini16MHzv2.pdf)
+* Pro Mini: [Product page](https://www.sparkfun.com/products/11113)
+| [Schematic](https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/Arduino-Pro-Mini-v14.pdf)
+| [Pinout](https://cdn.sparkfun.com/assets/d/5/2/f/0/ProMini16MHzv2.pdf)
 
 ## Pinout
 
