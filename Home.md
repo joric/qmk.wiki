@@ -1,5 +1,7 @@
 Welcome to the Joric's own QMK branches wiki!
 
+Here's a backlink to the nRFMicro Software article: https://github.com/joric/nrfmicro/wiki/Software
+
 ## Notable branches
 
 * [[jorne]] (Jorne Keyboard (Jian-like layout for the Corne keyboard and a regular Pro Micro)
