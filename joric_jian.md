@@ -16,7 +16,7 @@ This is my fork of the original Jian firmware (I used n-mosfets for LEDs, see fi
 
 ## Keymap
 
-![](https://kle-render.herokuapp.com/api/390e5db8d649b006c32a5c49d4c82dab?0)]
+![](https://kle-render.herokuapp.com/api/390e5db8d649b006c32a5c49d4c82dab?0)
 
 * Same in KLE: [Jorian layout](http://www.keyboard-layout-editor.com/#/gists/390e5db8d649b006c32a5c49d4c82dab), original [Jian layout](http://www.keyboard-layout-editor.com/#/gists/390e5db8d649b006c32a5c49d4c82dab)
 
