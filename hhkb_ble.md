@@ -101,7 +101,7 @@ The keys should work without "222"  problem now.
 Hope this helps.
 ```
 
-**Upd.** checked, it does not fix the problem, unfortunately. Same trailing characters after each keystroke.
+**Upd.** checked, it does not fix the problem, unfortunately, the issue stays the same.
 
 #### Microsecond timer setup
 * https://devzone.nordicsemi.com/f/nordic-q-a/16766/how-can-get-current-time-in-microsecond-same-as-micros-function-arduino
