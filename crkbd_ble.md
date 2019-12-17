@@ -61,7 +61,7 @@ help    Show this message
 
 ## Video
 
-[![](http://img.youtube.com/vi/MHdYclGr3EE/0.jpg)](https://youtu.be/MHdYclGr3EE)
+[![](http://img.youtube.com/vi/MHdYclGr3EE/maxresdefault.jpg)](https://youtu.be/MHdYclGr3EE)
 
 ## Pictures
 
