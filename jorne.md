@@ -4,6 +4,8 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 
 * [crkbd_rev1_jorne.hex](https://github.com/joric/qmk/releases/download/jorne/crkbd_rev1_jorne.hex) (from the [Releases](https://github.com/joric/qmk/releases) section)
 
+This firmware supports Jian layout, OLED screens and all the 56 leds, including ambient-only versions.
+
 ## Layout
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbtog</kbd> turn RGB on and off
@@ -26,7 +28,6 @@ Build as `make crkbd:jorne` (also compatible with default firmware, extra key ca
 
 Download precompiled .hex from the Downloads section.
 
-This firmware supports Jian layout, OLED screens and all the 56 leds, including ambient-only versions.
 To upload the firmware, press Reset shortly and run this within 8 seconds (assuming COM11 is Pro Micro bootloader port, you can peek it up in Device Manager or using dmesg):
 
 ```
