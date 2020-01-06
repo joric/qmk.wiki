@@ -42,7 +42,6 @@ Flash both left and right halves accordingly (insert USB in the corresponding ha
 avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-lefthand.eep # left half
 avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep # right half
 ```
-Note that you don't need TRRS (4-pin) cable to connect the halves while typing, you can use any TRS (3-pin) audio cable because Jorne uses software duplex serial with a single data wire.
 
 ## Misc
 
