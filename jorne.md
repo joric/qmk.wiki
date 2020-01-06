@@ -5,7 +5,6 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbtog</kbd> turn RGB on and off
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbrst</kbd> reset and sync RGB backlighting
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbmod</kbd> switch between RGB modes
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>swap</kbd> swap the halves
 
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
 
@@ -24,7 +23,7 @@ To upload the firmware, press Reset shortly and run this within 8 seconds (assum
 avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:crkbd_rev1_jorne.hex
 ```
 
-You'd also need to flash left and right hand with EEPROM settings (.eep files). These files are part of QMK (see quantum/split_common folder), they allow to swap USB cable and use a Swap shortcut.
+You'd also need to flash left and right hand with EEPROM settings (.eep files). These files are part of QMK (see quantum/split_common folder), they allow to swap USB cable and support "swap" shortcut.
 
 EEPROM settings for the left half ([eeprom-lefthand.eep](https://github.com/qmk/qmk_firmware/blob/master/quantum/split_common/eeprom-lefthand.eep)):
 ```
