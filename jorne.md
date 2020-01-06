@@ -23,6 +23,8 @@ EEPROM settings for the right half:
 avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep
 ```
 
+These files support USB cable swap and swap shortcut for the halves.
+
 ## Layout
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbtog</kbd> turn RGB on and off
