@@ -2,9 +2,9 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 
 ## Precompiled binaries
 
-* [crkbd_rev1_jorne.hex](https://github.com/joric/qmk/releases/download/jorne/crkbd_rev1_jorne.hex)
+This firmware supports Jian layout, OLED screens and 56 leds, including ambient-only versions:
 
-This firmware supports Jian layout, OLED screens and 56 leds, including ambient-only versions.
+* [crkbd_rev1_jorne.hex](https://github.com/joric/qmk/releases/download/jorne/crkbd_rev1_jorne.hex)
 
 ## Layout
 
