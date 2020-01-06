@@ -14,12 +14,13 @@ avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:crkbd_rev1_jorne.hex
 
 You'd also need to flash left and right hand with EEPROM settings. These files are the part of QMK (see quantum/split_common folder).
 
+Left half:
 ```
-avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-lefthand.eep # left half
+avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-lefthand.eep
 ```
-
+Right half:
 ```
-avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep # right half
+avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep
 ```
 
 ## Layout
