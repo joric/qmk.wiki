@@ -6,6 +6,10 @@ Build as `make crkbd:jorne` (also compatible with default firmware, extra key ca
 
 * https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
 
+## Precompiled binaries
+
+* [crkbd_rev1_jorne.hex](https://github.com/joric/qmk/releases/download/jorne/crkbd_rev1_jorne.hex) (from the [Releases](https://github.com/joric/qmk/releases) section)
+
 ## Layout
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbtog</kbd> turn RGB on and off
@@ -18,9 +22,9 @@ Build as `make crkbd:jorne` (also compatible with default firmware, extra key ca
 * Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
 (also see the original [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
 
-## Prebuilt binaries
+## Uploading
 
-* [crkbd_rev1_jorne.hex](https://github.com/joric/qmk/releases/download/jorne/crkbd_rev1_jorne.hex) (from the [Releases](https://github.com/joric/qmk/releases) section)
+Download precompiled .hex from the Downloads section.
 
 This firmware supports Jian layout, OLED screens and all the 56 leds, including ambient-only versions.
 To upload the firmware, press Reset shortly and run this within 8 seconds (assuming COM11 is Pro Micro bootloader port, you can peek it up in Device Manager or using dmesg):
