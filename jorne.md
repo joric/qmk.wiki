@@ -23,7 +23,7 @@ To upload the firmware, press Reset shortly and run this within 8 seconds (assum
 avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:crkbd_rev1_jorne.hex
 ```
 
-You'd also need to flash left and right hand with EEPROM settings. These files allow to swap USB cable and also use Swap shortcut for the halves.
+You'd also need to flash left and right hand with EEPROM settings. These files are part of QMK (see quantum/split_common folder) they allow to swap USB cable and use a Swap shortcut.
 
 EEPROM settings for the left half ([eeprom-lefthand.eep](https://github.com/qmk/qmk_firmware/blob/master/quantum/split_common/eeprom-lefthand.eep)):
 ```
