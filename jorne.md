@@ -5,7 +5,7 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbtog</kbd> turn RGB on and off
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbrst</kbd> reset and sync RGB backlighting
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbmod</kbd> switch between RGB modes
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>swap</kbd> swaps the halves
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>swap</kbd> swap the halves
 
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
 
