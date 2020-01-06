@@ -4,7 +4,23 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 
 This firmware supports Jian layout, OLED screens and 56 leds, including ambient-only versions:
 
-* [crkbd_rev1_jorne.hex](https://github.com/joric/qmk/releases/download/jorne/crkbd_rev1_jorne.hex)
+* [crkbd_rev1_jorne.hex](https://github.com/joric/qmk/releases/download/jorne/crkbd_rev1_jorne.hex) (the latest .hex from the [Releases](https://github.com/joric/qmk/releases) section)
+
+To upload the firmware, press Reset shortly and run this within 8 seconds (assuming COM11 is Pro Micro bootloader port, you can peek it up in Device Manager or using dmesg):
+
+```
+avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:crkbd_rev1_jorne.hex
+```
+
+You'd also need to flash left and right hand with EEPROM settings. These files are the part of QMK (see quantum/split_common folder).
+
+```
+avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-lefthand.eep # left half
+```
+
+```
+avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep # right half
+```
 
 ## Layout
 
@@ -14,7 +30,6 @@ This firmware supports Jian layout, OLED screens and 56 leds, including ambient-
 
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
 
-
 * Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
 (also see the original [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
 
@@ -23,25 +38,6 @@ This firmware supports Jian layout, OLED screens and 56 leds, including ambient-
 Build as `make crkbd:jorne` (also compatible with default firmware, extra key can be snapped off).
 
 * https://github.com/joric/qmk_firmware/tree/jorne/keyboards/crkbd/keymaps/jorne
-
-## Uploading
-
-Either build or download the latest .hex from the [Releases](https://github.com/joric/qmk/releases) section.
-
-To upload the firmware, press Reset shortly and run this within 8 seconds (assuming COM11 is Pro Micro bootloader port, you can peek it up in Device Manager or using dmesg):
-
-```
-avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:crkbd_rev1_jorne.hex
-```
-
-You'd also need to flash left hand ([eeprom-lefthand.eep](https://github.com/joric/qmk/blob/master/quantum/split_common/eeprom-lefthand.eep)) and right hand ([eeprom-righthand.eep](https://github.com/joric/qmk/blob/master/quantum/split_common/eeprom-righthand.eep)) EEPROM settings to the halves (the same way) to have an ability to plug USB in both sides and support swap shortcut. These files are the part of QMK (see quantum/split_common folder).
-
-Flash both left and right halves accordingly (insert USB in the corresponding half, press reset):
-
-```
-avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-lefthand.eep # left half
-avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep # right half
-```
 
 ## Misc
 
