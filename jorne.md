@@ -34,6 +34,8 @@ EEPROM settings for the right half, flash to the right half ([eeprom-righthand.e
 avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep
 ```
 
+So you'd need to flash both halves with the main firmware than flash eep settings. That's basically it.
+
 ## Building
 
 Build as `make crkbd:jorne` (also compatible with default firmware, extra key can be snapped off).
