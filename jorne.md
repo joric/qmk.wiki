@@ -34,7 +34,7 @@ EEPROM settings for the right half, flash to the right half ([eeprom-righthand.e
 avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep
 ```
 
-So you'd need to flash both halves with the main firmware and eep settings. That's basically it.
+So you'd need to flash both halves separately with the main firmware and eep settings. That's it.
 
 ## Building
 
