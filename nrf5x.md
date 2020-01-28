@@ -1,3 +1,5 @@
+A fork of sekigon's nrf52 to work with lowmem devices such as YJ-14015.
+
 This fimrware doesn't work yet. Use [bluetosis](https://github.com/joric/bluetosis) firmare for now.
 
 See nrf5x branch for mitosis_ble (actually it's jorian_ble but I decided to use mitosis name for now, layout is pretty much compatible):
