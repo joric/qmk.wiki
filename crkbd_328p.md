@@ -5,6 +5,18 @@ Trying to use Pro Mini for the slave half. See crkbd_328p for the simpler exampl
 
 Use FTDI at 57600 baud to flash firmware and read debug messages from crkbd_328p matrix.
 
+To build and flash for atmega328p use:
+
+```
+rules.mk:
+MCU = atmega328p
+OPT_DEFS += -DBOOTLOADER_SIZE=2048
+...
+PROGRAM_CMD = avrdude -c usbasp -p m328p -U flash:w:$(BUILD_DIR)/$(TARGET).hex
+(or)
+PROGRAM_CMD = avrdude -V -PCOM6 -c arduino -p m328p -U flash:w:$(BUILD_DIR)/$(TARGET).hex
+```
+
 ## Status
 
 * Keyboard matrix works, custom layout works, sends debug messages to UART via FTDI adapter
