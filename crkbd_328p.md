@@ -12,7 +12,7 @@ Use FTDI at 57600 baud to flash firmware and read debug messages from crkbd_328p
 
 ## Hardware issues
 
-* Desolder Pro Mini's second RST (it's GND on the Pro Micro) to avoid reset loop
+* Desolder Pro Mini's second RST pin (it's GND on the Pro Micro) to avoid reset loop
 * Desolder Pro Mini's [built-in LED](https://i.imgur.com/HM5wx9k.jpg) at pin 13 (B5) or its load resistor (B5 is used as matrix input)
 
 ## Software issues
