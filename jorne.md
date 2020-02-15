@@ -50,6 +50,8 @@ git checkout jorne
 make crkbd:jorne
 ```
 
+You can also just copy keymap files from keyboards/crkbd/keymaps/jorne to your copy of the official QMK firmware and build it from there.
+
 ## Misc
 ### jorne-rgbm
 
