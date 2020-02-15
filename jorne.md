@@ -40,6 +40,7 @@ So you'd need to flash each half with the main firmware and then with eep settin
 
 ```
 git clone https://github.com/joric/qmk
+cd qmk
 git checkout jorne
 make crkbd:jorne
 ```
