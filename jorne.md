@@ -11,6 +11,10 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 * Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
 (also see the original [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
 
+### Keymap
+
+* https://github.com/joric/qmk/tree/jorne/keyboards/crkbd/keymaps/jorne/keymap.c
+
 ## Precompiled binaries
 
 This firmware supports Jian layout, OLED screens and 56 LEDs, including ambient (12 LED) versions:
@@ -37,8 +41,6 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep
 So you'd need to flash each half with the main firmware and then with eep settings.
 
 ## Building
-
-* https://github.com/joric/qmk/tree/jorne/keyboards/crkbd/keymaps/jorne
 
 Build as `make crkbd:jorne` (also compatible with default firmware, extra key can be snapped off).
 
