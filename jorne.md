@@ -11,10 +11,6 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 * Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
 (also see the original [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
 
-### Keymap
-
-* https://github.com/joric/qmk/tree/jorne/keyboards/crkbd/keymaps/jorne/keymap.c
-
 ## Precompiled binaries
 
 This firmware supports Jian layout, OLED screens and 56 LEDs, including ambient (12 LED) versions:
@@ -50,7 +46,7 @@ git checkout jorne
 make crkbd:jorne
 ```
 
-You can also just copy keymap files from keyboards/crkbd/keymaps/jorne to your copy of the official QMK firmware and build it from there.
+You can also just copy keymap files from [keyboards/crkbd/keymaps/jorne](https://github.com/joric/qmk/tree/jorne/keyboards/crkbd/keymaps/jorne/) to your copy of the official QMK firmware and build it from there.
 
 ## Misc
 ### jorne-rgbm
