@@ -53,9 +53,6 @@ There is also an experimental [jorne-rgbm](https://github.com/joric/qmk/tree/jor
 ### jorne-std
 (New!) There's also an experimental [jorne-std](https://github.com/joric/qmk/tree/jorne-std/keyboards/jorne) branch, QMK split_common based (forked from Kyria) that uses the latest split_common features (Corne is not yet converted to split_common). Note that its current version made for 128x64 display (for debugging).
 
-### crkbd_ble
-Also see [[crkbd_ble]] for the wireless version.
-
 ## References
 
 * https://github.com/joric/jorne/wiki (Jorne keyboard hardware wiki)
