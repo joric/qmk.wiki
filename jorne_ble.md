@@ -1,10 +1,12 @@
 This article is about nRFMicro-based wireless keyboard firmware. For the wired version see [[jorne]].
 
-## Basics
+## TL;DR
 
 Keyboard works as master (left half) and slave (right half). Master pairs to the computer via Bluetooth HID, slave pairs to master via BLEUart (slave half is not communicating with the computer), so there's only one Bluetooth keyboard. For pairing reset bonds on master with raise + lower + reset and pair the device normaly.
 
 Master searches for the slave half automatically. If slave half it's not pairing, reset bonds on slave with raise + lower + shift while powering it on (hold keys, flip power switch, then release the keys). Then power cycle the master to connect.
+
+To update firmware plug in USB, double click reset button, drag and drop uf2 file to the USB drive.
 
 ## Firmware repository
 
@@ -15,8 +17,6 @@ Master searches for the slave half automatically. If slave half it's not pairing
 
 * [master.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/master.uf2) (left half)
 * [slave.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/slave.uf2) (right half)
-
-Plug in USB, double click reset button, drag and drop uf2 file to the USB drive.
 
 ## Layout
 
