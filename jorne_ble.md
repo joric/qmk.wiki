@@ -6,7 +6,7 @@ This keyboard uses two separate firmware files for master (left half) and slave 
 
 Master pairs to the computer via Bluetooth HID. To pair the master to the computer reset bonds on master with raise + lower + reset and pair the Bluetooth keyboard as usual.
 
-Slave pairs to master automatically via BLEUart. If slave is not repsonding, reset bonds on slave with raise + lower + shift while powering it on (hold keys, flip power switch, then release the keys).
+Slave pairs to master internally (via BLEUart). If slave is not repsonding, reset bonds on slave with raise + lower + shift while powering it on (hold keys, flip power switch, then release the keys).
 
 To update firmware, plug in USB, double press reset button, drag and drop uf2 file to the USB drive, then flash the slave half the same way. 
 
