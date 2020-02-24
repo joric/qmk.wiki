@@ -1,5 +1,9 @@
 This article is about nRFMicro-based wireless keyboard firmware. For the wired version see [[jorne]].
 
+## Basics
+
+Keyboard works as master (left half) and slave (right half). Master pairs to the computer via Bluetooth HID, slave pairs to master via BLEUart (slave half is not communicating with the computer), so there's only one Bluetooth device.
+
 ## Firmware repository
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne
