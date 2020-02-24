@@ -3,6 +3,10 @@
 
 This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wiki) firmware. For the [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[jorne_ble]].
 
+## Hardware
+
+* https://github.com/joric/jorne/
+
 ## Layout
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbtog</kbd> turn RGB on and off
