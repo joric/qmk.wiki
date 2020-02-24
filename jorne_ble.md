@@ -16,7 +16,7 @@ Master searches for the slave half automatically. If slave half it's not pairing
 * [master.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/master.uf2) (left half)
 * [slave.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/slave.uf2) (right half)
 
-Double click reset button, drag and drop uf2 file to the USB drive, it reboots and updates automatically.
+Plug in USB, double click reset button, drag and drop uf2 file to the USB drive.
 
 ## Layout
 
