@@ -50,8 +50,6 @@ The `echo dfu| plink.exe -serial com26` line is to reset into dfu bootloader, yo
 
 There's also an online Helix font editor: https://helixfonteditor.netlify.com/
 
-![](https://i.imgur.com/I1VA7MW.jpg)
-
 ### TODO
 
 * Underglow (only works on master, Raise + Lower + LRST and then LSMOD for RGB modes)
