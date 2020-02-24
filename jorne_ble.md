@@ -50,6 +50,8 @@ There's also an online Helix font editor: https://helixfonteditor.netlify.com/
 
 ## Issues
 
+* LEDs only light up with USB plugged in, don't know why (internal clock issues?)
+
 There are numerous EEPROM problems in the Sekigon's QMK version ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/)). First of all, `quantum/rgblight.c` doesn't support eeprom other than AVR and even with patched `rgblight.c` eeprom doesn't get written and doesn't restore saved state after reset. Maybe wrong chip or wrong bootloader, I'm investigating. Anyway, `rgblight.c` still needs those `#ifdef __AVR__` removed to even start interacting with eeprom.
 
 ## Debugging
