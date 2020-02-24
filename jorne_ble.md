@@ -1,5 +1,15 @@
 This article is about nRFMicro-based wireless keyboard firmware. For the wired version see [[jorne]].
 
+## Firmware repository
+
+* https://github.com/joric/qmk_firmware/tree/nrf52-jorne
+* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (layout)
+
+## Downloads
+
+* [master.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/master.uf2) (left half)
+* [slave.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/slave.uf2) (right half)
+
 ## TL;DR
 
 This keyboard uses two separate firmware files for master (left half) and slave (right half). 
@@ -18,15 +28,6 @@ To charge the batteries you also have to plug the USB cable to the corresponding
 
 LED backlighting doesn't work in Bluetooth mode, it works only when USB is plugged in.
 
-## Firmware repository
-
-* https://github.com/joric/qmk_firmware/tree/nrf52-jorne
-* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (layout)
-
-## Downloads
-
-* [master.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/master.uf2) (left half)
-* [slave.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/slave.uf2) (right half)
 
 ## Layout
 
