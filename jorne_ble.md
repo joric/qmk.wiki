@@ -2,7 +2,7 @@ This article is about nRFMicro-based wireless keyboard firmware. For the wired v
 
 ## TL;DR
 
-This keyboard uses two separate firmware files for master (left half) and slave (right half). To update firmware, plug in USB, double press reset button, drag and drop uf2 file to the USB drive, then flash the slave half the same way. 
+This keyboard uses two separate firmware files for master (left half) and slave (right half). To update firmware, plug in USB, double press reset button, drag and drop uf2 file to the USB drive, then flash the slave half the same way. To charge the battery you also have to plug USB to the corresponding half, TRRS isn't wired for charging.
 
 Master pairs to the computer via Bluetooth HID. To pair the master to the computer reset bonds on master with raise + lower + reset and pair the Bluetooth keyboard as usual.
 
@@ -11,8 +11,6 @@ Master pairs to the computer via Bluetooth HID. To pair the master to the comput
 Slave pairs to master automatically (via BLEUart). If slave is not repsonding, reset bonds on slave with raise + lower + shift while powering it on (hold keys, flip power switch, then release the keys).
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> (hold on powering on) reset bonds on slave (right half)
-
-To charge the battery you have to plug USB to the corresponding half, TRRS isn't wired for charging.
 
 ## Firmware repository
 
