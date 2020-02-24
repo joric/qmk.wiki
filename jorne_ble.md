@@ -4,7 +4,7 @@ This article is about nRFMicro-based wireless keyboard firmware. For the wired v
 
 This QMK branch works as master (left half) and slave (right half), there are two separate files.
 
-Master pairs to the computer via Bluetooth HID, To pair the master to the computer reset bonds on master with raise + lower + reset and pair the device normaly.
+Master pairs to the computer via Bluetooth HID. To pair the master to the computer reset bonds on master with raise + lower + reset and pair the device normaly.
 
 Slave pairs to master automatically via BLEUart. If slave is not repsonding, reset bonds on slave with raise + lower + shift while powering it on (hold keys, flip power switch, then release the keys).
 
