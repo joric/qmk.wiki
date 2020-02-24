@@ -26,7 +26,7 @@ To update firmware, plug in USB, double press reset button, drag and drop uf2 fi
 
 To charge the batteries you also have to plug the USB cable to the corresponding half, TRRS isn't wired for charging.
 
-LED backlighting doesn't work in Bluetooth mode, it works only when USB is plugged in (firmware bug).
+LED backlighting doesn't work in Bluetooth mode, works only when USB is plugged in (firmware bug).
 
 
 ## Layout
