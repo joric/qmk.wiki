@@ -11,6 +11,13 @@ This article is about nRFMicro-based wireless keyboard firmware. For the wired v
 
 ## Layout
 
+## Layout
+
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Reset</kbd> pairing mode on master
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> pairing mode on slave (hold on power on)
+
+![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
+
 Hold 3 thumb keys on power on to reset bonds and enter pairing mode.
 
 Make sure Master (left) half is reversed (solder jumpers on the bottom side). CAREFULLY check the wiring, make
