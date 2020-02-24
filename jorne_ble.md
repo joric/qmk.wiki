@@ -28,9 +28,9 @@ Batteries have to be charged separately for both halves as well, you can't charg
 
 ## Layout
 
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> (normal) show battery voltage in mV (for debugging)
-
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
+
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> shows battery voltage in mV (for debugging)
 
 Hold 3 thumb keys on power on to reset bonds and enter pairing mode.
 
