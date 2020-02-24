@@ -6,7 +6,7 @@ Wireless keyboard works as master (left half) and slave (right half). Master pai
 
 If slave half it's not working, reset bonds on slave with raise + lower + shift while powering it on (hold keys, flip power switch, then release the keys). Then power cycle the master to reconnect.
 
-To update firmware plug in USB, double click reset button, drag and drop uf2 file to the USB drive.
+To update firmware plug in USB, double click reset button, drag and drop uf2 file to the USB drive. Flash master, than insert USB into slave and flash slave the same way. Mind that the batery doesn't charge via the TRRS connector as well.
 
 ## Firmware repository
 
