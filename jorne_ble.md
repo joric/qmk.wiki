@@ -6,7 +6,11 @@ This keyboard uses two separate firmware files for master (left half) and slave 
 
 Master pairs to the computer via Bluetooth HID. To pair the master to the computer reset bonds on master with raise + lower + reset and pair the Bluetooth keyboard as usual.
 
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Reset</kbd> reset bonds and enter pairing mode on master (left half)
+
 Slave pairs to master automatically (via BLEUart). If slave is not repsonding, reset bonds on slave with raise + lower + shift while powering it on (hold keys, flip power switch, then release the keys).
+
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> (hold on powering on) reset bonds on slave (right half)
 
 To update firmware, plug in USB, double press reset button, drag and drop uf2 file to the USB drive, then flash the slave half the same way. 
 
@@ -24,8 +28,6 @@ Batteries have to be charged separately for both halves as well, you can't charg
 
 ## Layout
 
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Reset</kbd> reset bonds and enter pairing mode on master (left half)
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> (hold on powering on) reset bonds on slave (right half)
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> (normal) show battery voltage in mV (for debugging)
 
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
