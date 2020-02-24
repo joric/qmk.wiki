@@ -2,7 +2,7 @@ This article is about nRFMicro-based wireless keyboard firmware. For the wired v
 
 ## TL;DR
 
-Wireless keyboard works as master (left half) and slave (right half). Master pairs to the computer via Bluetooth HID, slave pairs only to master via BLEUart, so there's only one Bluetooth keyboard in the system. For pairing reset bonds on master with raise + lower + reset and pair the device normaly.
+Wireless keyboard works as master (left half) and slave (right half). Master pairs to the computer via Bluetooth HID, slave pairs only to master via BLEUart, so there's only one Bluetooth keyboard in the computer. For pairing reset bonds on master with raise + lower + reset and pair the device normaly.
 
 Master searches for the slave half automatically. If slave half it's not pairing, reset bonds on slave with raise + lower + shift while powering it on (hold keys, flip power switch, then release the keys). Then power cycle the master to connect.
 
