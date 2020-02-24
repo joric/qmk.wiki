@@ -2,7 +2,8 @@ This article is about nRFMicro-based wireless keyboard firmware. For the wired v
 
 ## Firmware repository
 
-* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble
+* https://github.com/joric/qmk_firmware/tree/nrf52-jorne
+* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (layout)
 
 ## Downloads
 
