@@ -12,7 +12,7 @@ Slave pairs to master automatically (via BLEUart). If slave is not repsonding, r
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> (hold on powering on) reset bonds on slave (right half)
 
-To charge the batteries you have to plug USB to the half you want to charge, TRRS won't help.
+To charge the battery you have to plug USB to the half you want to charge, TRRS won't help.
 
 ## Firmware repository
 
