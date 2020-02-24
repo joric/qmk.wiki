@@ -14,7 +14,7 @@ Slave pairs to master automatically (via BLEUart). If slave is not repsonding, r
 
 To charge the batteries you'd also have to plug the USB cable to the corresponding half, TRRS isn't wired for charging.
 
-LED backlighting doesn't work in Bluetooth mode, it works only when USB is plugged in. Also there's no RGB sync between the halves.
+LED backlighting doesn't work in Bluetooth mode, it works only when USB is plugged in.
 
 ## Firmware repository
 
