@@ -14,7 +14,7 @@ This article is about nRFMicro-based wireless keyboard firmware. For the wired v
 ## Layout
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Reset</kbd> reset bonds and enter pairing mode on master (left half)
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> (hold on power on) reset bonds and enter pairing mode on slave (right half)
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> (hold on power on) reset bonds on slave (right half)
 
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
 
