@@ -4,7 +4,7 @@ This article is about nRFMicro-based wireless keyboard firmware. For the wired v
 
 This keyboard uses two separate firmware files for master (left half) and slave (right half).
 
-Master pairs to the computer via Bluetooth HID. To pair the master to the computer reset bonds on master with raise + lower + reset and pair the device normaly.
+Master pairs to the computer via Bluetooth HID. To pair the master to the computer reset bonds on master with raise + lower + reset and pair the Bluetooth keyboard as usual.
 
 Slave pairs to master automatically via BLEUart. If slave is not repsonding, reset bonds on slave with raise + lower + shift while powering it on (hold keys, flip power switch, then release the keys).
 
