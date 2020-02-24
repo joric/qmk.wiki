@@ -2,9 +2,11 @@ This article is about nRFMicro-based wireless keyboard firmware. For the wired v
 
 ## TL;DR
 
-This QMK branch works as master (left half) and slave (right half), there are two separate firmwares. Master pairs to the computer via Bluetooth HID, slave pairs only to master via BLEUart, so there's a single Bluetooth keyboard. For pairing reset bonds on master with raise + lower + reset and pair the device normaly.
+This QMK branch works as master (left half) and slave (right half), there are two separate files.
 
-If slave half it's not working, reset bonds on slave with raise + lower + shift while powering it on (hold keys, flip power switch, then release the keys). Then power cycle the master to reconnect.
+Master pairs to the computer via Bluetooth HID, To pair the master to the computer reset bonds on master with raise + lower + reset and pair the device normaly.
+
+Slave pairs to master automatically via BLEUart. If slave is not repsonding, reset bonds on slave with raise + lower + shift while powering it on (hold keys, flip power switch, then release the keys).
 
 To update firmware plug in USB, double click reset button, drag and drop uf2 file to the USB drive. Flash master, than insert USB into slave and flash slave the same way. Mind that the batery doesn't charge via the TRRS connector as well.
 
