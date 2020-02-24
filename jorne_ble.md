@@ -8,7 +8,9 @@ Master pairs to the computer via Bluetooth HID, To pair the master to the comput
 
 Slave pairs to master automatically via BLEUart. If slave is not repsonding, reset bonds on slave with raise + lower + shift while powering it on (hold keys, flip power switch, then release the keys).
 
-To update firmware, plug in USB, double press reset button, drag and drop uf2 file to the USB drive, then flash the slave half the same way. Mind that the batery doesn't charge via the TRRS connector as well.
+To update firmware, plug in USB, double press reset button, drag and drop uf2 file to the USB drive, then flash the slave half the same way. 
+
+Batteries have to be charged separately for both halves as well, you can't charge both batteries via the TRRS connector.
 
 ## Firmware repository
 
