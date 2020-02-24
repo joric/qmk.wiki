@@ -11,8 +11,6 @@ This article is about nRFMicro-based wireless keyboard firmware. For the wired v
 
 ## Layout
 
-## Layout
-
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Reset</kbd> reset bonds and enter pairing mode on master (left half)
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> (hold on powering on) reset bonds on slave (right half)
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> (normal) show battery voltage in mV (for debugging)
