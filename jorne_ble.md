@@ -55,9 +55,7 @@ The `echo dfu| plink.exe -serial com26` line is to reset into dfu bootloader, yo
 
 * Bluetooth master/slave, pairing, resetting bonds (hold 3 thumb keys on power on)
 * OLED screen (merged from https://github.com/sekigon-gonnoc/qmk_firmware/pull/13)
-* Helidox/Corne logo changer script, made in a few minutes ([crkbd_logo_converter.py](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/lib/crkbd_logo_converter.py))
-
-There's also an online Helix font editor: https://helixfonteditor.netlify.com/
+* You can use my Helidox/Corne logo changer script ([crkbd_logo_converter.py](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/lib/crkbd_logo_converter.py)) or the [online Helix font editor](https://helixfonteditor.netlify.com).
 
 ### TODO
 
