@@ -21,7 +21,7 @@ This article is about [nRFMicro](https://github.com/joric/nrfmicro/wiki/) based 
 
 This keyboard uses two separate firmware files for master (left half) and slave (right half). 
 
-Master pairs to the computer via Bluetooth HID. To pair the master to the computer reset bonds on master with <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Reset</kbd> and pair the Bluetooth keyboard as usual.
+Master pairs to the computer via Bluetooth HID. To pair the master to the computer reset bonds on master with <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Win</kbd> and pair the Bluetooth keyboard as usual.
 
 Slave pairs to master automatically via BLEUart. If it's not responding, reset bonds on slave by holding three thumb keys <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> while powering on (flip power switch, release the keys).
 
