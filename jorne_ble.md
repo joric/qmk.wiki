@@ -27,9 +27,7 @@ Slave pairs to master automatically via BLEUart. If it's not responding, reset b
 
 To update firmware, plug in USB, double press reset button, drag and drop uf2 file to the USB drive, then flash the slave half the same way.
 
-To charge the batteries you also have to plug the USB cable to the corresponding half, TRRS isn't wired for charging.
-
-LED backlighting doesn't work in Bluetooth mode, works only when USB is plugged in (firmware bug).
+To charge the batteries you have to plug the USB cable to the corresponding half, TRRS isn't wired for charging. LED backlighting doesn't work in Bluetooth mode, works only when USB is plugged in (firmware bug).
 
 
 ## Layout
