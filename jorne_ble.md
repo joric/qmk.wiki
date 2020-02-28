@@ -25,7 +25,7 @@ Master pairs to the computer via Bluetooth HID. To pair the master to the comput
 
 Slave pairs to master automatically via BLEUart. If it's not responding, reset bonds on slave by holding three thumb keys <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> while powering on (flip power switch, release the keys).
 
-To update firmware, plug in USB, double press reset button, drag and drop uf2 file to the USB drive, then flash the slave half the same way.
+To update firmware, plug in USB in the corresponding half, double press reset button, drag and drop uf2 file to the USB drive, then flash the other half the same way.
 
 To charge the batteries you have to plug the USB cable to the corresponding half, TRRS isn't wired for charging. LED backlighting currently works only with USB plugged in.
 
