@@ -7,15 +7,15 @@ This article is about [nRFMicro](https://github.com/joric/nrfmicro/wiki/) based 
 
 ## Downloads
 
-### Latest
-
-* [master.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/master.uf2) (left half)
-* [slave.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/slave.uf2) (right half)
-
 ### Stable
 
 * [master.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/stable/master.uf2) (left half)
 * [slave.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/stable/slave.uf2) (right half)
+
+### Latest
+
+* [master.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/master.uf2) (left half)
+* [slave.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/slave.uf2) (right half)
 
 ## TL;DR
 
