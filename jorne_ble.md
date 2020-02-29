@@ -3,7 +3,7 @@ This article is about [nRFMicro](https://github.com/joric/nrfmicro/wiki/) based 
 ## Firmware repository
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne
-* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (layout)
+* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (keymap)
 
 ## Downloads
 
