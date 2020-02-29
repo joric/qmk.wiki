@@ -1,7 +1,9 @@
-* https://github.com/joric/qmk/tree/jorne
-* https://github.com/joric/qmk/tree/jorne/keyboards/crkbd/keymaps/jorne
-
 This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wiki) firmware. For the [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[jorne_ble]].
+
+## Firmware repository
+
+* https://github.com/joric/qmk/tree/jorne
+* https://github.com/joric/qmk/tree/jorne/keyboards/crkbd/keymaps/jorne (keymap)
 
 ## Hardware
 
