@@ -60,7 +60,7 @@ The `echo dfu| plink.exe -serial com26` line is to reset into dfu bootloader, yo
 
 ### TODO
 
-* Underglow (only works on master, Raise + Lower + LRST and then LSMOD for RGB modes)
+* Underglow (only works on master, Raise + Lower + LRST and then LSMOD for RGB modes), see [#28](https://github.com/sekigon-gonnoc/qmk_firmware/issues/28)
 
 ## Issues
 
