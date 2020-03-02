@@ -44,7 +44,7 @@ Use provided build scripts to build uf2 binaries:
 * https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/build.cmd
 * https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/build_slave.cmd
 
-The `echo dfu| plink.exe -serial com26` line is to reset into dfu bootloader, you may just press reset twice.
+The `echo dfu| plink.exe -serial com26` is to reset into bootloader, you may just press reset twice.
 
 ## Status
 ### Works
