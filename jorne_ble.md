@@ -5,7 +5,9 @@ This article is about [nRFMicro](https://github.com/joric/nrfmicro/wiki/) based 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (keymap)
 
-## Downloads
+## Uploading firmware
+
+To update firmware, plug in USB in the corresponding half, double press reset button, drag and drop uf2 file to the USB drive, then flash the other half the same way.
 
 ### Stable
 
@@ -17,6 +19,8 @@ This article is about [nRFMicro](https://github.com/joric/nrfmicro/wiki/) based 
 * [master.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/master.uf2) (left half)
 * [slave.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/slave.uf2) (right half)
 
+
+
 ## TL;DR
 
 This keyboard uses two separate firmware files for master (left half) and slave (right half). 
@@ -24,8 +28,6 @@ This keyboard uses two separate firmware files for master (left half) and slave 
 Master pairs to the computer via Bluetooth HID. To pair the master to the computer reset bonds on master with <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Win</kbd> and pair the Bluetooth keyboard as usual.
 
 Slave pairs to master automatically via BLEUart. If it's not responding, reset bonds on slave by holding three thumb keys <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>BckSp</kbd> while powering on (flip power switch, release the keys).
-
-To update firmware, plug in USB in the corresponding half, double press reset button, drag and drop uf2 file to the USB drive, then flash the other half the same way.
 
 To charge the battery you also have to plug USB cable in the corresponding half, TRRS isn't wired for charging. LED backlighting currently works only with USB plugged in.
 
