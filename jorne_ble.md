@@ -7,7 +7,7 @@ This article is about [nRFMicro](https://github.com/joric/nrfmicro/wiki/) based 
 
 ## Uploading firmware
 
-To update firmware, plug in USB in the corresponding half, double press reset button, drag and drop uf2 file to the USB drive, then flash the other half the same way.
+To update firmware, plug in USB in the corresponding half (left is master, right is slave), double press reset button, drag and drop uf2 file to the USB drive, then flash the other half the same way.
 
 ### Stable
 
