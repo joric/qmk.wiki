@@ -29,7 +29,7 @@ Master pairs to the computer via Bluetooth HID. To pair the master to the comput
 
 Slave pairs to master automatically via BLEUart. If it's not responding, reset bonds on slave by holding three thumb keys <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>BckSp</kbd> while powering on (flip power switch, release the keys).
 
-To charge the battery you also have to plug USB cable in the corresponding half, TRRS isn't wired for charging. LED backlighting currently works only with USB plugged in.
+To charge the battery you have to plug USB cable in the corresponding half, TRRS isn't wired for charging. LED backlighting currently works only with USB plugged in.
 
 
 ## Layout
