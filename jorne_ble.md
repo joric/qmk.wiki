@@ -21,8 +21,6 @@ To charge the battery you have to plug USB cable in the corresponding half, TRRS
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> shows battery voltage in mV (for debugging)
 
-Hold 3 thumb keys on power on to reset bonds and enter pairing mode.
-
 ## Uploading firmware
 
 To update firmware, plug in USB in the corresponding half (left is master, right is slave), double press reset button, drag and drop uf2 file to the USB drive, then flash the other half the same way.
@@ -36,11 +34,6 @@ To update firmware, plug in USB in the corresponding half (left is master, right
 
 * [master.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/master.uf2) (left half)
 * [slave.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/slave.uf2) (right half)
-
-## TL;DR
-
-
-
 
 ## Building
 
