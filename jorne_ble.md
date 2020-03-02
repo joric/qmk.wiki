@@ -5,6 +5,14 @@ This article is about [nRFMicro](https://github.com/joric/nrfmicro/wiki/) based 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (keymap)
 
+## Layout
+
+![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
+
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> shows battery voltage in mV (for debugging)
+
+Hold 3 thumb keys on power on to reset bonds and enter pairing mode.
+
 ## Uploading firmware
 
 To update firmware, plug in USB in the corresponding half (left is master, right is slave), double press reset button, drag and drop uf2 file to the USB drive, then flash the other half the same way.
@@ -32,13 +40,7 @@ Slave pairs to master automatically via BLEUart. If it's not responding, reset b
 To charge the battery you have to plug USB cable in the corresponding half, TRRS isn't wired for charging. LED backlighting currently works only with USB plugged in.
 
 
-## Layout
-
-![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
-
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> shows battery voltage in mV (for debugging)
-
-Hold 3 thumb keys on power on to reset bonds and enter pairing mode.
+## Misc
 
 Make sure Master (left) half is reversed (solder jumpers on the bottom side). CAREFULLY check the wiring, make
 sure VCC and GND match. Double check battery polarity or you will fry the charger.
