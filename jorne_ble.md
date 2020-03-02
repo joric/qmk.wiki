@@ -27,8 +27,6 @@ To update firmware, plug in USB in the corresponding half (left is master, right
 * [master.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/master.uf2) (left half)
 * [slave.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/slave.uf2) (right half)
 
-
-
 ## TL;DR
 
 This keyboard uses two separate firmware files for master (left half) and slave (right half). 
