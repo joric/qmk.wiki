@@ -5,6 +5,16 @@ This article is about [nRFMicro](https://github.com/joric/nrfmicro/wiki/) based 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (keymap)
 
+## TL;DR
+
+This keyboard uses two separate firmware files for master (left half) and slave (right half). 
+
+Master pairs to the computer via Bluetooth HID. To pair the master to the computer reset bonds on master with <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Win</kbd> and pair the Bluetooth keyboard as usual.
+
+Slave pairs to master automatically via BLEUart. If it's not responding, reset bonds on slave by holding three thumb keys <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>BckSp</kbd> while powering on (flip power switch, release the keys).
+
+To charge the battery you have to plug USB cable in the corresponding half, TRRS isn't wired for charging. LED backlighting currently works only with USB plugged in.
+
 ## Layout
 
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
@@ -29,16 +39,10 @@ To update firmware, plug in USB in the corresponding half (left is master, right
 
 ## TL;DR
 
-This keyboard uses two separate firmware files for master (left half) and slave (right half). 
-
-Master pairs to the computer via Bluetooth HID. To pair the master to the computer reset bonds on master with <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Win</kbd> and pair the Bluetooth keyboard as usual.
-
-Slave pairs to master automatically via BLEUart. If it's not responding, reset bonds on slave by holding three thumb keys <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>BckSp</kbd> while powering on (flip power switch, release the keys).
-
-To charge the battery you have to plug USB cable in the corresponding half, TRRS isn't wired for charging. LED backlighting currently works only with USB plugged in.
 
 
-## Misc
+
+## Building
 
 Make sure Master (left) half is reversed (solder jumpers on the bottom side). CAREFULLY check the wiring, make
 sure VCC and GND match. Double check battery polarity or you will fry the charger.
