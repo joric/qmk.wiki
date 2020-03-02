@@ -37,11 +37,7 @@ To update firmware, plug in USB in the corresponding half (left is master, right
 
 ## Building
 
-Make sure Master (left) half is reversed (solder jumpers on the bottom side). CAREFULLY check the wiring, make
-sure VCC and GND match. Double check battery polarity or you will fry the charger.
-
-Master is reversed for legacy split designs, like Iris, Nyquist, etc. just to keep the antenna up on both sides.
-For identical boards add or remove `CFLAGS += -DFLIPPED_NRFMICRO` appropriately (rules.mk).
+The board could be is reversed for legacy split designs, like Iris, Nyquist, etc. just to keep the antenna up on both sides. Add or remove `CFLAGS += -DFLIPPED_NRFMICRO` appropriately (rules.mk).
 
 Use provided build scripts to build uf2 binaries:
 
