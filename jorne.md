@@ -45,8 +45,6 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep
 
 So you'd need to flash each half with the main firmware and then with eep settings.
 
-It's also possible to flash USB Mass Storage bootloader and use USB: https://github.com/joric/lufa/wiki
-
 ## Building
 
 Either checkout and build my [jorne](https://github.com/joric/qmk/tree/jorne) fork or copy keymap files from `keyboards/crkbd/keymaps/jorne` to your copy of the official QMK firmware and build it there.
@@ -54,6 +52,13 @@ Either checkout and build my [jorne](https://github.com/joric/qmk/tree/jorne) fo
 Builds as `make crkbd:jorne` (also compatible with default firmware, extra key can be snapped off).
 
 ## Misc
+
+### USB Mass Storage Bootloader
+
+It's also possible to flash USB Mass Storage bootloader and use USB for updates but it takes extra 2K:
+
+* https://github.com/joric/lufa/wiki
+
 ### jorne-rgbm
 
 There is also an experimental [jorne-rgbm](https://github.com/joric/qmk/tree/jorne-rgbm/) branch where I'm trying advanced RGB matrix effects such as digital rain (also see [#5998](https://github.com/qmk/qmk_firmware/pull/5998)). Remapping a physical RGB LEDs location is pretty complicated.
