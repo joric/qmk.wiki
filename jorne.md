@@ -45,6 +45,8 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep
 
 So you'd need to flash each half with the main firmware and then with eep settings.
 
+It's also possible to flash USB Mass Storage bootloader and use USB: https://github.com/joric/lufa/wiki
+
 ## Building
 
 Either checkout and build my [jorne](https://github.com/joric/qmk/tree/jorne) fork or copy keymap files from `keyboards/crkbd/keymaps/jorne` to your copy of the official QMK firmware and build it there.
