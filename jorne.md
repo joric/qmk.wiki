@@ -55,7 +55,7 @@ Builds as `make crkbd:jorne` (also compatible with default firmware, extra key c
 
 ### USB Mass Storage Bootloader
 
-It's also possible to flash USB Mass Storage bootloader and use USB for updates but it costs 2Kb:
+It's possible to flash USB Mass Storage bootloader and use USB Drive for updates but it costs 2Kb:
 
 * https://github.com/joric/lufa/wiki
 
