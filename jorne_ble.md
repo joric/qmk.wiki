@@ -4,7 +4,7 @@ This article is about [nRFMicro](https://github.com/joric/nrfmicro/wiki/) based 
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (keymap)
-* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original fork)
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original QMK fork)
 
 ## TL;DR
 
