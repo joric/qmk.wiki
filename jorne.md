@@ -26,7 +26,7 @@ This firmware supports Jian layout, OLED screens and 56 LEDs, including ambient 
 
 * [crkbd_rev1_jorne.hex](https://github.com/joric/qmk/releases/download/jorne/crkbd_rev1_jorne.hex) (the latest .hex from the [Releases](https://github.com/joric/qmk/releases) section)
 
-To upload the firmware, press Reset shortly and run this within 8 seconds (assuming COM11 is Pro Micro bootloader port, you can peek it up in reset mode using Device Manager or dmesg):
+To upload the firmware, press Reset shortly and run this within 8 seconds (assuming COM11 is Pro Micro bootloader port, you can peek it up in reset mode using Device Manager after pressing reset):
 
 ```
 avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:crkbd_rev1_jorne.hex
