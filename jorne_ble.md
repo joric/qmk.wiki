@@ -12,7 +12,7 @@ This keyboard uses two separate firmware files for master (left half) and slave 
 
 Master pairs to the computer via Bluetooth HID. To pair the master to the computer reset bonds on master with <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Win</kbd> and pair the Bluetooth keyboard as usual.
 
-Slave pairs to master automatically via BLEUart. Reset slave by holding three thumb keys <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>BckSp</kbd> while powering on (turn slave on, release keys). Turn master on to connect.
+Slave pairs to master automatically via BLEUart. Reset bonds on slave by holding three thumb keys <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>BckSp</kbd> while powering on (turn slave on, release keys). Turn master on to connect.
 
 To charge the battery you have to plug USB cable in the corresponding half, TRRS isn't wired for charging. LED backlighting currently works only with USB plugged in.
 
