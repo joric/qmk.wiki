@@ -20,7 +20,7 @@ To charge the battery you have to plug USB cable in the corresponding half, TRRS
 
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
 
-* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> shows battery voltage in mV (for debugging)
+* <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> types battery voltage in mV (for debugging)
 
 ## Uploading firmware
 
