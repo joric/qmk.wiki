@@ -1,11 +1,13 @@
 This article is about [nRFMicro](https://github.com/joric/nrfmicro/wiki/) based wireless keyboard firmware. For the wired version see [[jorne]].
 
+Please read nRFMicro software article first:
+
+* https://github.com/joric/nrfmicro/wiki/Software
+
 ## Firmware repository
 
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (keymap)
-* https://github.com/joric/nrfmicro/wiki/Software (nRFMicro software article)
-* https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x (nRF5x SDK)
 
 ## TL;DR
 
