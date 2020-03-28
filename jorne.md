@@ -50,7 +50,7 @@ So you'd need to flash each half with the main firmware and then with eep settin
 The firmware is compatible with crkbd keymaps (extra key can be snapped off). You can either:
 
 * Checkout and build my jorne fork: https://github.com/joric/qmk/tree/jorne
-* (Or) copy files from [keyboards/crkbd/keymaps/jorne](https://github.com/joric/qmk/tree/jorne/keyboards/crkbd/keymaps/jorne) to your copy of QMK and build from there
+* (Or) copy keymap from [keyboards/crkbd/keymaps/jorne](https://github.com/joric/qmk/tree/jorne/keyboards/crkbd/keymaps/jorne) to your QMK and build from there
 
 To build, run `make crkbd:jorne` from the QMK root directory.
 
