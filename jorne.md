@@ -56,7 +56,7 @@ To build, run `make crkbd:jorne` from the QMK root directory.
 
 ## Misc
 
-### Changing the default logo
+### Corne logo changer
 
 Use Helix font editor (https://helixfonteditor.netlify.app) to edit your glcdfont.c.
 
