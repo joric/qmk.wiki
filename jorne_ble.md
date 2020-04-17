@@ -41,8 +41,6 @@ To update firmware, plug in USB in the corresponding half (left is master, right
 
 ## Building
 
-The board could be reversed for legacy split designs, like Iris, Nyquist, etc. just to keep the antenna up on both sides. You can edit `rules.mk` to add or remove `CFLAGS += -DFLIPPED_NRFMICRO` appropriately.
-
 Use provided build scripts to build uf2 binaries:
 
 * https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/build.cmd
