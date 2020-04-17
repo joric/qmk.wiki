@@ -56,6 +56,12 @@ To build, run `make crkbd:jorne` from the QMK root directory.
 
 ## Misc
 
+### Changing the default logo
+
+Use Helix font editor (https://helixfonteditor.netlify.app) to edit lib/glcdfont.c
+
+![](https://i.imgur.com/1HDrd1P.png)
+
 ### USB Mass Storage Bootloader
 
 It's possible to flash USB Mass Storage bootloader and use USB Drive for updates but it costs 2Kb:
