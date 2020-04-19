@@ -62,6 +62,8 @@ Use Helix font editor (https://helixfonteditor.netlify.app) to edit your glcdfon
 
 ![](https://i.imgur.com/1HDrd1P.png)
 
+I've also made a small [crkbd_logo_converter.py](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/lib/crkbd_logo_converter.py) script, but the site is better.
+
 ### USB Mass Storage Bootloader
 
 It's possible to flash USB Mass Storage bootloader and use USB Drive for updates but it costs 2Kb:
