@@ -91,3 +91,5 @@ help    Show this message
 * https://github.com/joric/nrfmicro (nRFMicro board)
 * https://github.com/joric/jorne (Jorne keyboard hardware)
 * https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (original fork)
+* https://blog.ottijp.com/2019/10/12/corne-cherry-ble-wireless/ (BMP + Corne, in Japanese)
+* https://github.com/ottijp/qmk_firmware/tree/nrf52/keyboards/crkbd_ble (another nrf52 fork for BMP + Corne)
