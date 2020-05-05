@@ -67,7 +67,7 @@ There are numerous EEPROM problems in the Sekigon's QMK version ([nrf52 fork](ht
 
 * Double reset is not working
 
-This is pretty obvious when EXT_GND is off (on nRFMicro 1.1 and the stable firmware) reset button doesn't work too because it uses external GND bus. Either use twizzers or send "dfu" to the debugging serial port to reset too bootloader programmatically.
+This is pretty obvious when EXT_GND is off (on nRFMicro 1.1 and the stable firmware) reset button doesn't work too because it uses external GND bus. Either use twizzers or send "dfu" to the debugging serial port to reset to bootloader programmatically.
 
 ## Debugging
 
