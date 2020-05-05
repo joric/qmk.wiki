@@ -63,6 +63,8 @@ The `echo dfu| plink.exe -serial com26` is to reset into bootloader, you may jus
 
 * LEDs only light up with USB plugged in
 
+See https://github.com/sekigon-gonnoc/qmk_firmware/issues/28
+
 Figures out it was an explicit condition in ws2812 driver:
 ```patch
 diff --git a/drivers/nrf52/ws2812.c b/drivers/nrf52/ws2812.c
