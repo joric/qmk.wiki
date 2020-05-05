@@ -61,13 +61,33 @@ The `echo dfu| plink.exe -serial com26` is to reset into bootloader, you may jus
 
 ## Issues
 
-* LEDs only light up with USB plugged in, don't know why (internal clock issues?)
+* LEDs only light up with USB plugged in
 
-There are numerous EEPROM problems in the Sekigon's QMK version ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/)). First of all, `quantum/rgblight.c` doesn't support eeprom other than AVR and even with patched `rgblight.c` eeprom doesn't get written and doesn't restore saved state after reset. Maybe wrong chip or wrong bootloader, I'm investigating. Anyway, `rgblight.c` still needs those `#ifdef __AVR__` removed to even start interacting with eeprom.
+Figures out it was an explicit condition in ws2812 driver:
+```patch
+diff --git a/drivers/nrf52/ws2812.c b/drivers/nrf52/ws2812.c
+index 048f020ff..57b5f8ec5 100644
+--- a/drivers/nrf52/ws2812.c
++++ b/drivers/nrf52/ws2812.c
+@@ -38,10 +38,7 @@ void pwm_handler(nrfx_pwm_evt_type_t event_type) {
+ }
+ 
+ void ws2812_setleds(LED_TYPE *ledarray, uint16_t number_of_leds) {
+-  if (nrfx_power_usbstatus_get() == NRFX_POWER_USB_STATE_CONNECTED ||
+-      nrfx_power_usbstatus_get() == NRFX_POWER_USB_STATE_READY) {
+-    ws2812_setleds_pin(ledarray, number_of_leds, RGB_DI_PIN);
+-  }
++  ws2812_setleds_pin(ledarray, number_of_leds, RGB_DI_PIN);
+ }
+ 
+ void ws2812_setleds_pin (LED_TYPE *ledarray, uint16_t number_of_leds,uint8_t pinmask){
+```
+
+There are still numerous EEPROM problems in the Sekigon's QMK version ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/)). First of all, `quantum/rgblight.c` doesn't support eeprom other than AVR and even with patched `rgblight.c` eeprom doesn't get written and doesn't restore saved state after reset. Maybe wrong chip or wrong bootloader, I'm investigating. Anyway, `rgblight.c` still needs those `#ifdef __AVR__` removed to even start interacting with eeprom.
 
 * Double reset is not working
 
-This is pretty obvious when EXT_GND is off (on nRFMicro 1.1 and the stable firmware) reset button doesn't work too because it uses external GND bus. Either use twizzers or send "dfu" to the debugging serial port to reset to bootloader programmatically.
+This is pretty obvious when EXT_GND is off (on nRFMicro 1.1 and the stable firmware) reset button doesn't work too because it uses external GND bus. Either use twizzers or send "dfu" to the debugging serial port to reset to bootloader programmatically. Possible software solution would be checking if usb is USB plugged in and enable the power accordingly (see code above).
 
 ## Debugging
 
