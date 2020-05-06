@@ -4,11 +4,6 @@ Please read nRFMicro software article first:
 
 * https://github.com/joric/nrfmicro/wiki/Software
 
-## Firmware repository
-
-* https://github.com/joric/qmk_firmware/tree/nrf52-jorne
-* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (keymap)
-
 ## TL;DR
 
 This keyboard uses two separate firmware files for master (left half) and slave (right half). 
@@ -25,7 +20,14 @@ To charge the battery you have to plug USB cable in the corresponding half, TRRS
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> types battery voltage in mV (for debugging)
 
-## Uploading firmware
+## Firmware
+
+### Firmware repository
+
+* https://github.com/joric/qmk_firmware/tree/nrf52-jorne
+* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (keymap)
+
+### Uploading
 
 To update firmware, plug in USB in the corresponding half (left is master, right is slave), double press reset button, drag and drop uf2 file to the USB drive, then flash the other half the same way.
 
