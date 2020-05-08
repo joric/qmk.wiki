@@ -12,7 +12,7 @@ Master pairs to the computer via Bluetooth HID. To pair the master to the comput
 
 Slave pairs to master automatically via BLEUart. Reset bonds on slave by holding three thumb keys <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>BckSp</kbd> while powering on (turn slave on, release keys). Turn master on to connect.
 
-To charge the battery you have to plug USB cable in the corresponding half, TRRS cable is not used in wireless mode and it isn't wired for charging.
+To charge the battery you have to plug USB cable in the corresponding half, **TRRS cable is not used in wireless mode** and it isn't wired for charging.
 
 ## Layout
 
