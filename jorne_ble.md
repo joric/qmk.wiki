@@ -1,4 +1,4 @@
-This is the alpha dual mode version. Please read [Software](https://github.com/joric/nrfmicro/wiki/Software) article first. For the wired version see [[jorne]].
+This is the wireless version. Please read nRFMicro [Software](https://github.com/joric/nrfmicro/wiki/Software) article first. For the wired version see [[jorne]].
 
 ## BATTERY LIFE
 
