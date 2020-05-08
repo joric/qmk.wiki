@@ -4,6 +4,10 @@ Please read nRFMicro software article first:
 
 * https://github.com/joric/nrfmicro/wiki/Software
 
+## BATTERY LIFE
+
+I HAVE NO FUCKING IDEA
+
 ## TL;DR
 
 This keyboard uses two separate firmware files for master (left half) and slave (right half). 
