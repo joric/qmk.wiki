@@ -57,7 +57,7 @@ The `echo dfu| plink.exe -serial com26` is to reset into bootloader, you may jus
 
 * Bluetooth master/slave, pairing, resetting bonds (hold 3 thumb keys on power on)
 * OLED screen (merged from https://github.com/sekigon-gonnoc/qmk_firmware/pull/13)
-* RGB Underglow and RGB sync, see [#28](https://github.com/sekigon-gonnoc/qmk_firmware/issues/28)
+* RGB sync, see https://github.com/sekigon-gonnoc/qmk_firmware/issues/28
 
 ### Issues
 * Double reset works funny in the stable firmware
