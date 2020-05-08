@@ -87,7 +87,7 @@ index 048f020ff..57b5f8ec5 100644
 
 There are still numerous EEPROM problems in the Sekigon's QMK version ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/)). First of all, `quantum/rgblight.c` doesn't support eeprom other than AVR and even with patched `rgblight.c` eeprom doesn't get written and doesn't restore saved state after reset. Maybe wrong chip or wrong bootloader, I'm investigating. Anyway, `rgblight.c` still needs those `#ifdef __AVR__` removed to even start interacting with eeprom.
 
-**Everything FIXED 8 May 2020**
+**Everything RGB-related fixed by me, 8 May 2020**
 
 * Double reset is not working
 
