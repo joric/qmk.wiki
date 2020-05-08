@@ -1,4 +1,4 @@
-Please read nRFMicro software article first: https://github.com/joric/nrfmicro/wiki/Software. For the wired version see [[jorne]].
+Please read nRFMicro [Software](https://github.com/joric/nrfmicro/wiki/Software) article first. For the wired version see [[jorne]].
 
 ## BATTERY LIFE
 
