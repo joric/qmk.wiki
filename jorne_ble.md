@@ -6,7 +6,7 @@ Please read nRFMicro software article first:
 
 ## BATTERY LIFE
 
-I HAVE NO FUCKING IDEA
+I HAVE NO FUCKING IDEA. Maybe, approximately, 27 days on 100 mAh. The large the battery - the better.
 
 ## TL;DR
 
