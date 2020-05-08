@@ -2,7 +2,7 @@ This article is about [nRFMicro](https://github.com/joric/nrfmicro/wiki/) based 
 
 ## BATTERY LIFE
 
-I HAVE NO FUCKING IDEA. At [0.2mA average](https://twitter.com/_gonnoc/status/1108306431579553794) maybe 27 days on 130 mAh.
+I HAVE NO FUCKING IDEA. At [0.2mA average](https://twitter.com/_gonnoc/status/1108306431579553794) maybe 27 days on 130 mAh. The larger the better.
 
 ## TL;DR
 
