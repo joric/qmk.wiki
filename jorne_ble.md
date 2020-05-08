@@ -1,8 +1,8 @@
 This article is about [nRFMicro](https://github.com/joric/nrfmicro/wiki/) based wireless keyboard firmware. For the wired version see [[jorne]].
 
-Please read nRFMicro software article first:
+Please read nRFMicro software article first: https://github.com/joric/nrfmicro/wiki/Software
 
-* https://github.com/joric/nrfmicro/wiki/Software
+Hardware for this keyboard is located in this repository: https://github.com/joric/jorne
 
 ## BATTERY LIFE
 
