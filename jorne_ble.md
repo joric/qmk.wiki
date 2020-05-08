@@ -4,7 +4,7 @@ Hardware repository: https://github.com/joric/jorne
 
 ## BATTERY LIFE
 
-I HAVE NO FUCKING IDEA. Maybe 27 days on 130 mAh. The larger the battery - the better.
+I HAVE NO FUCKING IDEA. Maybe 27 days on 130 mAh. The larger the battery the better.
 
 ## TL;DR
 
