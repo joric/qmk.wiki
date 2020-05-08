@@ -6,7 +6,7 @@ Please read nRFMicro software article first:
 
 ## BATTERY LIFE
 
-I HAVE NO FUCKING IDEA. Maybe 27 days on 130 mAh. The large the battery - the better.
+I HAVE NO FUCKING IDEA. Maybe 27 days on 130 mAh. The larger the battery - the better.
 
 ## TL;DR
 
