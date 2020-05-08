@@ -87,6 +87,8 @@ index 048f020ff..57b5f8ec5 100644
 
 There are still numerous EEPROM problems in the Sekigon's QMK version ([nrf52 fork](https://github.com/sekigon-gonnoc/qmk_firmware/)). First of all, `quantum/rgblight.c` doesn't support eeprom other than AVR and even with patched `rgblight.c` eeprom doesn't get written and doesn't restore saved state after reset. Maybe wrong chip or wrong bootloader, I'm investigating. Anyway, `rgblight.c` still needs those `#ifdef __AVR__` removed to even start interacting with eeprom.
 
+** FIXED as of 8 May 2020 **
+
 * Double reset is not working
 
 This is pretty obvious when EXT_GND is off (on nRFMicro 1.1 and the stable firmware) reset button doesn't work too because it uses external GND bus. Either use tweezers on B- and RST or send "dfu" to the debugging serial port to reset to bootloader programmatically. Possible software solution would be checking if usb is USB plugged in and enable the power accordingly (see code above).
