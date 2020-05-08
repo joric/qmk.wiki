@@ -1,8 +1,5 @@
 This article is about [nRFMicro](https://github.com/joric/nrfmicro/wiki/) based wireless keyboard firmware. For the wired version see [[jorne]].
 
-* https://github.com/joric/nrfmicro
-* https://github.com/joric/jorne
-
 ## BATTERY LIFE
 
 I HAVE NO FUCKING IDEA. Maybe 27 days on 130 mAh. The larger the battery the better.
