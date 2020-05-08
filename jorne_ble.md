@@ -1,4 +1,4 @@
-This is the dual mode version. Please read [Software](https://github.com/joric/nrfmicro/wiki/Software) article first. For the wired version see [[jorne]].
+This is the dual mode beta version. Please read [Software](https://github.com/joric/nrfmicro/wiki/Software) article first. For the wired version see [[jorne]].
 
 ## BATTERY LIFE
 
