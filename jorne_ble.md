@@ -2,7 +2,7 @@ This article is about [nRFMicro](https://github.com/joric/nrfmicro/wiki/) based 
 
 ## BATTERY LIFE
 
-I HAVE NO FUCKING IDEA. Maybe 27 days on 130 mAh (at [0.2mA](https://twitter.com/_gonnoc/status/1108306431579553794) average). Larger batteries are better.
+I HAVE NO FUCKING IDEA. Maybe 27 days on 130 mAh (at [0.2mA](https://twitter.com/_gonnoc/status/1108306431579553794)). The larger the battery the better.
 
 ## TL;DR
 
