@@ -56,7 +56,7 @@ To build, run `make crkbd:jorne` from the QMK root directory.
 
 ## Misc
 
-### Corne logo changer
+### QMK logo editor
 
 * https://joric.github.io/qle/
 
