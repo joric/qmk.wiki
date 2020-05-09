@@ -77,8 +77,8 @@ There is also an experimental [jorne-rgbm](https://github.com/joric/qmk/tree/jor
 * RGB matrix: https://github.com/joric/qmk/blob/jorne-rgbm/keyboards/crkbd/rev1/rev1.c
 * Layout: https://github.com/joric/qmk/tree/jorne-rgbm/keyboards/crkbd/keymaps/joric
 
-### jorne-std
-(New!) There's also an experimental [jorne-std](https://github.com/joric/qmk/tree/jorne-std/keyboards/jorne) branch, QMK split_common based (forked from Kyria) that uses the latest split_common features (Corne is not yet converted to split_common). Note that its current version made for 128x64 display (for debugging).
+### jorne-split-common
+(New!) There's also an experimental [jorne-split-common](https://github.com/joric/qmk/tree/jorne-split-common/keyboards/jorne) branch, QMK split_common based (forked from Kyria) that uses the latest split_common features (Corne is not yet converted to split_common). Note that its current version made for 128x64 display (for debugging).
 
 ## References
 
