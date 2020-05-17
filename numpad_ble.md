@@ -2,7 +2,9 @@ nRFMicro 1.0-based numpad. Not mine, see github repository below.
 
 * [bluetooth numpad repository](https://github.com/chasingendgame/qmk_firmware/tree/chasingendgame/keyboards/numbersetc_ble) (QMK nrf52 fork-based)
 
-## Precompiled binaries (from the [releases](https://github.com/joric/qmk/releases/tag/numpad_ble) section):
+## Precompiled binaries:
+
+From a specially created [releases](https://github.com/joric/qmk/releases/tag/numpad_ble) section:
 
 * [solo.uf2](https://github.com/joric/qmk/releases/download/numpad_ble/solo.uf2)
 * [master.uf2](https://github.com/joric/qmk/releases/download/numpad_ble/master.uf2)
