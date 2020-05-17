@@ -6,9 +6,7 @@ nRFMicro 1.0-based numpad. Not mine, see github repository below.
 
 * https://github.com/joric/qmk/releases/tag/numpad_ble
 
-Use solo.uf2 for the solo numpad, master/slave if you have two numpads.
-
-See [keymap.c](https://github.com/chasingendgame/qmk_firmware/blob/chasingendgame/keyboards/numbersetc_ble/keymaps/default/keymap.c) for DELBDNS key location for pairing.
+Use solo.uf2 for the solo numpad, master/slave if you have two numpads. See [keymap.c](https://github.com/chasingendgame/qmk_firmware/blob/chasingendgame/keyboards/numbersetc_ble/keymaps/default/keymap.c) for DELBDNS key location for pairing.
 
 ## Instructions
 
