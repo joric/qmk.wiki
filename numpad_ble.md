@@ -1,7 +1,7 @@
 nRFMicro 1.0-based numpad. Not mine, see github repository below. No precompiled firmware available.
 
-* [repository](https://github.com/chasingendgame/qmk_firmware/tree/chasingendgame/keyboards/numbersetc_ble) (QMK nrf52 fork-based)
-* [instructions.txt](https://github.com/chasingendgame/qmk_firmware/blob/chasingendgame/keyboards/numbersetc_ble/instructions.txt)
+* [bluetooth numpad repository](https://github.com/chasingendgame/qmk_firmware/tree/chasingendgame/keyboards/numbersetc_ble) (QMK nrf52 fork-based)
+* [bluetooth numpad instructions](https://github.com/chasingendgame/qmk_firmware/blob/chasingendgame/keyboards/numbersetc_ble/instructions.txt)
 * [nrfmicro bluetooth hotswap numpad ](https://www.reddit.com/r/MechanicalKeyboards/comments/ew83mk/nrfmicro_bluetooth_hotswap_numpad) (Reddit) 
 * https://easyeda.com/andrew_8176/numbersetc (Hardware)
 * https://imgur.com/a/JCkTms2 (pictures)
