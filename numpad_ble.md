@@ -1,7 +1,40 @@
 nRFMicro 1.0-based numpad. Not mine, see github repository below. No precompiled firmware available.
 
 * [bluetooth numpad repository](https://github.com/chasingendgame/qmk_firmware/tree/chasingendgame/keyboards/numbersetc_ble) (QMK nrf52 fork-based)
-* [bluetooth numpad instructions](https://github.com/chasingendgame/qmk_firmware/blob/chasingendgame/keyboards/numbersetc_ble/instructions.txt)
+
+## Instructions
+
+Taken from the repository above: [bluetooth numpad instructions](https://github.com/chasingendgame/qmk_firmware/blob/chasingendgame/keyboards/numbersetc_ble/instructions.txt)
+```
+"master" and "slave" devices are for a split keyboard.
+"solo" device is for a standalong numpad/macropad.
+
+Three steps to build:
+
+1. BUILD
+
+make NRFSDK15_ROOT=/path/to/nRF5_SDK_15.0.0_a53641a numbersetc_ble
+
+2. CONVERT
+
+python keyboards/numbersetc_ble/uf2conv.py ./.build/numbersetc_solo_default.hex -c -f 0xADA52840
+
+3. COPY (connect USB, then reset 2x quickly to mount as flash device)
+
+cp flash.uf2 /Volumes/NRF52BOOT/
+
+
+** For split keyboard, you need to do the above steps twice, once for master and once for slave: **
+
+make NRFSDK15_ROOT=/path/to/nRF5_SDK_15.0.0_a53641a numbersetc_ble/master:ortho10x4
+python keyboards/numbersetc_ble/uf2conv.py ./.build/numbersetc_master_default.hex -c -f 0xADA52840
+cp flash.uf2 /Volumes/NRF52BOOT/
+
+make NRFSDK15_ROOT=/path/to/nRF5_SDK_15.0.0_a53641a numbersetc_ble/slave:ortho10x4
+python keyboards/numbersetc_ble/uf2conv.py ./.build/numbersetc_slave_default.hex -c -f 0xADA52840
+cp flash.uf2 /Volumes/NRF52BOOT/
+```
+
 * [nrfmicro bluetooth hotswap numpad ](https://www.reddit.com/r/MechanicalKeyboards/comments/ew83mk/nrfmicro_bluetooth_hotswap_numpad) (Reddit) 
 * https://easyeda.com/andrew_8176/numbersetc (Hardware)
 * https://imgur.com/a/JCkTms2 (pictures)
