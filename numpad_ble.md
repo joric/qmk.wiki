@@ -4,7 +4,7 @@ nRFMicro 1.0-based numpad. Not mine, see github repository below.
 
 ## Precompiled binaries:
 
-From a specially created [releases](https://github.com/joric/qmk/releases/tag/numpad_ble) section:
+From a specially created [release](https://github.com/joric/qmk/releases/tag/numpad_ble):
 
 * [solo.uf2](https://github.com/joric/qmk/releases/download/numpad_ble/solo.uf2)
 * [master.uf2](https://github.com/joric/qmk/releases/download/numpad_ble/master.uf2)
