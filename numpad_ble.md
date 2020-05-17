@@ -2,9 +2,11 @@ nRFMicro 1.0-based numpad. Not mine, see github repository below.
 
 * [bluetooth numpad repository](https://github.com/chasingendgame/qmk_firmware/tree/chasingendgame/keyboards/numbersetc_ble) (QMK nrf52 fork-based)
 
-## Precompiled binaries:
+## Precompiled binaries (from the [releases](https://github.com/joric/qmk/releases/tag/numpad_ble) section):
 
-* https://github.com/joric/qmk/releases/tag/numpad_ble
+* [solo.uf2](https://github.com/joric/qmk/releases/download/numpad_ble/solo.uf2)
+* [master.uf2](https://github.com/joric/qmk/releases/download/numpad_ble/master.uf2)
+* [slave.uf2](https://github.com/joric/qmk/releases/download/numpad_ble/slave.uf2)
 
 Use solo.uf2 for the solo numpad, master/slave if you have two numpads. See [keymap.c](https://github.com/chasingendgame/qmk_firmware/blob/chasingendgame/keyboards/numbersetc_ble/keymaps/default/keymap.c) for DELBNDS key location for pairing.
 
