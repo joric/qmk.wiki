@@ -8,6 +8,8 @@ nRFMicro 1.0-based numpad. Not mine, see github repository below.
 
 Use solo.uf2 for the solo numpad, master/slave if you have two numpads.
 
+See [keymap.c](https://github.com/chasingendgame/qmk_firmware/blob/chasingendgame/keyboards/numbersetc_ble/keymaps/default/keymap.c) for DELBDNS key location for pairing.
+
 ## Instructions
 
 Taken from the repository above: [bluetooth numpad instructions](https://github.com/chasingendgame/qmk_firmware/blob/chasingendgame/keyboards/numbersetc_ble/instructions.txt)
