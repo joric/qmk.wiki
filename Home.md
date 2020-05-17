@@ -8,5 +8,6 @@ Welcome to the Joric's own QMK branches wiki!
 * [[jian_bm]] QMK wireless Jian firmware for [BlueMicro V2.0c](https://github.com/jpconstantineau/NRF52-Board) and nRF52832-based boards
 * [[nrf5x]] Modified sekigon's nrf52 fork for low-memory boards such as YJ-14015 used in Mitosis
 * [[crkbd_328p]] My take on running a keyboard extender on a Pro Mini instead of Pro Micro
+* [[numpad_ble]] nRFMicro-based bluetooth numpad by https://www.reddit.com/user/chasingendgame
 
 Also see articles in the sidebar.
