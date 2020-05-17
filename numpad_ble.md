@@ -1,4 +1,8 @@
-nRFMicro 1.0-based numpad. Not mine, see github repository below. No precompiled firmware available.
+nRFMicro 1.0-based numpad. Not mine, see github repository below.
+
+Precompiled binaries:
+
+* https://github.com/joric/qmk/releases/tag/numpad_ble
 
 * [bluetooth numpad repository](https://github.com/chasingendgame/qmk_firmware/tree/chasingendgame/keyboards/numbersetc_ble) (QMK nrf52 fork-based)
 
