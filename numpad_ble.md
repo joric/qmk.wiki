@@ -7,7 +7,6 @@ nRFMicro 1.0-based numpad. Not mine, see github repository below. No precompiled
 
 ## References
 
-* [nrfmicro bluetooth hotswap numpad]
-(https://www.reddit.com/r/MechanicalKeyboards/comments/ew83mk/nrfmicro_bluetooth_hotswap_numpad/) (Reddit) 
+* https://www.reddit.com/r/MechanicalKeyboards/comments/ew83mk/nrfmicro_bluetooth_hotswap_numpad (Reddit) 
 * https://easyeda.com/andrew_8176/numbersetc (Hardware)
 * https://imgur.com/a/JCkTms2 (pictures)
