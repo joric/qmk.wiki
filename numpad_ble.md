@@ -1,5 +1,7 @@
-* [nrfmicro bluetooth hotswap numpad](https://www.reddit.com/r/MechanicalKeyboards/comments/ew83mk/nrfmicro_bluetooth_hotswap_numpad/) (Reddit) 
+nRFMicro 1.0-based numpad. Not mine, see github repository below. No precompiled firmware available.
 
+* [nrfmicro bluetooth hotswap numpad]
+(https://www.reddit.com/r/MechanicalKeyboards/comments/ew83mk/nrfmicro_bluetooth_hotswap_numpad/) (Reddit) 
 * https://easyeda.com/andrew_8176/numbersetc (Hardware)
 * https://github.com/chasingendgame/qmk_firmware/tree/chasingendgame/keyboards/numbersetc_ble (firmware)
 * https://imgur.com/a/JCkTms2 (pictures)
