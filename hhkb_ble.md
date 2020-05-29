@@ -110,7 +110,9 @@ Hope this helps.
 
 ## HHKB Pro 2 - Pro Micro wiring and JST connector
 
-I am using a [specific pinout](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) coined by Hbar from Geekhack (Hbar pinout for short). I've decided to use it because it's tidy and allows soldering JST connector directly [to the side of Pro Micro](https://i.imgur.com/IlqgSbM.jpg).
+I am using a [specific pinout](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) coined by Hbar from Geekhack (Hbar pinout for short). I've decided to use it because it's tidy and allows soldering JST connector directly to the side of Pro Micro:
+
+![](https://i.imgur.com/IlqgSbM.jpg)
 
 ![](https://i.imgur.com/DrgcnEi.jpg)
 
