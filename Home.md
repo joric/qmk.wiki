@@ -1,4 +1,4 @@
-Welcome to the Joric's own QMK branches wiki!
+Welcome to the Joric's own QMK wiki!
 
 ## Articles
 
