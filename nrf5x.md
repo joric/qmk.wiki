@@ -1,6 +1,6 @@
 A fork of sekigon's nrf52 to work with lowmem devices such as YJ-14015.
 
-This fimrware doesn't work yet. Use [bluetosis](https://github.com/joric/bluetosis) firmare for now.
+This fimrware doesn't work on YJ-14015 yet. Use [bluetosis](https://github.com/joric/bluetosis) firmare for now.
 
 **Could work if you try running it on the Core51822s modules (32K RAM).**
 
