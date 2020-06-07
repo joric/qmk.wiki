@@ -4,13 +4,13 @@ This fimrware doesn't work on YJ-14015 (16K RAM) yet. Use [bluetosis](https://gi
 
 **Could work if you try running it on the Core51822s modules (32K RAM).**
 
-You will need SDK13, not SDK15 for this branch.
-
 See nrf5x branch for mitosis_ble (actually it's jorian_ble but I decided to use mitosis name for now, layout is pretty much compatible):
 
 * https://github.com/joric/qmk_firmware/tree/nrf5x (branch)
 * https://github.com/joric/qmk_firmware/tree/nrf5x/keyboards/mitosis_ble (keyboard)
 * https://github.com/joric/jorian (Hardware)
+
+You will need SDK13, not SDK15 for this branch.
 
 ## Major changes
 
