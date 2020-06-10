@@ -12,7 +12,8 @@ To charge the battery you have to plug USB cable in the corresponding half, TRRS
 
 ## Layout
 
-![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)
+[http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a](![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a))
+
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> types battery voltage in mV (for debugging)
 
