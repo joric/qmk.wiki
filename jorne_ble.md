@@ -1,6 +1,6 @@
 This is the wireless version. Please read nRFMicro [Software](https://github.com/joric/nrfmicro/wiki/Software) article first. For the wired version see [[jorne]].
 
-Bluemicro firmware could be better than QMK: https://github.com/joric/nrfmicro/wiki/Bluemicro
+Also try Bluemicro firmware: https://github.com/joric/nrfmicro/wiki/Bluemicro
 
 ## TL;DR
 
