@@ -28,6 +28,8 @@ To update firmware, plug in USB in the corresponding half (left is master, right
 
 ### Stable
 
+(Uses flipped nRFMicro 1.1, with antenna facing up)
+
 * [master.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/stable/master.uf2) (left half)
 * [slave.uf2](https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/precompiled/stable/slave.uf2) (right half)
 
