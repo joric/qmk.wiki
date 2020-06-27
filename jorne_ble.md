@@ -59,6 +59,10 @@ The `echo dfu| plink.exe -serial com26` is to reset into bootloader, you may jus
 
 This is pretty obvious when EXT_GND is off (on nRFMicro 1.1 and the stable firmware) reset button doesn't work too because it uses external GND bus. Either use tweezers on B- and RST or send "dfu" to the debugging serial port to reset to bootloader programmatically. Possible software solution would be checking if usb is USB plugged in and enable the power accordingly. Will fix.
 
+* No Bluetooth
+
+Make sure there's `#define ENABLE_STARTUP_ADV_NOLIST` in the config.h.
+
 ## Debugging
 
 You can use QMK nRF52 virtual serial port for debugging nRFMicros. It runs when you plug in the USB cable (see device manager for the list of COM ports), prints debug commands, runs interactive microshell and generally makes your life easier. Send "dfu\n" to reboot into a bootloader mode and upload new firmware (you may override `bootloader_jump()` with `sd_power_gpregret_set(0, DFU_MAGIC_UF2_RESET)` to run UF2 drive). Send "help\n" for the list of available commands.
