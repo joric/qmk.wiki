@@ -55,9 +55,6 @@ The `echo dfu| plink.exe -serial com26` is to reset into bootloader, you may jus
 * RGB and RGB sync, see https://github.com/sekigon-gonnoc/qmk_firmware/issues/28
 
 ### Issues
-* Double reset works funny in the stable release
-
-This is pretty obvious when EXT_GND is off (on nRFMicro 1.1 and the stable firmware) reset button doesn't work too because it uses external GND bus. Either use tweezers on B- and RST or send "dfu" to the debugging serial port to reset to bootloader programmatically. Possible software solution would be checking if usb is USB plugged in and enable the power accordingly. Will fix.
 
 * No Bluetooth
 
