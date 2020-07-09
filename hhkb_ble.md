@@ -52,7 +52,7 @@ It (almost) works, but there are series of trailing 22222 after each key, e.g. w
 
 It's not bluetooth-related because I'm using wired USB connection for debug, it's just timings (bluetooth works, and behaves the same way). Tried this:
 
-```
+```cpp
 uint32_t last = NRF_RTC0->COUNTER; // or app_timer_cnt_get() or nrf_drv_rtc_counter_get()
 // ... key reading code ...
 if (NRF_RTC0->COUNTER > last) { // RTC timer resolution is about 30us (32kHz)
