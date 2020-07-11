@@ -2,8 +2,8 @@ This is the wireless version, For wired version see [[jorne]]. See nRFMicro [Sof
 
 ## Firmware repository
 
-* https://github.com/joric/qmk_firmware/tree/nrf52-jorne
-* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (just a keymap to copy)
+* https://github.com/joric/qmk_firmware/tree/nrf52-jorne (repository)
+* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (just a keymap folder)
 
 ## TL;DR
 
