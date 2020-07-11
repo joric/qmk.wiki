@@ -1,5 +1,10 @@
 This is the wireless version, For wired version see [[jorne]]. See nRFMicro [Software](https://github.com/joric/nrfmicro/wiki/Software) article. You can also use [Bluemicro](https://github.com/joric/nrfmicro/wiki/Bluemicro) firmware.
 
+## Firmware repository
+
+* https://github.com/joric/qmk_firmware/tree/nrf52-jorne
+* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (just a keymap to copy)
+
 ## TL;DR
 
 This keyboard uses two separate firmware files for master (left half) and slave (right half). 
@@ -16,11 +21,6 @@ To charge the battery you have to plug USB cable in the corresponding half, TRRS
 
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> types battery voltage in mV (for debugging)
-
-## Firmware repository
-
-* https://github.com/joric/qmk_firmware/tree/nrf52-jorne
-* https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (keymap)
 
 ## Uploading
 
