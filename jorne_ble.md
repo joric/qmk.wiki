@@ -9,13 +9,13 @@ This is the wireless version, For wired version see [[jorne]]. See nRFMicro [Sof
 
 This keyboard uses two separate firmware files for master (left half) and slave (right half). 
 
-Master pairs to the computer via Bluetooth HID. To pair the master to the computer reset bonds on master with <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Win</kbd> and pair the Bluetooth keyboard as usual.
-
-Slave pairs to master automatically via BLEUart. Reset bonds on slave by holding three thumb keys <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>BckSp</kbd> while powering on (turn slave on, release keys). Turn master on to connect.
+Master pairs to the computer via Bluetooth. Slave pairs to master automatically (via BLEUart, you don't need to do anything). To reset bonds on master or slave hold three thumb keys <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>Shift</kbd> and press hardware reset button or power cycle the keyboard and release keys. 
 
 To charge the battery you have to plug USB cable in the corresponding half, TRRS cable is not used in wireless mode and it isn't wired for charging.
 
 ## Layout
+
+* http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a
 
 [![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a)](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
 
