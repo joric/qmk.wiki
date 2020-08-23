@@ -2,7 +2,7 @@ A fork of sekigon's nrf52 to work with nRF51 and lowmem devices such as YJ-14015
 
 This fimrware doesn't work, neither on 32K nor on YJ-14015 (16K RAM) modules yet. Use [bluetosis](https://github.com/joric/bluetosis) firmare for now.
 
-**Could work if you try running it on the Core51822s modules (32K RAM).**
+It could work if you try running it on the Core51822s modules (32K RAM) but I don't have those so I didn't try writing for them.
 
 See nrf5x branch for mitosis_ble (actually it's jorian_ble but I decided to use mitosis name for now, layout is pretty much compatible):
 
