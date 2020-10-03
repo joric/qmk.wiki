@@ -27,6 +27,8 @@ PROGRAM_CMD = avrdude -V -PCOM6 -c arduino -p m328p -U flash:w:$(BUILD_DIR)/$(TA
 * Desolder Pro Mini's second RST pin (it's GND on the Pro Micro) to avoid reset loop
 * Desolder Pro Mini's [built-in LED](https://i.imgur.com/HM5wx9k.jpg) at pin 13 (B5) or its load resistor (B5 is used as matrix input)
 
+![](https://i.imgur.com/HM5wx9k.jpg)
+
 ## Software issues
 
 
