@@ -34,9 +34,7 @@ avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:crkbd_rev1_jorne.hex
 
 ### Swapping halves
 
-To swap USB cable from left to right preserving keymap you need to use `#define EE_HANDS` (already done) and flash eeprom settings.
-
-You'd also need to flash left and right hand with EEPROM settings (.eep files). These files are part of QMK (see quantum/split_common folder), they allow to swap USB cable and support swap shortcut.
+To swap USB cable from left to right preserving keymap you need to use `#define EE_HANDS` (already done) and flash EEPROM settings (.eep files). These files are part of QMK (see quantum/split_common folder), they allow to swap USB cable and support swap shortcut.
 
 EEPROM settings for the left half, flash to the left half ([eeprom-lefthand.eep](https://raw.githubusercontent.com/qmk/qmk_firmware/master/quantum/split_common/eeprom-lefthand.eep)):
 ```
