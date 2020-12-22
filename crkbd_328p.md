@@ -1,4 +1,4 @@
-Trying to use Pro Mini for the slave half. See crkbd_328p for the simpler example that does not hang.
+Trying to use Pro Mini for the slave half of the Corne keyboard. See crkbd_328p for the simpler example that does not hang.
 
 * https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd (hangs)
 * https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd_328p (works)
