@@ -1,4 +1,6 @@
-This is the wireless version, For wired version see [[jorne]]. See nRFMicro [Software](https://github.com/joric/nrfmicro/wiki/Software) article. You can also use [Bluemicro](https://github.com/joric/nrfmicro/wiki/Bluemicro) firmware.
+This is the wireless version, For wired version see [[jorne]]. See nRFMicro [Software](https://github.com/joric/nrfmicro/wiki/Software) article.
+
+You can also use [Bluemicro](https://github.com/joric/nrfmicro/wiki/Bluemicro) or [ZMK](https://github.com/joric/nrfmicro/wiki/ZMK) firmware (preferred).
 
 ## Firmware repository
 
