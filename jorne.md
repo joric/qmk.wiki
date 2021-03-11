@@ -1,5 +1,11 @@
 This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wiki) firmware. For the [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[jorne_ble]].
 
+## Downloads
+
+This firmware supports Jian layout, OLED screens and 56 LEDs, including ambient (12 LED) versions:
+
+* [crkbd_rev1_jorne.hex](https://github.com/joric/qmk/releases/download/jorne/crkbd_rev1_jorne.hex) (the latest .hex from the [Releases](https://github.com/joric/qmk/releases) section)
+
 ## Firmware repository
 
 * https://github.com/joric/qmk/tree/jorne
@@ -21,10 +27,6 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 (also see the original [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
 
 ## Uploading firmware
-
-This firmware supports Jian layout, OLED screens and 56 LEDs, including ambient (12 LED) versions:
-
-* [crkbd_rev1_jorne.hex](https://github.com/joric/qmk/releases/download/jorne/crkbd_rev1_jorne.hex) (the latest .hex from the [Releases](https://github.com/joric/qmk/releases) section)
 
 To upload the firmware, press Reset shortly and run this within 8 seconds (assuming COM11 is Pro Micro bootloader port, you can peek it up in reset mode using Device Manager or Dmesg):
 
