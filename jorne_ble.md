@@ -56,11 +56,9 @@ The `echo dfu| plink.exe -serial com26` is to reset into bootloader, you may jus
 * OLED screen (merged from https://github.com/sekigon-gonnoc/qmk_firmware/pull/13)
 * RGB and RGB sync, see https://github.com/sekigon-gonnoc/qmk_firmware/issues/28
 
-### Issues
+### Possible Issues
 
-* No Bluetooth
-
-Make sure there's `#define ENABLE_STARTUP_ADV_NOLIST` in the config.h.
+* No Bluetooth - Make sure there's `#define ENABLE_STARTUP_ADV_NOLIST` in the config.h.
 
 ## Debugging
 
