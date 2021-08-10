@@ -42,6 +42,8 @@ To update firmware, plug in USB in the corresponding half (left is master, right
 
 ## Building
 
+Read https://github.com/joric/nrfmicro/wiki/QMK first.
+
 Use provided build scripts to build uf2 binaries:
 
 * https://github.com/joric/qmk_firmware/blob/nrf52-jorne/keyboards/jorne_ble/build.cmd
