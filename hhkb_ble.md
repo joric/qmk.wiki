@@ -1,4 +1,4 @@
-It's recommended to use ZMK now; see https://github.com/joric/nrfmicro/wiki/ZMK
+It's recommended to use ZMK now; see https://github.com/joric/nrfmicro/wiki/ZMK but there's no hhkb support just yet.
 
 ## Disclaimer
 
