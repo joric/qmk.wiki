@@ -2,7 +2,14 @@ This is about wireless version. For wired version see [[jorne]]. You can also us
 
 ## Firmware repository
 
-* https://github.com/joric/zmk/tree/jorne ZMK firmware (download releases from https://github.com/joric/zmk/releases)
+### ZMK
+
+* https://github.com/joric/nrfmicro/wiki/ZMK#jorne-keyboard (wiki/layout)
+* https://github.com/joric/zmk/releases binary releases
+* https://github.com/joric/zmk/tree/jorne source code
+
+### QMK
+
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne (nrf52 jorne fork)
 * https://github.com/joric/qmk_firmware/tree/nrf52-jorne/keyboards/jorne_ble (just a keyboard folder to copy)
 
