@@ -4,7 +4,7 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 
 ## Official software
 
-Compiled firmware: https://qmk.fm/keyboards, configurator: https://config.qmk.fm/#/jorne/rev1/LAYOUT
+Compiled firmware (soon): https://qmk.fm/keyboards, configurator: https://config.qmk.fm/#/jorne/rev1/LAYOUT
 
 * https://github.com/qmk/qmk_firmware/pull/15461 PR to upstream QMK with VIA support (merged)
 * https://github.com/qmk/qmk_configurator/pull/1032 need QMK configurator json here (merged, see [jorne/rev1](https://config.qmk.fm/#/jorne/rev1/LAYOUT))
