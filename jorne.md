@@ -23,10 +23,6 @@ This firmware supports Jian layout, OLED screens and 56 LEDs, including ambient 
 * https://github.com/joric/qmk/tree/jorne
 * https://github.com/joric/qmk/tree/jorne/keyboards/crkbd/keymaps/jorne (keymap)
 
-### Hardware
-
-* https://github.com/joric/jorne/
-
 ## Layout
 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbtog</kbd> turn RGB on and off
