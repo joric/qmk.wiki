@@ -6,18 +6,20 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 * https://github.com/qmk/qmk_configurator/pull/1032 need QMK configurator json here (merged, see [jorne/rev1](https://config.qmk.fm/#/jorne/rev1/LAYOUT))
 * https://github.com/the-via/keyboards/pull/1082 also need VIA json here (in progress, use file import, [jorne.json](https://raw.githubusercontent.com/the-via/keyboards/fc7e63c9754cafed7b3cc0a667bcfb68fe940e9f/src/jorne/jorne.json))
 
-## Downloads
+## Unofficial software
+
+### Downloads
 
 This firmware supports Jian layout, OLED screens and 56 LEDs, including ambient (12 LED) versions:
 
 * [crkbd_rev1_jorne.hex](https://github.com/joric/qmk/releases/latest/download/crkbd_rev1_jorne.hex) (the latest .hex from the [Releases](https://github.com/joric/qmk/releases) section)
 
-## Firmware repository
+### Firmware repository
 
 * https://github.com/joric/qmk/tree/jorne
 * https://github.com/joric/qmk/tree/jorne/keyboards/crkbd/keymaps/jorne (keymap)
 
-## Hardware
+### Hardware
 
 * https://github.com/joric/jorne/
 
@@ -32,7 +34,7 @@ This firmware supports Jian layout, OLED screens and 56 LEDs, including ambient 
 * Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
 (also see the original [Jian layout](http://www.keyboard-layout-editor.com/#/gists/4b6c2af67148f58ddd6c6b2976c4370f)).
 
-## Uploading firmware
+### Uploading firmware
 
 To upload the firmware, press Reset shortly and run this within 8 seconds (assuming COM11 is Pro Micro bootloader port, you can peek it up in reset mode using Device Manager or Dmesg):
 
@@ -40,7 +42,7 @@ To upload the firmware, press Reset shortly and run this within 8 seconds (assum
 avrdude -p atmega32u4 -P COM11 -c avr109  -e -U flash:w:crkbd_rev1_jorne.hex
 ```
 
-### Swapping halves
+#### Swapping halves
 
 To swap USB cable from left to right preserving keymap you need to use `#define EE_HANDS` (already done) and flash EEPROM settings (.eep files). These files are part of QMK (see quantum/split_common folder), they allow to swap USB cable and support swap shortcut.
 
@@ -55,7 +57,7 @@ avrdude -p atmega32u4 -P COM11 -c avr109 -U eeprom:w:eeprom-righthand.eep
 
 So you'd need to flash each half with the main firmware and then with eep settings.
 
-## Building
+### Building
 
 The firmware is compatible with crkbd keymaps (extra key can be snapped off). You can either:
 
