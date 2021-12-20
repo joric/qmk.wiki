@@ -1,5 +1,9 @@
 This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wiki) firmware. For the [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[jorne_ble]].
 
+* https://github.com/qmk/qmk_firmware/pull/15461 PR to upstream QMK with VIA support (merged)
+* https://github.com/qmk/qmk_configurator/pull/1032 need QMK configurator json here (merged, see [jorne/rev1](https://config.qmk.fm/#/jorne/rev1/LAYOUT))
+* https://github.com/the-via/keyboards/pull/1082 also need VIA json here (in progress, use file import, [jorne.json](https://raw.githubusercontent.com/the-via/keyboards/fc7e63c9754cafed7b3cc0a667bcfb68fe940e9f/src/jorne/jorne.json))
+
 ## Downloads
 
 This firmware supports Jian layout, OLED screens and 56 LEDs, including ambient (12 LED) versions:
