@@ -1,4 +1,4 @@
-Hardware article: https://github.com/joric/jorne/wiki
+Get back to the Jorne hardware article: https://github.com/joric/jorne/wiki
 
 This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wiki) firmware. For the [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[jorne_ble]].
 
