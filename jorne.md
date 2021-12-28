@@ -6,7 +6,7 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 
 Compiled firmware: https://qmk.fm/keyboards, configurator: https://config.qmk.fm/#/jorne/rev1/LAYOUT
 
-* https://github.com/qmk/qmk_firmware/pull/15461 PR to upstream QMK with VIA support (merged)
+* https://github.com/qmk/qmk_firmware/pull/15461 PR to upstream QMK with VIA support (merged, use `make jorne/rev1:default`)
 * https://github.com/qmk/qmk_configurator/pull/1032 need QMK configurator json here (merged, see [jorne/rev1](https://config.qmk.fm/#/jorne/rev1/LAYOUT))
 * https://github.com/the-via/keyboards/pull/1082 also need VIA json here (merged, try [jorne.json](https://raw.githubusercontent.com/the-via/keyboards/fc7e63c9754cafed7b3cc0a667bcfb68fe940e9f/src/jorne/jorne.json) as VIA sideload)
 
