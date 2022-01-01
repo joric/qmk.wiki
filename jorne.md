@@ -1,6 +1,6 @@
 This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wiki) firmware. For the [nRFMicro](https://github.com/joric/nrfmicro/wiki) firmware see [[jorne_ble]].
 
-* Jorne hardware wiki: https://github.com/joric/jorne/wiki
+* Back to Jorne hardware wiki: https://github.com/joric/jorne/wiki
 
 ## Official software
 
