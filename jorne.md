@@ -19,7 +19,7 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 
 ## Unofficial software
 
-This is the old version, it uses Jorne layout and Crkbd firmware.
+This is the old version, it uses Jorne keymap with the Crkbd firmware.
 
 ### Downloads
 
