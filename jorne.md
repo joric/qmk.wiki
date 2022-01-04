@@ -2,21 +2,20 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 
 * Back to Jorne hardware wiki: https://github.com/joric/jorne/wiki
 
-## Official software
+## Official QMK firmware
 
 * Configurator: https://config.qmk.fm/#/jorne/rev1/LAYOUT
-* Precompiled firmware expected here: https://qmk.fm/keyboards
+
+### Downloads
+
+* [jorne_rev1_default.hex](https://github.com/joric/qmk/releases/download/jorne-1.21/jorne_rev1_default.hex)
+* [jorne_rev1_via.hex](https://github.com/joric/qmk/releases/download/jorne-1.21/jorne_rev1_via.hex)
 
 ### Firmware repository
 
 * https://github.com/qmk/qmk_firmware/pull/15461 PR to the upstream QMK (merged, use `make jorne`)
 * https://github.com/qmk/qmk_configurator/pull/1032 need QMK configurator json here (merged, see [jorne/rev1](https://config.qmk.fm/#/jorne/rev1/LAYOUT))
 * https://github.com/the-via/keyboards/pull/1082 also need VIA json here (merged, try [jorne.json](https://raw.githubusercontent.com/the-via/keyboards/fc7e63c9754cafed7b3cc0a667bcfb68fe940e9f/src/jorne/jorne.json) as VIA sideload)
-
-### Downloads
-
-* https://github.com/joric/qmk/releases/download/jorne-1.21/jorne_rev1_default.hex
-* https://github.com/joric/qmk/releases/download/jorne-1.21/jorne_rev1_via.hex
 
 ## Unofficial software
 
