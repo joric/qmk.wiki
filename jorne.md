@@ -9,7 +9,7 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 * https://github.com/joric/qmk/releases/download/jorne-1.21/jorne_rev1_default.hex
 * https://github.com/joric/qmk/releases/download/jorne-1.21/jorne_rev1_via.hex
 
-Compiled firmware: https://qmk.fm/keyboards, configurator: https://config.qmk.fm/#/jorne/rev1/LAYOUT
+Precompiled firmware (need next release): https://qmk.fm/keyboards, configurator: https://config.qmk.fm/#/jorne/rev1/LAYOUT
 
 * https://github.com/qmk/qmk_firmware/pull/15461 PR to the upstream QMK (merged, use `make jorne`)
 * https://github.com/qmk/qmk_configurator/pull/1032 need QMK configurator json here (merged, see [jorne/rev1](https://config.qmk.fm/#/jorne/rev1/LAYOUT))
