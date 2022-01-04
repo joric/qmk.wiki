@@ -8,8 +8,8 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 
 ### Downloads
 
-* [jorne_rev1_default.hex](https://github.com/joric/qmk/releases/download/jorne-1.21/jorne_rev1_default.hex)
-* [jorne_rev1_via.hex](https://github.com/joric/qmk/releases/download/jorne-1.21/jorne_rev1_via.hex), [jorne.json](https://raw.githubusercontent.com/the-via/keyboards/fc7e63c9754cafed7b3cc0a667bcfb68fe940e9f/src/jorne/jorne.json)
+* QMK: [jorne_rev1_default.hex](https://github.com/joric/qmk/releases/download/jorne-1.21/jorne_rev1_default.hex)
+* VIA: [jorne_rev1_via.hex](https://github.com/joric/qmk/releases/download/jorne-1.21/jorne_rev1_via.hex), [jorne.json](https://raw.githubusercontent.com/the-via/keyboards/fc7e63c9754cafed7b3cc0a667bcfb68fe940e9f/src/jorne/jorne.json)
 
 ### Firmware repository
 
