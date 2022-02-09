@@ -38,8 +38,6 @@ This firmware supports Jian layout, OLED screens and 56 LEDs, including ambient 
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbtog</kbd> turn RGB on and off
 * <kbd>Raise</kbd> + <kbd>Lower</kbd> + <kbd>rgbmod</kbd> switch between RGB modes
 
-![jorne](https://user-images.githubusercontent.com/852547/153189580-ca544c85-0a72-4c68-9103-0f588ae5725f.jpg)
-
 ![](https://kle-render.herokuapp.com/api/df19fba80500d1179dfda8c41b9f221a?1)
 
 * Same in KLE format: [Jorne layout](http://www.keyboard-layout-editor.com/#/gists/df19fba80500d1179dfda8c41b9f221a)
