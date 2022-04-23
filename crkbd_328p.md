@@ -1,3 +1,5 @@
+TL;DR: Pro Minis are NOT pinout compatible with Pro Micro, you have to desolder the second RST pin and built-in LED (PIN13).
+
 Trying to use Pro Mini for the slave half of the Corne keyboard. See crkbd_328p for the simpler example that does not hang.
 
 * https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd (hangs)
