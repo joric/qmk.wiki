@@ -22,7 +22,7 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 * See https://github.com/joric/zmk-config-jorne
 * Also see https://nickcoutsos.github.io/keymap-editor
 
-## Unofficial QMK branch
+## Unofficial QMK firmware
 
 This is the old version, it uses Jorne keymap with the Crkbd firmware (you may just copy the keymap to Crkbd).
 
