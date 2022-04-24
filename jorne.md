@@ -17,7 +17,12 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 * https://github.com/qmk/qmk_configurator/pull/1032 need QMK configurator json here (merged, see [jorne/rev1](https://config.qmk.fm/#/jorne/rev1/LAYOUT))
 * https://github.com/the-via/keyboards/pull/1082 also need VIA json here (merged, try [jorne.json](https://raw.githubusercontent.com/the-via/keyboards/fc7e63c9754cafed7b3cc0a667bcfb68fe940e9f/src/jorne/jorne.json) as VIA sideload)
 
-## Unofficial software
+## ZMK firmware
+
+* See https://github.com/joric/zmk-config-jorne
+* Also see https://nickcoutsos.github.io/keymap-editor
+
+## Unofficial QMK branch
 
 This is the old version, it uses Jorne keymap with the Crkbd firmware (you may just copy the keymap to Crkbd).
 
