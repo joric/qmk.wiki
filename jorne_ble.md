@@ -4,9 +4,7 @@ This is about wireless version. For wired version see [[jorne]]. You can also us
 
 ### ZMK
 
-* https://github.com/joric/nrfmicro/wiki/ZMK#jorne-keyboard (wiki/layout)
-* https://github.com/joric/zmk/releases binary releases
-* https://github.com/joric/zmk/tree/jorne source code
+See https://github.com/joric/nrfmicro/wiki/ZMK
 
 ### QMK
 
