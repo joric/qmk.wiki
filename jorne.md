@@ -19,8 +19,7 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 
 ## ZMK firmware
 
-* See https://github.com/joric/zmk-config-jorne
-* Also see https://nickcoutsos.github.io/keymap-editor
+See https://github.com/joric/nrfmicro/wiki/ZMK
 
 ## Unofficial QMK firmware
 
