@@ -2,7 +2,7 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 
 * Back to Jorne hardware wiki: https://github.com/joric/jorne/wiki
 
-## Official QMK firmware
+## Official QMK Jorne firmware
 
 * Configurator: https://config.qmk.fm/#/jorne/rev1/LAYOUT
 
