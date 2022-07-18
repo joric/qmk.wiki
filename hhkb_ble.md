@@ -1,7 +1,7 @@
 It's recommended to use ZMK now; see https://github.com/joric/nrfmicro/wiki/ZMK but there's no hhkb support just yet.
 * **New!** There's a working ZMK version https://github.com/kanru/hhkb-nicenano-zmk (from [Reddit](https://www.reddit.com/r/HHKB/comments/j8oo45/qmk_port_for_yang_hhkb_ble_controller/)). Wiring is different:
 
-![hhkb-nicenano-zmk](https://user-images.githubusercontent.com/852547/179495062-3690c2f4-714e-4810-b17b-00c21faed5f2.jpg)
+![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
 
 Note the top two pairs are crossed because Pro Micro pins go as D3/D2/GND/GND and JST connector is GND/GND/CSEL/CB2.
 
