@@ -1,5 +1,5 @@
 It's recommended to use ZMK now; see https://github.com/joric/nrfmicro/wiki/ZMK but there's no hhkb support just yet.
-* **New!** There's some work on ZMK version https://github.com/kanru/hhkb-nicenano-zmk [Reddit](https://www.reddit.com/r/HHKB/comments/j8oo45/qmk_port_for_yang_hhkb_ble_controller/)
+* **New!** There's some work on ZMK version https://github.com/kanru/hhkb-nicenano-zmk found it here on [Reddit](https://www.reddit.com/r/HHKB/comments/j8oo45/qmk_port_for_yang_hhkb_ble_controller/)
 
 ## Disclaimer
 
