@@ -1,6 +1,8 @@
 It's recommended to use ZMK now; see https://github.com/joric/nrfmicro/wiki/ZMK but there's no hhkb support just yet.
 * **New!** There's some work on ZMK version https://github.com/kanru/hhkb-nicenano-zmk found it here on [Reddit](https://www.reddit.com/r/HHKB/comments/j8oo45/qmk_port_for_yang_hhkb_ble_controller/)
 
+![hhkb-nicenano-zmk](https://user-images.githubusercontent.com/852547/179495062-3690c2f4-714e-4810-b17b-00c21faed5f2.jpg)
+
 ## Disclaimer
 
 HHKB-BLE firmware is still in progress. The work is based on the discovery by [/u/yangdigi](https://www.reddit.com/user/yangdigi) ([geekhack](https://geekhack.org/index.php?action=profile;u=52578)) ("[I found it could work with 3.3v while the working current 18ma](https://geekhack.org/index.php?topic=100285.0)"). HHKB JP still needs a capacitor to handle [inrush current](https://en.wikipedia.org/wiki/Inrush_current). Apparently, no 5V step-up regulators (boost converters) needed. Bluetooth module used in YDKB controller is [mdbt40](https://www.raytac.com/product/ins.php?index_id=66) (nrf51-based), with Adafruit Bluefruit LE UART Friend firmware.
