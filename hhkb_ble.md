@@ -1,8 +1,8 @@
-* **New!** There's a working ZMK version https://github.com/kanru/hhkb-nicenano-zmk (from [Reddit](https://www.reddit.com/r/HHKB/comments/j8oo45/qmk_port_for_yang_hhkb_ble_controller/)). Wiring is different:
-
-![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
+* **New!** There's a working ZMK version https://github.com/kanru/hhkb-nicenano-zmk (from [Reddit](https://www.reddit.com/r/HHKB/comments/j8oo45/qmk_port_for_yang_hhkb_ble_controller/)).
 
 Note the top two pairs are crossed because Pro Micro pins go as D3/D2/GND/GND and JST connector is GND/GND/CSEL/CB2.
+
+![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
 
 ## Disclaimer
 
