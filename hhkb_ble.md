@@ -6,6 +6,8 @@
 
 The nRF52840-based HHKB-BLE QMK firmware is still in progress. The work is based on the discovery by [/u/yangdigi](https://www.reddit.com/user/yangdigi) ([geekhack](https://geekhack.org/index.php?action=profile;u=52578)) ("[I found it could work with 3.3v while the working current 18ma](https://geekhack.org/index.php?topic=100285.0)"). HHKB JP still needs a capacitor to handle [inrush current](https://en.wikipedia.org/wiki/Inrush_current). Apparently, no 5V step-up regulators (boost converters) needed. Bluetooth module used in YDKB controller is [mdbt40](https://www.raytac.com/product/ins.php?index_id=66) (nrf51-based), with Adafruit Bluefruit LE UART Friend firmware.
 
+It's NOT recommended to use QMK, use ZMK version from here https://github.com/kanru/hhkb-nicenano-zmk
+
 ### Related links
 
 * [HHKB BLE/USB Mod. No big ass. Nice look as original](https://www.reddit.com/r/MechanicalKeyboards/comments/be71vx/hhkb_bleusb_mod_no_big_ass_nice_look_as_original/) (Reddit)
