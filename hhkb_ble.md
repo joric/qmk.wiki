@@ -1,4 +1,4 @@
-* **New!** There's a working ZMK version for HHKB Pro 2 and nice!nano https://github.com/kanru/hhkb-nicenano-zmk ([Reddit](https://www.reddit.com/r/HHKB/comments/j8oo45/qmk_port_for_yang_hhkb_ble_controller/)). The pinout is different from "Hbar", everything is on one side except the top two pairs that are crossed, because Pro Micro pins go as D3/D2/GND/GND and JST connector is GND/GND/CSEL/CB2. You can use [nRFMicro](https://github.com/joric/nrfmicro/wiki) shield for ZMK.
+* **New!** There's a working ZMK version for HHKB Pro 2 and nice!nano https://github.com/kanru/hhkb-nicenano-zmk ([Reddit](https://www.reddit.com/r/HHKB/comments/j8oo45/qmk_port_for_yang_hhkb_ble_controller/)). This is not [[Hbar pinout|hhkb_ble#hbar]], everything is on one side except the top two pairs that are crossed, because Pro Micro pins go as D3/D2/GND/GND and JST connector is GND/GND/CSEL/CB2. You can use [nRFMicro](https://github.com/joric/nrfmicro/wiki) shield for ZMK.
 
 ![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
 
@@ -116,6 +116,7 @@ Hope this helps.
 
 ## HHKB Pro 2 - Pro Micro wiring and JST connector
 
+### Hbar
 I am using a [specific pinout](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) coined by Hbar from Geekhack (Hbar pinout for short). I've decided to use it because it's tidy and allows soldering JST connector directly to the side of Pro Micro:
 
 ![](https://i.imgur.com/IlqgSbM.jpg)
