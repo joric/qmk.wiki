@@ -121,6 +121,8 @@ I am using a [specific pinout](https://geekhack.org/index.php?topic=57008.msg246
 
 ![](https://i.imgur.com/IlqgSbM.jpg)
 
+### JST
+
 ![](https://i.imgur.com/DrgcnEi.jpg)
 
 JST 13  |Hasu | Hbar | Usage
