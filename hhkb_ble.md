@@ -114,7 +114,7 @@ Hope this helps.
 * https://devzone.nordicsemi.com/f/nordic-q-a/14982/rtc0-nrf-52-read-counter-value
 * https://devzone.nordicsemi.com/f/nordic-q-a/25856/measuring-elapsed-microseconds-between-12-successive-rising-edges-on-12-gpios-on-nrf52832-dk
 
-### HBAR pinout
+### Hbar pinout
 
 I am using a [specific pinout](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) coined by Hbar from Geekhack (Hbar pinout for short). I've decided to use it because it's tidy and allows soldering JST connector directly to the side of Pro Micro:
 
