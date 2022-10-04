@@ -119,11 +119,11 @@ Hope this helps.
 ### Hbar
 I am using a [specific pinout](https://geekhack.org/index.php?topic=57008.msg2464033#msg2464033) coined by Hbar from Geekhack (Hbar pinout for short). I've decided to use it because it's tidy and allows soldering JST connector directly to the side of Pro Micro:
 
-![](https://i.imgur.com/IlqgSbM.jpg)
+![](https://i.imgur.com/DrgcnEi.jpg)
 
 ### JST
 
-![](https://i.imgur.com/DrgcnEi.jpg)
+![](https://i.imgur.com/IlqgSbM.jpg)
 
 JST 13  |Hasu | Hbar | Usage
 :----:|:----:|:--------:|:-------
