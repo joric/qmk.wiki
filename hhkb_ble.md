@@ -1,5 +1,7 @@
 * **New!** There's a working ZMK version for HHKB Pro 2 and nice!nano https://github.com/kanru/hhkb-nicenano-zmk ([Reddit](https://www.reddit.com/r/HHKB/comments/j8oo45/qmk_port_for_yang_hhkb_ble_controller/)). This is not [[Hbar pinout|hhkb_ble#hbar-pinout]], everything is on one side except the top two pairs that are crossed, because Pro Micro pins go as D3/D2/GND/GND and JST connector is GND/GND/CSEL/CB2. You can use [nRFMicro](https://github.com/joric/nrfmicro/wiki) shield for ZMK. Battery life is about 2x better than YDKB. For 1200 mAh you can get 4 to 5 days if you let it poll continually. With more aggressive sleep you can get close to 10 days ([discord](https://discord.com/channels/675924128108118016/698923975002292245/998548900409507870)), same as YDKB with the largest possible 785151 2600 mAh battery ([ebay](http://www.ebay.com/itm/261625368941)).
 
+**Upd.** @kanru managed to wire a vibration sensor (SW-420) directly to two pins and setup them to wake up the board. The sensor is so sensitive you just need to type harder to wake up to board. He committed a pm-wake-sensor driver to my repository and example pin setting in the overlay file [discord](https://discord.com/channels/675924128108118016/741329942771662909/1063793499771764867) [github](https://github.com/kanru/hhkb-nicenano-zmk/commit/bab34cf6adfd9b7b9ff51811baf91e51fa1c0b4a).
+
 ![zmk-nicenano-hhkb](https://user-images.githubusercontent.com/852547/179525907-a264173c-3d8a-4136-b62d-0f9a502b0f8a.jpg)
 
 ## Disclaimer
