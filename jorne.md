@@ -6,6 +6,7 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 
 * Configurator: https://config.qmk.fm/#/jorne/rev1/LAYOUT
 * Keyboard folder: https://github.com/qmk/qmk_firmware/tree/master/keyboards/jorne
+* Compiled hex: https://qmk.fm/compiled/jorne_rev1_default.hex
 
 ### Downloads
 
