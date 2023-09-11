@@ -5,6 +5,7 @@ This article is about Pro Micro-based [Jorne](https://github.com/joric/jorne/wik
 ## Official QMK Jorne firmware
 
 * Configurator: https://config.qmk.fm/#/jorne/rev1/LAYOUT
+* Keyboard folder: https://github.com/qmk/qmk_firmware/tree/master/keyboards/jorne
 
 ### Downloads
 
