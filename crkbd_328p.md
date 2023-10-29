@@ -1,5 +1,9 @@
 Trying to use Pro Mini for the second half of the Corne keyboard (the first half is Atmega32u4, a standard Pro Micro).
 
+Standard Pro Micro has 18 GPIO (plus 2 pins for RX/TX LEDs, PB0 and PD5).
+
+* https://hackaday.io/project/8282-alpen-clack/log/27475-use-a-pro-micro-in-a-keyboard
+
 **TL;DR: Pro Mini is NOT compatible with Pro Micro, you have to desolder the second RST pin and built-in LED (PIN13).**
 
 See crkbd_328p for the simpler example that does not hang.
