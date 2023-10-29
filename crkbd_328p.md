@@ -1,8 +1,8 @@
-This project is trying to use Atmega328p (no USB) as a second half of the split keyboard (the first half is Atmega32u4, a standard Pro Micro).
+Trying to use Pro Mini for the second half of the Corne keyboard (the first half is Atmega32u4, a standard Pro Micro).
 
 **TL;DR: Pro Mini is NOT compatible with Pro Micro, you have to desolder the second RST pin and built-in LED (PIN13).**
 
-Trying to use Pro Mini for the slave half of the Corne keyboard. See crkbd_328p for the simpler example that does not hang.
+See crkbd_328p for the simpler example that does not hang.
 
 * https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd (hangs)
 * https://github.com/joric/qmk_firmware/tree/jorne-pro-mini/keyboards/crkbd_328p (works)
