@@ -104,4 +104,4 @@ There is also an experimental [jorne-rgbm](https://github.com/joric/qmk/tree/jor
 ## References
 
 * https://github.com/joric/jorne/wiki (Jorne keyboard hardware wiki)
-* ZMK Jorne firmware: https://github.com/joric/nrfmicro/wiki/ZMK
+* https://github.com/joric/nrfmicro/wiki/ZMK (ZMK Jorne firmware)
