@@ -1,4 +1,4 @@
-Welcome to the Joric's own QMK wiki!
+Welcome to the Joric's own QMK wiki! Also see my [nRFMicro wiki](https://github.com/joric/nrfmicro/wiki).
 
 ## Articles
 
