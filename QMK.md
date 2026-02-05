@@ -1,4 +1,4 @@
-* **Caution: nobody really uses QMK for nrf5x anymore (critical bugs, licensing issues, etc.), go ZMK.
+* **Caution: nobody really uses QMK for nrf5x anymore (critical bugs, licensing issues, etc.), go ZMK.**
 
 This article is about an experimental nrf52 QMK branch. It wasn't updated for a while. Not recommended in favor of ZMK.
 
