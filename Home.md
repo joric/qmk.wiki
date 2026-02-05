@@ -2,7 +2,7 @@ Welcome to the Joric's own QMK wiki!
 
 ## Articles
 
-* [[BMPAPI]] (QMK wireless branch)
+* [[QMK]] (QMK wireless branch)
 * [[jorne]] (Jorne Keyboard (Jian-like layout for the Corne keyboard and a regular Pro Micro)
 * [[jorne_ble]] QMK wireless Corne firmware for [nRFMicro](https://github.com/joric/nrfmicro) and nRF52840-based boards
 * [[hhkb_ble]] QMK wireless firmware for [nRFMicro](https://github.com/joric/nrfmicro) and HHKB Pro 2
