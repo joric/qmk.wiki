@@ -311,3 +311,19 @@ nRFMicro 1.1 vs QMK nrf52 - RGB Sync
 
 [![](http://img.youtube.com/vi/db0lufQQNZY/hqdefault.jpg)](https://youtu.be/db0lufQQNZY)
 
+### QMK as a library
+
+All that could be much easier if instead of trying to be an OS, QMK could be a standalone library that reads layouts, parses keyboard matrix and outputs keycodes. There's a setup that tries to use QMK as a library (QMK hardware platform is still the same), but I don't really know its current state, from the look of it it's kind of stalled and wasn't updated for many years.
+
+* https://github.com/jackhumbert/qmk_firmware_embeded
+
+## References
+
+* https://github.com/AndruPol/nrf52832-recover/issues/1 (nRF52 unlocking)
+* https://github.com/blacksphere/blackmagic/issues/230 (unlocking with BMP)
+* https://github.com/adafruit/Adafruit_nRF52_Bootloader (Adafruit bootloader)
+* https://github.com/sekigon-gonnoc/qmk_firmware/tree/nrf52 (nRF5x QMK platform)
+* https://github.com/joric/qmk_firmware/tree/nrf52 (my fork, working on it!)
+* https://developer.nordicsemi.com/nRF5_SDK/nRF5_SDK_v15.x.x/
+* https://github.com/jpconstantineau/BlueMicro_BLE (NRF52-Board firmware)
+* https://github.com/joric/qmk/wiki (my nRF52 firmware for different keyboards)
