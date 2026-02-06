@@ -4,7 +4,7 @@ Welcome to the Joric's own QMK wiki! Also see my [nRFMicro wiki](https://github.
 
 * [[nRF52]] (QMK wireless branch, unsupported)
 * [[BMPAPI]] (QMK proprietary wireless wrapper by @sekigon, closed source)
-* [[nRF5x]] My take on porting nrf52 fork to low-memory boards such as YJ-14015 (unfinished)
+* [[nRF5x]] My take on porting nrf52 fork to low-memory boards such as YJ-14015 (broken)
 * [[jorne]] (Jorne Keyboard (Jian-like layout for the Corne keyboard and a regular Pro Micro)
 * [[jorne_ble]] QMK wireless Corne firmware for [nRFMicro](https://github.com/joric/nrfmicro) and nRF52840-based boards
 * [[hhkb_ble]] QMK wireless firmware for [nRFMicro](https://github.com/joric/nrfmicro) and HHKB Pro 2
