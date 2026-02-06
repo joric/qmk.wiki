@@ -303,11 +303,6 @@ BMPAPI .ld script:
 
 BMPAPI only works starting from 0xA0000 for some reason (0xFDE00 is out of reach for the userspace app, it's a bootloader area). I tried overlapping addresses first but it crashed in the very middle (there still was a subtle LED flash). This is because functions were overwritten by the launcher so I needed to move all the functions out of the launcher memory space as well. I did it with the setup above and two apps now work together just fine.
 
-**Picture for clarity (taken from Nordic)**
-
-![](https://infocenter.nordicsemi.com/topic/com.nordic.infocenter.sdk5.v15.2.0/bootloader_memory_nrf52.svg)
-
-
 ### How to align a specific function
 
 GCC linker description file can force symbol to be at specific address, see:
